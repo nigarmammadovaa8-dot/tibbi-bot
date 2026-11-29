@@ -1,0 +1,10 @@
+.env
+*.env
+supabase_keys.txt
+telegram_token.txt
+*_api.txt
+runtime/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+assets/fonts/*.ttf
