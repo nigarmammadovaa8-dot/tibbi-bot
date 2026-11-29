@@ -1,0 +1,9 @@
+openai>=1.40
+python-telegram-bot[job-queue]>=21,<22
+supabase>=2.10
+chromadb>=0.5
+sentence-transformers>=3.0
+pillow>=10.0
+python-dotenv>=1.0
+pandas>=2.0
+matplotlib>=3.8
