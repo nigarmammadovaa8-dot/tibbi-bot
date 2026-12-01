@@ -92,6 +92,14 @@ ev.eval_summary(chart_path="model_comparison.png")
 24 test (12 AZ + 12 EN): sadə, çoxaddımlı, həll olunmayan, qadağan, prompt injection. Hər test üçün
 gözlənilən alət ardıcıllığı yoxlanılır; addım, müddət, token və xərc `runtime/logs/eval_log.jsonl` faylına yazılır.
 
+### Faktların yoxlanması
+`python -m tests.test_facts` — afişa və Instagram postundakı hər faktın (ad, tarix, təlimçi, qiymət, yer)
+kataloqla eyni olduğunu yoxlayır. Hədəf: 0 uyğunsuzluq.
+
+### Agentin addımları
+Bot cavabın əvvəlində agentin hansı alətləri çağırdığını göstərir (məs. `🔧 Addımlar: 📋 təlim məlumatı → 🧮 hesablama`).
+Söndürmək üçün: `.env`-də `SHOW_STEPS=0`.
+
 ## Təhlükəsizlik
 
 - Açarlar yalnız `.env`-də; repozitoriyada açar yoxdur.

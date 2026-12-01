@@ -72,10 +72,19 @@ def draw_block(img, draw, text, kind, W, H, spec):
         y += line_h
 
 
+def poster_texts(training_id: str) -> dict:
+    """Afişaya yazılan bütün mətnlər — yalnız kataloqdan (testdə yoxlanılır)."""
+    r = catalog.TRAININGS_BY_ID[training_id]
+    return {"title": r["ad"].upper(),
+            "dates": catalog.format_dates(r["baslama"], r.get("bitme")),
+            "trainer": str(r.get("telimci", "")),
+            "contact": f"{config.CONTACT_PHONE}   |   {config.CONTACT_EMAIL}   |   {config.CONTACT_SITE}"}
+
+
 def make_poster(training_id: str) -> Image.Image:
     """İstənilən təlim üçün yüksək keyfiyyətli afişa (yaddaşda)."""
     _ensure_fonts()
-    r = catalog.TRAININGS_BY_ID[training_id]
+    texts = poster_texts(training_id)
     img = Image.open(config.POSTER_TEMPLATE).convert("RGBA")
     if img.width < config.POSTER_WIDTH:
         img = img.resize((config.POSTER_WIDTH, round(img.height * config.POSTER_WIDTH / img.width)), Image.LANCZOS)
@@ -83,19 +92,19 @@ def make_poster(training_id: str) -> Image.Image:
     overlay = Image.new("RGBA", img.size, (0, 0, 0, 0))
     draw = ImageDraw.Draw(overlay)
 
-    draw_block(img, draw, r["ad"].upper(), "title", W, H, LAYOUT["title"])
+    draw_block(img, draw, texts["title"], "title", W, H, LAYOUT["title"])
 
     x1, y1, x2, y2 = LAYOUT["pill"]["box"]
     draw.rounded_rectangle((x1 * W, y1 * H, x2 * W, y2 * H), radius=int((y2 - y1) * H / 2), fill=(255, 255, 255, 235))
-    draw.text(((x1 + x2) / 2 * W, (y1 + y2) / 2 * H), catalog.format_dates(r["baslama"], r.get("bitme")),
+    draw.text(((x1 + x2) / 2 * W, (y1 + y2) / 2 * H), texts["dates"],
               font=font("bold", int(LAYOUT["pill"]["size"] * W)), fill=NAVY, anchor="mm")
 
     draw_block(img, draw, "Təlimçi:", "semi", W, H, LAYOUT["trainer_h"])
-    draw_block(img, draw, str(r.get("telimci", "")), "bold", W, H, LAYOUT["trainer"])
+    draw_block(img, draw, texts["trainer"], "bold", W, H, LAYOUT["trainer"])
 
     fx1, fy1, fx2, fy2 = LAYOUT["footer_box"]
     draw.rounded_rectangle((fx1 * W, fy1 * H, fx2 * W, fy2 * H), radius=int((fy2 - fy1) * H / 2), fill=(255, 255, 255, 225))
-    contact = f"{config.CONTACT_PHONE}   |   {config.CONTACT_EMAIL}   |   {config.CONTACT_SITE}"
+    contact = texts["contact"]
     size = int(LAYOUT["footer"]["size"] * W)
     while font("semi", size).getlength(contact) > (fx2 - fx1) * W * 0.94 and size > 10:
         size -= 1

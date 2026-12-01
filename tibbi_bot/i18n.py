@@ -38,6 +38,25 @@ FALLBACK = {"az": "Hazırda sualınıza avtomatik cavab verə bilmirəm. Əməkd
             "en": "I can't answer automatically right now. A staff member will reply soon."}
 TECH_ERROR = "Texniki xəta baş verdi. Bir az sonra yenidən cəhd edin."
 
+# ---------- Agentin addımları (istifadəçiyə görünür) ----------
+STEPS_TITLE = {"az": "🔧 Addımlar", "ru": "🔧 Шаги", "en": "🔧 Steps"}
+TOOL_LABELS = {
+    "get_training_info": ("📋 təlim məlumatı", "📋 данные курса", "📋 training info"),
+    "search_knowledge": ("🔎 bilik bazası", "🔎 база знаний", "🔎 knowledge base"),
+    "list_trainings": ("🗓 təlim siyahısı", "🗓 список курсов", "🗓 training list"),
+    "check_seats": ("🪑 boş yer", "🪑 свободные места", "🪑 free seats"),
+    "calculate_price": ("🧮 hesablama", "🧮 расчёт", "🧮 calculation"),
+    "handoff_to_team": ("👥 komandaya ötürmə", "👥 передано команде", "👥 handed to team"),
+}
+
+
+def format_steps(tools_used: list[str], lang: str) -> str:
+    """Agentin çağırdığı alətləri istifadəçi üçün qısa sətirə çevirir."""
+    if not tools_used:
+        return ""
+    i = ("az", "ru", "en").index(lang)
+    return f"{STEPS_TITLE[lang]}: " + " → ".join(TOOL_LABELS.get(t, (t, t, t))[i] for t in tools_used)
+
 # ---------- Qeydiyyat ----------
 REG_TEXTS = {
     "az": {"choose_month": "Hansı ayın təliminə qeydiyyatdan keçmək istəyirsiniz?", "choose_training": "Təlimi seçin:",

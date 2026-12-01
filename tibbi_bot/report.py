@@ -15,11 +15,51 @@ def _areas(value) -> list[str]:
 def _all_trainings() -> dict:
     """Bütün təlimlər (ləğv olunanlar da), sahələri ilə."""
     info = {}
-    for r in db.sb.table("trainings").select("id, ad, data, md_body").execute().data:
+    cols = "id, ad, baslama, qiymet_azn, max_istirakci, data, md_body"
+    for r in db.sb.table("trainings").select(cols).execute().data:
         fields = catalog.parse_fields(r.get("md_body") or "")
-        areas = fields.get(catalog.MD_KEYS["sahalar"]) or (r.get("data") or {}).get("sahalar")
-        info[r["id"]] = {"ad": r["ad"], "areas": _areas(areas)}
+        data = r.get("data") or {}
+        areas = fields.get(catalog.MD_KEYS["sahalar"]) or data.get("sahalar")
+        certificate = str(fields.get("Sertifikat") or data.get("sertifikat") or "")
+        info[r["id"]] = {"ad": r["ad"], "areas": _areas(areas), "baslama": str(r["baslama"])[:10],
+                         "price": float(r["qiymet_azn"] or 0), "max": r.get("max_istirakci") or 0,
+                         "trainer": fields.get(catalog.MD_KEYS["telimci"]) or data.get("telimci") or "—",
+                         "certificate": normalize(certificate).startswith(("bəli", "beli", "true", "var", "yes"))}
     return info
+
+
+ENROLLED = config.ACTIVE_STATUSES | {"iştirak etdi", "rəy verdi"}
+
+
+def _training_section(info: dict, start, end) -> list[str]:
+    """Bu ayda başlayan təlimlər: doluluq, gəlir, ləğv, populyar təlimçilər, sertifikat siyahısı."""
+    month_ids = [tid for tid, t in info.items() if start.date().isoformat() <= t["baslama"] < end.date().isoformat()]
+    if not month_ids:
+        return ["📈 Bu ayda başlayan təlim yoxdur."]
+    regs = db.sb.table("registrations").select("training_id, full_name, status").in_("training_id", month_ids).execute().data
+    by_training = defaultdict(list)
+    for r in regs:
+        by_training[r["training_id"]].append(r)
+
+    lines, trainers, certificates, total_revenue = ["📈 Bu ayda başlayan təlimlər:"], Counter(), [], 0.0
+    for tid in sorted(month_ids, key=lambda t: info[t]["baslama"]):
+        t, items = info[tid], by_training[tid]
+        enrolled = sum(r["status"] in ENROLLED for r in items)
+        paid = [r for r in items if r["status"] in config.PAID_OK]
+        cancelled = sum(r["status"] in config.CANCELLED_ALL for r in items)
+        revenue = len(paid) * t["price"]
+        total_revenue += revenue
+        fill = round(100 * enrolled / t["max"]) if t["max"] else 0
+        trainers[t["trainer"]] += enrolled
+        lines.append(f"- {t['ad']} ({t['baslama']}): qeydiyyat {enrolled}/{t['max']} ({fill}%), "
+                     f"ödəniş {len(paid)}, gəlir {revenue:g} AZN, ləğv {cancelled}")
+        if t["certificate"] and paid:
+            certificates.append(f"- {t['ad']}: " + ", ".join(r["full_name"] for r in paid))
+    lines.append(f"💰 Ümumi gəlir (təsdiqlənmiş ödənişlər): {total_revenue:g} AZN")
+    lines += ["", "👨‍⚕️ Ən populyar təlimçilər:"]
+    lines += [f"{i}. {name} — {n} iştirakçı" for i, (name, n) in enumerate(trainers.most_common(5), 1)] or ["—"]
+    lines += ["", "🎓 Sertifikat alacaqlar (ödənişi təsdiqlənənlər):"] + (certificates or ["—"])
+    return lines
 
 
 def month_bounds(month: str | None = None, year=None):
@@ -85,5 +125,6 @@ def build_report(month: str | None = None, year=None) -> str:
              "🏆 Ən çox maraq göstərilən təlimlər:",
              *top(t_users, t_views, t_regs, lambda k: info.get(k, {}).get("ad", k)), "",
              "❓ Cavab verilə bilməyən suallar (son 5):",
-             *([f"- {q[:120]}" for q in unanswered[-5:]] or ["—"])]
+             *([f"- {q[:120]}" for q in unanswered[-5:]] or ["—"]), "",
+             *_training_section(info, start, end)]
     return "\n".join(lines)

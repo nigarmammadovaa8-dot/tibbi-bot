@@ -68,6 +68,7 @@ RETRY_DELAY_SEC = 3
 TEMPERATURE = 0.2
 MAX_TOOL_ROUNDS = 4             # agent dövrünün maksimum addım sayı (sonsuz dövrün qarşısı)
 MAX_HISTORY_MESSAGES = 8        # qısamüddətli yaddaş: son 4 sual-cavab cütü
+SHOW_STEPS = _env("SHOW_STEPS", "1") == "1"   # agentin addımları (alətlər) istifadəçiyə göstərilsin
 
 # ---------- Vaxt ----------
 BAKU = ZoneInfo("Asia/Baku")

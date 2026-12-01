@@ -246,7 +246,7 @@ def reload_trainings(rebuild_index: bool = True):
     TRAININGS_BY_ID.clear(); TRAININGS_BY_ID.update({str(r["id"]): r for r in records})
     MONTHS[:] = list(dict.fromkeys(r["ay"] for r in records))
 
-    if rebuild_index or collection is None:
+    if rebuild_index:
         chunks = []
         for tid, t in md_trainings.items():
             try:

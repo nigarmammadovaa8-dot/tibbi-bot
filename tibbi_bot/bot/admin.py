@@ -177,11 +177,20 @@ async def notify_changes(bot, changes: dict) -> int:
     return sent
 
 
+def stale_posters(training_ids) -> list[dict]:
+    """Məlumatı dəyişən və ya ləğv olunan təlimlərin artıq hazırlanmış afişaları (köhnəlib)."""
+    if not training_ids:
+        return []
+    return (db.sb.table("posters").select("id, training_id, status").in_("training_id", list(training_ids))
+            .in_("status", ["gözləyir", "təsdiqləndi", "paylaşıldı"]).order("id").execute().data)
+
+
 async def on_reload_cmd(update: Update, context: ContextTypes.DEFAULT_TYPE):
-    """/yenile — təlimləri bazadan yeniləyir və dəyişikliklər barədə müştərilərə bildiriş göndərir."""
+    """/yenile — təlimləri bazadan yeniləyir, müştərilərə bildiriş göndərir, köhnəlmiş afişaları göstərir."""
     await update.message.reply_text("Təlimlər bazadan yenilənir (1-2 dəqiqə)...")
     new_ids, removed, changes, skipped = await asyncio.to_thread(catalog.reload_trainings)
     sent = await notify_changes(context.bot, changes)
+    stale = stale_posters(set(changes) | set(removed))
     translation.load_translations()
     untranslated = [t for t in catalog.TRAININGS_BY_ID if t not in translation.TRANSLATIONS]
     lines = [f"✓ Yeniləndi: {len(catalog.TRAININGS_BY_ID)} aktiv təlim",
@@ -191,6 +200,9 @@ async def on_reload_cmd(update: Update, context: ContextTypes.DEFAULT_TYPE):
         lines.append("⚠️ Problemli: " + "; ".join(skipped))
     if untranslated:
         lines.append(f"Tərcümə olunmayıb: {len(untranslated)} təlim")
+    if stale:
+        lines.append("🖼 Köhnəlmiş afişa və postlar (yenidən hazırlayın: /afisa ID):")
+        lines += [f"- afişa #{p['id']} — {p['training_id']} ({p['status']})" for p in stale]
     await update.message.reply_text("\n".join(lines))
 
 

@@ -6,7 +6,7 @@ from telegram.ext import ContextTypes
 
 from .. import catalog, config, db
 from ..agent import safe_ask
-from ..i18n import BUTTONS, CARD_BUTTONS, GREETING, MONTH_TR, PICK_TEXT, TEXTS, tr
+from ..i18n import BUTTONS, CARD_BUTTONS, GREETING, MONTH_TR, PICK_TEXT, TEXTS, format_steps, tr
 from ..textutil import clean_text
 from ..translation import general_rules, name_for
 from .common import main_menu, months_keyboard, notify_team, save_lang, small_talk_reply, training_card, user_lang
@@ -100,6 +100,7 @@ async def on_text(update: Update, context: ContextTypes.DEFAULT_TYPE):
 
     await update.message.chat.send_action("typing")
     result = await asyncio.to_thread(safe_ask, str(update.effective_chat.id), text, lang)
-    await update.message.reply_text(result["answer"][:4000])
+    steps = format_steps(result["tools_used"], lang) if config.SHOW_STEPS else ""
+    await update.message.reply_text((f"{steps}\n\n" if steps else "") + result["answer"][:3800])
     if result["handoff"]:
         await notify_team(context, update, "Bot cavab verə bilmədi", text)
