@@ -7,6 +7,7 @@ from telegram.ext import ContextTypes
 from .. import catalog, config, db
 from ..i18n import MENU_HINT, PAY_TEXTS, REFUND_TEXTS
 from .common import ADMIN_CHAT_ID, main_menu, now_iso, training_card, user_lang
+from .waitlist import offer_free_seats
 
 
 async def send_payment_instructions(message, training: dict, lang: str):
@@ -129,6 +130,7 @@ async def on_refund_decision(update: Update, context: ContextTypes.DEFAULT_TYPE)
         await context.bot.send_message(reg["chat_id"], t["approved"])
         verdict = f"✓ Ləğv təsdiqləndi — {admin}. Pulu qaytarandan sonra aşağıdakı düyməni basın."
         markup = InlineKeyboardMarkup([[InlineKeyboardButton("💸 Geri ödənildi", callback_data=f"rf:{reg_id}")]])
+        await offer_free_seats(context.bot, reg["training_id"])           # boşalan yer növbəyə
     elif action == "cr":
         db.update_registration(reg_id, status=reg.get("previous_status") or "məlumat göndərildi",
                                reviewed_by=admin, reviewed_at=now)

@@ -188,6 +188,34 @@ TCANCEL_TEXTS = {
            "paid": "Unfortunately, the training «{ad}» has been cancelled. Your payment will be fully refunded; a staff member will contact you."},
 }
 
+# ---------- Gözləmə siyahısı ----------
+WAIT_TEXTS = {
+    "az": {"full_hint": "Gözləmə siyahısına yazıla bilərsiniz: yer boşalan kimi sizə xəbər verəcəyik.",
+           "button": "📋 Gözləmə siyahısına yazıl",
+           "joined": "Gözləmə siyahısına əlavə olundunuz. Sıranız: {pos}. Yer boşalan kimi xəbər verəcəyik.",
+           "already": "Siz artıq bu təlimin gözləmə siyahısındasınız. Sıranız: {pos}.",
+           "offer": "Yaxşı xəbər! «{ad}» təlimində yer boşaldı. Yer sizin üçün {hours} saat saxlanılır.",
+           "offer_button": "📝 Qeydiyyatdan keç",
+           "expired": "«{ad}» təlimi üçün yer təklifinin vaxtı bitdi.",
+           "cancelled": "«{ad}» təlimi ləğv olunduğu üçün gözləmə siyahısı bağlandı."},
+    "ru": {"full_hint": "Вы можете встать в лист ожидания: сообщим, как только освободится место.",
+           "button": "📋 Встать в лист ожидания",
+           "joined": "Вы добавлены в лист ожидания. Ваша очередь: {pos}. Сообщим, как только освободится место.",
+           "already": "Вы уже в листе ожидания этого курса. Ваша очередь: {pos}.",
+           "offer": "Хорошая новость! На курсе «{ad}» освободилось место. Оно сохраняется за вами {hours} ч.",
+           "offer_button": "📝 Зарегистрироваться",
+           "expired": "Срок предложения места на курс «{ad}» истёк.",
+           "cancelled": "Курс «{ad}» отменён, лист ожидания закрыт."},
+    "en": {"full_hint": "You can join the waiting list: we will notify you as soon as a seat frees up.",
+           "button": "📋 Join waiting list",
+           "joined": "You have been added to the waiting list. Your position: {pos}. We will notify you when a seat frees up.",
+           "already": "You are already on the waiting list for this training. Your position: {pos}.",
+           "offer": "Good news! A seat is free in «{ad}». It is held for you for {hours} hours.",
+           "offer_button": "📝 Register",
+           "expired": "The seat offer for «{ad}» has expired.",
+           "cancelled": "The training «{ad}» was cancelled, so the waiting list is closed."},
+}
+
 # ---------- Mənim qeydiyyatlarım ----------
 MY_TEXTS = {
     "az": {"title": "Qeydiyyatlarınız (birini seçin):", "none": "Aktiv qeydiyyatınız yoxdur.",

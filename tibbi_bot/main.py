@@ -37,7 +37,7 @@ async def on_error(update, context):
 
 def build_app() -> Application:
     """Bütün handler-ləri və planlı işləri qoşur."""
-    from .bot import admin, jobs, menu, mine, payment
+    from .bot import admin, jobs, menu, mine, payment, waitlist
     from .bot.registration import build_registration_handler
 
     if not config.TELEGRAM_TOKEN:
@@ -61,6 +61,7 @@ def build_app() -> Application:
     app.add_handler(CallbackQueryHandler(mine.on_cancel_training, pattern=r"^ct:"))
     app.add_handler(CallbackQueryHandler(mine.on_cancel_confirm, pattern=r"^cy:"))
     app.add_handler(CallbackQueryHandler(mine.on_cancel_keep, pattern=r"^cn$"))
+    app.add_handler(CallbackQueryHandler(waitlist.on_join_waitlist, pattern=r"^wl:"))
 
     app.add_handler(MessageHandler((filters.PHOTO | filters.Document.IMAGE) & filters.ChatType.PRIVATE, payment.on_receipt))
     app.add_handler(CallbackQueryHandler(payment.on_receipt_choice, pattern=r"^rcpt:"))
@@ -88,6 +89,7 @@ def build_app() -> Application:
     at_ten = dtime(hour=config.REMINDER_HOUR, minute=0, tzinfo=config.BAKU)
     app.job_queue.run_daily(jobs.send_reminders, time=at_ten, name="daily_reminders")
     app.job_queue.run_monthly(jobs.monthly_report_job, when=at_ten, day=1, name="monthly_report")
+    app.job_queue.run_repeating(waitlist.expire_offers_job, interval=3600, first=60, name="waitlist_expiry")
     return app
 
 

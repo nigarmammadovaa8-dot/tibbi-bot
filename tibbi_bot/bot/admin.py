@@ -11,6 +11,7 @@ from .. import catalog, config, db, translation
 from ..i18n import CHANGE_TEXTS, FIELD_NAMES, LANGS, TCANCEL_TEXTS
 from ..poster import make_caption, poster_bytes
 from ..report import build_report
+from . import waitlist
 from .common import ADMIN_CHAT_ID, answer_quietly, main_menu, now_iso
 from .jobs import send_reminders
 
@@ -191,6 +192,9 @@ async def on_reload_cmd(update: Update, context: ContextTypes.DEFAULT_TYPE):
     new_ids, removed, changes, skipped = await asyncio.to_thread(catalog.reload_trainings)
     sent = await notify_changes(context.bot, changes)
     stale = stale_posters(set(changes) | set(removed))
+    offered = 0
+    for tid in list(catalog.TRAININGS_BY_ID):                  # yer sayı artıbsa, növbəyə təklif
+        offered += await waitlist.offer_free_seats(context.bot, tid)
     translation.load_translations()
     untranslated = [t for t in catalog.TRAININGS_BY_ID if t not in translation.TRANSLATIONS]
     lines = [f"✓ Yeniləndi: {len(catalog.TRAININGS_BY_ID)} aktiv təlim",
@@ -200,6 +204,8 @@ async def on_reload_cmd(update: Update, context: ContextTypes.DEFAULT_TYPE):
         lines.append("⚠️ Problemli: " + "; ".join(skipped))
     if untranslated:
         lines.append(f"Tərcümə olunmayıb: {len(untranslated)} təlim")
+    if offered:
+        lines.append(f"📋 Gözləmə siyahısından yer təklif olundu: {offered} nəfər")
     if stale:
         lines.append("🖼 Köhnəlmiş afişa və postlar (yenidən hazırlayın: /afisa ID):")
         lines += [f"- afişa #{p['id']} — {p['training_id']} ({p['status']})" for p in stale]
@@ -257,6 +263,7 @@ async def on_cancel_training_decision(update: Update, context: ContextTypes.DEFA
                                            reply_markup=main_menu(lang))
         except Exception as error:
             print(f"Bildiriş göndərilmədi ({r['id']}): {error}")
+    await waitlist.close_for_cancelled_training(context.bot, tid)
     await asyncio.to_thread(catalog.reload_trainings)
     await query.edit_message_text(f"{query.message.text}\n\n✓ Ləğv olundu — {admin}\n"
                                   f"Bildiriş: {unpaid + paid} (geri ödəniş: {paid})")

@@ -7,9 +7,10 @@ from telegram import (InlineKeyboardButton, InlineKeyboardMarkup, KeyboardButton
 from telegram.ext import CallbackQueryHandler, CommandHandler, ContextTypes, ConversationHandler, MessageHandler, filters
 
 from .. import catalog, db
-from ..i18n import BUTTONS, MENU_HINT, MONTH_TR, REG_TEXTS, tr
+from ..i18n import BUTTONS, MENU_HINT, MONTH_TR, REG_TEXTS, WAIT_TEXTS, tr
 from ..textutil import clean_text
 from ..translation import name_for
+from . import waitlist
 from .common import finish, main_menu, now_iso, user_lang
 from .payment import send_payment_instructions
 
@@ -46,16 +47,18 @@ async def begin_training_registration(update, context, training_id: str, edit: b
     """Təlim seçiləndən sonra yoxlamalar (təkrar qeydiyyat, yer limiti) və ad sualı."""
     query, reg = update.callback_query, context.user_data["reg"]
     t, training = REG_TEXTS[reg["lang"]], catalog.TRAININGS_BY_ID[training_id]
-    taken = db.active_registrations(training_id)
-    if any(r["telegram_user_id"] == update.effective_user.id for r in taken):
+    uid = update.effective_user.id
+    markup = None
+    if any(r["telegram_user_id"] == uid for r in db.active_registrations(training_id)):
         problem = t["duplicate"]
-    elif len(taken) >= training["max_istirakci"]:
-        problem = t["full"]
+    elif db.free_seats(training, exclude_user=uid) == 0:           # dolu: gözləmə siyahısı təklif olunur
+        problem = f"{t['full']}\n{WAIT_TEXTS[reg['lang']]['full_hint']}"
+        markup = waitlist.join_button(training_id, reg["lang"])
     else:
         problem = None
     send = query.edit_message_text if edit else query.message.reply_text
     if problem:
-        await send(problem)
+        await send(problem, reply_markup=markup)
         await query.message.reply_text(MENU_HINT[reg["lang"]], reply_markup=main_menu(reg["lang"]))
         context.user_data.pop("reg", None)
         return ConversationHandler.END
@@ -142,6 +145,7 @@ async def reg_consent(update: Update, context: ContextTypes.DEFAULT_TYPE):
         "specialty": reg["specialty"], "language": reg["lang"], "status": "qeydiyyatdan keçdi",
     })
     db.log_event(update.effective_user.id, "register", str(training["id"]))
+    waitlist.mark_registered(update.effective_user.id, str(training["id"]))
     context.user_data.pop("reg", None)
     await send_payment_instructions(query.message, training, reg["lang"])
     return await finish(query, reg["lang"], t["done"].format(

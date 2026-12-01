@@ -51,8 +51,9 @@ def _training_section(info: dict, start, end) -> list[str]:
         total_revenue += revenue
         fill = round(100 * enrolled / t["max"]) if t["max"] else 0
         trainers[t["trainer"]] += enrolled
+        waiting = len(db.waiting_list(tid))
         lines.append(f"- {t['ad']} ({t['baslama']}): qeydiyyat {enrolled}/{t['max']} ({fill}%), "
-                     f"ödəniş {len(paid)}, gəlir {revenue:g} AZN, ləğv {cancelled}")
+                     f"ödəniş {len(paid)}, gəlir {revenue:g} AZN, ləğv {cancelled}, gözləmə {waiting}")
         if t["certificate"] and paid:
             certificates.append(f"- {t['ad']}: " + ", ".join(r["full_name"] for r in paid))
     lines.append(f"💰 Ümumi gəlir (təsdiqlənmiş ödənişlər): {total_revenue:g} AZN")

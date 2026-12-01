@@ -61,9 +61,9 @@ def tool_check_seats(args: dict) -> dict:
     r = catalog.TRAININGS_BY_ID.get(tid)
     if not r:
         return {"error": f"{tid} ID-li təlim tapılmadı"}
-    taken = len(db.active_registrations(tid))
     return {"training_id": tid, "ad": r["ad"], "max": r["max_istirakci"],
-            "registered": taken, "free": max((r["max_istirakci"] or 0) - taken, 0)}
+            "registered": len(db.active_registrations(tid)), "free": db.free_seats(r),
+            "waiting_list": len(db.waiting_list(tid))}
 
 
 def tool_calculate_price(args: dict) -> dict:

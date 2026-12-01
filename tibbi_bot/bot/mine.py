@@ -4,6 +4,7 @@ from telegram.ext import ContextTypes
 
 from .. import catalog, config, db
 from ..i18n import CANCEL_LIST_TEXTS, CANCEL_TEXTS, MY_TEXTS, REFUND_TEXTS, REG_TEXTS, status_text
+from . import waitlist
 from .common import ADMIN_CHAT_ID, back_to_menu, main_menu, now_iso, user_lang
 from .payment import send_refund_request
 from .registration import normalize_phone
@@ -147,7 +148,8 @@ async def on_cancel_confirm(update: Update, context: ContextTypes.DEFAULT_TYPE):
         return await back_to_menu(query, lang, REFUND_TEXTS[lang]["in_review"])
     if reg["status"] in config.UNPAID_STATUSES:
         db.update_registration(reg_id, status="ləğv edildi", cancelled_at=now_iso())
-        return await back_to_menu(query, lang, t["done"])
+        await back_to_menu(query, lang, t["done"])
+        return await waitlist.offer_free_seats(context.bot, reg["training_id"])   # boşalan yer növbəyə
     db.update_registration(reg_id, status="ləğv tələbi", previous_status=reg["status"], cancelled_at=now_iso())
     await send_refund_request(context, reg)
     await back_to_menu(query, lang, t["requested"])

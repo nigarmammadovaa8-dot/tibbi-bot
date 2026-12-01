@@ -57,6 +57,28 @@ def user_regs(user_id: int, statuses: set) -> list[dict]:
             .in_("status", list(statuses)).order("created_at").execute().data)
 
 
+# ---------- Gözləmə siyahısı ----------
+WAIT_ACTIVE = ("gözləyir", "təklif göndərildi")
+
+
+def active_offers(training_id: str) -> list[dict]:
+    """Yer təklif olunmuş, hələ qeydiyyatdan keçməmiş şəxslər (yer onlar üçün saxlanılır)."""
+    return (sb.table("waitlist").select("*").eq("training_id", training_id)
+            .eq("status", "təklif göndərildi").execute().data)
+
+
+def waiting_list(training_id: str) -> list[dict]:
+    return (sb.table("waitlist").select("*").eq("training_id", training_id)
+            .eq("status", "gözləyir").order("id").execute().data)
+
+
+def free_seats(training: dict, exclude_user: int | None = None) -> int:
+    """Boş yer = maksimum − aktiv qeydiyyatlar − başqalarına saxlanılan təkliflər."""
+    taken = len(active_registrations(str(training["id"])))
+    reserved = sum(o["telegram_user_id"] != exclude_user for o in active_offers(str(training["id"])))
+    return max((training.get("max_istirakci") or 0) - taken - reserved, 0)
+
+
 # ---------- Loqlar ----------
 def log_handoff(question: str, reason: str) -> dict:
     """Komandaya ötürülən sualı fayla və bazaya yazır."""

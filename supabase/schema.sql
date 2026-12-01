@@ -174,3 +174,21 @@ alter table events enable row level security;
 -- Yeni cədvəllərə də yalnız service_role giriş
 grant select, insert, update, delete on all tables in schema public to service_role;
 grant usage, select on all sequences in schema public to service_role;
+
+-- Gözləmə siyahısı: təlim dolu olanda; yer boşalanda növbədəki ilk şəxsə təklif göndərilir
+create table if not exists waitlist (
+  id               bigserial primary key,
+  created_at       timestamptz not null default now(),
+  telegram_user_id bigint not null,
+  chat_id          bigint not null,
+  training_id      text not null references trainings(id),
+  language         text not null default 'az',
+  status           text not null default 'gözləyir' check (status in (
+                     'gözləyir', 'təklif göndərildi', 'qeydiyyatdan keçdi', 'vaxtı keçdi', 'təlim ləğv edildi')),
+  offered_at       timestamptz
+);
+create unique index if not exists one_active_wait on waitlist (telegram_user_id, training_id)
+  where status in ('gözləyir', 'təklif göndərildi');
+alter table waitlist enable row level security;
+grant select, insert, update, delete on waitlist to service_role;
+grant usage, select on sequence waitlist_id_seq to service_role;

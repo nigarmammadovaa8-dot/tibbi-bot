@@ -74,6 +74,7 @@ SHOW_STEPS = _env("SHOW_STEPS", "1") == "1"   # agentin addımları (alətlər) 
 BAKU = ZoneInfo("Asia/Baku")
 REMINDER_HOUR = 10
 PAYMENT_REMINDER_AFTER_HOURS = 24
+WAITLIST_OFFER_HOURS = 24       # gözləmə siyahısından təklif olunan yer neçə saat saxlanılır
 
 # ---------- Kataloqun (MD) quruluşu ----------
 TRAINING_ID_RE = re.compile(r"TLM-\d{4}-\d{2}-\d+")
