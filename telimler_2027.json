@@ -1,0 +1,2877 @@
+[
+  {
+    "id": "TLM-2027-01-1",
+    "ad": "Respirator dəstək",
+    "telimci": "Təranə Göyüşova",
+    "teskilatci": "Bakı Tibbi Təkmilləşdirmə Mərkəzi",
+    "mekan": "Bakı, Nəsimi rayonu, Səməd Vurğun küç. 14, Təlim korpusu, 2-ci mərtəbə",
+    "baslama": "2027-01-12",
+    "bitme": "2027-01-13",
+    "ay": "Yanvar",
+    "muddet_gun": 2,
+    "gunluk_saat": "09:00–17:00",
+    "sahalar": [
+      "Anesteziologiya-reanimatologiya"
+    ],
+    "ddt_bali": 13,
+    "qiymet_azn": 170,
+    "max_istirakci": 24,
+    "sertifikat": true,
+    "sertifikat_novu": "Dövlət tibbi təkmilləşmə sertifikatı (DDT balı ilə)",
+    "tesvir": "Mexaniki ventilyasiyanın əsasları, rejimlər və xəstənin respiratordan ayrılması üzrə praktik təlim.",
+    "proqram": [
+      {
+        "gun": 1,
+        "movzular": [
+          "Ventilyasiya rejimləri (VC, PC, SIMV, PSV)",
+          "Respirator parametrlərinin seçimi və monitorinq"
+        ]
+      },
+      {
+        "gun": 2,
+        "movzular": [
+          "Alarmların idarə olunması və ventilyatorla əlaqəli ağırlaşmalar",
+          "Simulyatorda ventilyasiya ssenariləri və weaning protokolu"
+        ]
+      }
+    ],
+    "xususi_qayda": "Praktik hissədə ventilyatorların parametrlərini yalnız təlimçinin təsdiqi ilə dəyişmək olar.",
+    "umumi_qaydalar": [
+      "Təlim günü ən geci 08:45-də qeydiyyat masasında iştirakçı vəsiqəsi (və ya şəxsiyyət vəsiqəsi) ilə qeydiyyatdan keçmək tələb olunur.",
+      "Praktik məşğələlərdə təmiz tibbi xalat və ya təlim forması, qapalı ayaqqabı geyinmək məcburidir.",
+      "Təlim zalında və simulyasiya otaqlarında mobil telefonlar səssiz rejimdə saxlanılmalıdır.",
+      "Təlimçinin icazəsi olmadan səs, foto və video çəkilişi qadağandır.",
+      "Manekenlər, simulyatorlar və cihazlar yalnız təlimçinin göstərişi ilə istifadə olunmalıdır.",
+      "Təlim müddətinin ən azı 90 %-də iştirak edən şəxslərə sertifikat/iştirak sənədi verilir.",
+      "Təşkilatçı müəssisənin daxili nizam-intizam, infeksiya nəzarəti və əmək təhlükəsizliyi qaydalarına riayət olunmalıdır.",
+      "Müəssisənin ərazisində siqaret çəkmək və spirtli içki qəbul etmək qadağandır."
+    ],
+    "qeydiyyat": "Onlayn qeydiyyat təlimdən ən geci 5 iş günü əvvəl; yerlər qeydiyyat ardıcıllığı ilə doldurulur. Ödəniş 3 iş günü ərzində təsdiqlənməlidir. Ləğv zamanı təlimdən 3 gün əvvələ qədər ödənişin 100 %-i qaytarılır."
+  },
+  {
+    "id": "TLM-2027-01-2",
+    "ad": "Qabaqcıl ürək-ağciyər reanimasiyası (ACLS)",
+    "telimci": "Elçin Mehdiyev",
+    "teskilatci": "Qafqaz Klinik Təlim Akademiyası",
+    "mekan": "Bakı, Yasamal rayonu, H. Cavid pr. 61, Simulyasiya mərkəzi",
+    "baslama": "2027-01-19",
+    "bitme": "2027-01-20",
+    "ay": "Yanvar",
+    "muddet_gun": 2,
+    "gunluk_saat": "09:00–17:00",
+    "sahalar": [
+      "Kardiologiya",
+      "Təcili yardım",
+      "Anesteziologiya-reanimatologiya"
+    ],
+    "ddt_bali": 16,
+    "qiymet_azn": 240,
+    "max_istirakci": 20,
+    "sertifikat": true,
+    "sertifikat_novu": "Dövlət tibbi təkmilləşmə sertifikatı (DDT balı ilə)",
+    "tesvir": "Ürək dayanması zamanı qabaqcıl dəstək alqoritmləri və komanda işi.",
+    "proqram": [
+      {
+        "gun": 1,
+        "movzular": [
+          "Ürək dayanması alqoritmləri (VF/pVT, asistoliya, PEA)",
+          "Dərman müalicəsi və defibrilyasiya"
+        ]
+      },
+      {
+        "gun": 2,
+        "movzular": [
+          "Hava yollarının qabaqcıl idarə olunması",
+          "Komanda ssenariləri və debriefinq"
+        ]
+      }
+    ],
+    "xususi_qayda": "Simulyasiya zamanı dərmanlar yalnız manekenlə istifadə olunur, real dərman qəbul edilmir.",
+    "umumi_qaydalar": [
+      "Təlim günü ən geci 08:45-də qeydiyyat masasında iştirakçı vəsiqəsi (və ya şəxsiyyət vəsiqəsi) ilə qeydiyyatdan keçmək tələb olunur.",
+      "Praktik məşğələlərdə təmiz tibbi xalat və ya təlim forması, qapalı ayaqqabı geyinmək məcburidir.",
+      "Təlim zalında və simulyasiya otaqlarında mobil telefonlar səssiz rejimdə saxlanılmalıdır.",
+      "Təlimçinin icazəsi olmadan səs, foto və video çəkilişi qadağandır.",
+      "Manekenlər, simulyatorlar və cihazlar yalnız təlimçinin göstərişi ilə istifadə olunmalıdır.",
+      "Təlim müddətinin ən azı 90 %-də iştirak edən şəxslərə sertifikat/iştirak sənədi verilir.",
+      "Təşkilatçı müəssisənin daxili nizam-intizam, infeksiya nəzarəti və əmək təhlükəsizliyi qaydalarına riayət olunmalıdır.",
+      "Müəssisənin ərazisində siqaret çəkmək və spirtli içki qəbul etmək qadağandır."
+    ],
+    "qeydiyyat": "Onlayn qeydiyyat təlimdən ən geci 5 iş günü əvvəl; yerlər qeydiyyat ardıcıllığı ilə doldurulur. Ödəniş 3 iş günü ərzində təsdiqlənməlidir. Ləğv zamanı təlimdən 3 gün əvvələ qədər ödənişin 100 %-i qaytarılır."
+  },
+  {
+    "id": "TLM-2027-01-3",
+    "ad": "EKQ-nın oxunması: əsaslardan nəticələrə",
+    "telimci": "Səbinə Quliyeva",
+    "teskilatci": "Azərmed Peşəkar İnkişaf İnstitutu",
+    "mekan": "Bakı, Xətai rayonu, Ə. Rəcəbli küç. 9, Konfrans zalı",
+    "baslama": "2027-01-26",
+    "bitme": "2027-01-26",
+    "ay": "Yanvar",
+    "muddet_gun": 1,
+    "gunluk_saat": "09:30–16:30",
+    "sahalar": [
+      "Kardiologiya",
+      "Daxili xəstəliklər",
+      "Ailə həkimliyi"
+    ],
+    "ddt_bali": 8,
+    "qiymet_azn": 90,
+    "max_istirakci": 45,
+    "sertifikat": true,
+    "sertifikat_novu": "Dövlət tibbi təkmilləşmə sertifikatı (DDT balı ilə)",
+    "tesvir": "EKQ-da ritm pozuntularının və işemiya əlamətlərinin tanınması üzrə bir günlük kurs.",
+    "proqram": [
+      {
+        "gun": 1,
+        "movzular": [
+          "EKQ-nın qeydi və normal əyri",
+          "Ritm və keçiricilik pozuntuları",
+          "Miokard işemiyası və infarkt əlamətləri",
+          "Klinik hallarla praktiki təhlil"
+        ]
+      }
+    ],
+    "xususi_qayda": "İştirakçılar öz EKQ nümunələrini şəxsi məlumatlar silinmiş formada gətirə bilər.",
+    "umumi_qaydalar": [
+      "Təlim günü ən geci 08:45-də qeydiyyat masasında iştirakçı vəsiqəsi (və ya şəxsiyyət vəsiqəsi) ilə qeydiyyatdan keçmək tələb olunur.",
+      "Praktik məşğələlərdə təmiz tibbi xalat və ya təlim forması, qapalı ayaqqabı geyinmək məcburidir.",
+      "Təlim zalında və simulyasiya otaqlarında mobil telefonlar səssiz rejimdə saxlanılmalıdır.",
+      "Təlimçinin icazəsi olmadan səs, foto və video çəkilişi qadağandır.",
+      "Manekenlər, simulyatorlar və cihazlar yalnız təlimçinin göstərişi ilə istifadə olunmalıdır.",
+      "Təlim müddətinin ən azı 90 %-də iştirak edən şəxslərə sertifikat/iştirak sənədi verilir.",
+      "Təşkilatçı müəssisənin daxili nizam-intizam, infeksiya nəzarəti və əmək təhlükəsizliyi qaydalarına riayət olunmalıdır.",
+      "Müəssisənin ərazisində siqaret çəkmək və spirtli içki qəbul etmək qadağandır."
+    ],
+    "qeydiyyat": "Onlayn qeydiyyat təlimdən ən geci 5 iş günü əvvəl; yerlər qeydiyyat ardıcıllığı ilə doldurulur. Ödəniş 3 iş günü ərzində təsdiqlənməlidir. Ləğv zamanı təlimdən 3 gün əvvələ qədər ödənişin 100 %-i qaytarılır."
+  },
+  {
+    "id": "TLM-2027-01-4",
+    "ad": "Uşaqlarda təcili hallar (PALS)",
+    "telimci": "Aygün Rzayeva",
+    "teskilatci": "Xəzər Tibb Təlim və Sertifikasiya Mərkəzi",
+    "mekan": "Bakı, Nərimanov rayonu, Əhməd Rəcəbli küç. 27, Praktik məşğələ otaqları",
+    "baslama": "2027-01-27",
+    "bitme": "2027-01-28",
+    "ay": "Yanvar",
+    "muddet_gun": 2,
+    "gunluk_saat": "09:00–17:00",
+    "sahalar": [
+      "Pediatriya",
+      "Neonatologiya",
+      "Təcili yardım"
+    ],
+    "ddt_bali": 15,
+    "qiymet_azn": 210,
+    "max_istirakci": 18,
+    "sertifikat": true,
+    "sertifikat_novu": "Dövlət tibbi təkmilləşmə sertifikatı (DDT balı ilə)",
+    "tesvir": "Uşaq yaş qrupunda həyati təhlükəli vəziyyətlərin qiymətləndirilməsi və müalicəsi.",
+    "proqram": [
+      {
+        "gun": 1,
+        "movzular": [
+          "Pediatrik qiymətləndirmə üçbucağı",
+          "Uşaqlarda tənəffüs çatışmazlığı və şok"
+        ]
+      },
+      {
+        "gun": 2,
+        "movzular": [
+          "Uşaq reanimasiya alqoritmləri",
+          "Doza hesablamaları və simulyasiya"
+        ]
+      }
+    ],
+    "xususi_qayda": "Uşaq manekenləri ilə işləyərkən yüksək ehtiyatlılıq tələb olunur; dozaların hesablanması cədvəldən yoxlanılmalıdır.",
+    "umumi_qaydalar": [
+      "Təlim günü ən geci 08:45-də qeydiyyat masasında iştirakçı vəsiqəsi (və ya şəxsiyyət vəsiqəsi) ilə qeydiyyatdan keçmək tələb olunur.",
+      "Praktik məşğələlərdə təmiz tibbi xalat və ya təlim forması, qapalı ayaqqabı geyinmək məcburidir.",
+      "Təlim zalında və simulyasiya otaqlarında mobil telefonlar səssiz rejimdə saxlanılmalıdır.",
+      "Təlimçinin icazəsi olmadan səs, foto və video çəkilişi qadağandır.",
+      "Manekenlər, simulyatorlar və cihazlar yalnız təlimçinin göstərişi ilə istifadə olunmalıdır.",
+      "Təlim müddətinin ən azı 90 %-də iştirak edən şəxslərə sertifikat/iştirak sənədi verilir.",
+      "Təşkilatçı müəssisənin daxili nizam-intizam, infeksiya nəzarəti və əmək təhlükəsizliyi qaydalarına riayət olunmalıdır.",
+      "Müəssisənin ərazisində siqaret çəkmək və spirtli içki qəbul etmək qadağandır."
+    ],
+    "qeydiyyat": "Onlayn qeydiyyat təlimdən ən geci 5 iş günü əvvəl; yerlər qeydiyyat ardıcıllığı ilə doldurulur. Ödəniş 3 iş günü ərzində təsdiqlənməlidir. Ləğv zamanı təlimdən 3 gün əvvələ qədər ödənişin 100 %-i qaytarılır."
+  },
+  {
+    "id": "TLM-2027-01-5",
+    "ad": "Sepsisin erkən tanınması və müalicəsi",
+    "telimci": "Rəşad Əhmədov",
+    "teskilatci": "Sumqayıt Regional Tibbi Təlim Mərkəzi",
+    "mekan": "Sumqayıt, 15-ci mkr., Tibb kampusu, Təlim bloku",
+    "baslama": "2027-01-29",
+    "bitme": "2027-01-29",
+    "ay": "Yanvar",
+    "muddet_gun": 1,
+    "gunluk_saat": "09:30–16:30",
+    "sahalar": [
+      "İnfeksionistlər",
+      "Reanimatologlar",
+      "Daxili xəstəliklər"
+    ],
+    "ddt_bali": 7,
+    "qiymet_azn": 80,
+    "max_istirakci": 50,
+    "sertifikat": false,
+    "sertifikat_novu": "Sertifikat verilmir (yalnız iştirak məktubu)",
+    "tesvir": "Sepsis və septik şokun diaqnostikası, SOFA/qSOFA qiymətləndirməsi və \"saat-1 paketi\".",
+    "proqram": [
+      {
+        "gun": 1,
+        "movzular": [
+          "Sepsisin patofiziologiyası",
+          "Erkən diaqnostik meyarlar",
+          "Maye terapiyası və vazopressorlar",
+          "Antibiotik seçimi və mənbə nəzarəti"
+        ]
+      }
+    ],
+    "xususi_qayda": "Klinik hallar təhlil edilərkən xəstələrin şəxsi məlumatları tam anonimləşdirilməlidir.",
+    "umumi_qaydalar": [
+      "Təlim günü ən geci 08:45-də qeydiyyat masasında iştirakçı vəsiqəsi (və ya şəxsiyyət vəsiqəsi) ilə qeydiyyatdan keçmək tələb olunur.",
+      "Praktik məşğələlərdə təmiz tibbi xalat və ya təlim forması, qapalı ayaqqabı geyinmək məcburidir.",
+      "Təlim zalında və simulyasiya otaqlarında mobil telefonlar səssiz rejimdə saxlanılmalıdır.",
+      "Təlimçinin icazəsi olmadan səs, foto və video çəkilişi qadağandır.",
+      "Manekenlər, simulyatorlar və cihazlar yalnız təlimçinin göstərişi ilə istifadə olunmalıdır.",
+      "Təlim müddətinin ən azı 90 %-də iştirak edən şəxslərə sertifikat/iştirak sənədi verilir.",
+      "Təşkilatçı müəssisənin daxili nizam-intizam, infeksiya nəzarəti və əmək təhlükəsizliyi qaydalarına riayət olunmalıdır.",
+      "Müəssisənin ərazisində siqaret çəkmək və spirtli içki qəbul etmək qadağandır."
+    ],
+    "qeydiyyat": "Onlayn qeydiyyat təlimdən ən geci 5 iş günü əvvəl; yerlər qeydiyyat ardıcıllığı ilə doldurulur. Ödəniş 3 iş günü ərzində təsdiqlənməlidir. Ləğv zamanı təlimdən 3 gün əvvələ qədər ödənişin 100 %-i qaytarılır."
+  },
+  {
+    "id": "TLM-2027-02-1",
+    "ad": "Ultrasəs rəhbərliyi ilə damar kateterizasiyası",
+    "telimci": "Nərmin Hüseynova",
+    "teskilatci": "Gəncə Tibbi Bilik Mərkəzi",
+    "mekan": "Gəncə, Atatürk pr. 120, Təlim mərkəzi",
+    "baslama": "2027-02-09",
+    "bitme": "2027-02-09",
+    "ay": "Fevral",
+    "muddet_gun": 1,
+    "gunluk_saat": "09:30–16:30",
+    "sahalar": [
+      "Anesteziologiya",
+      "Reanimatologiya",
+      "Cərrahlıq"
+    ],
+    "ddt_bali": 9,
+    "qiymet_azn": 150,
+    "max_istirakci": 16,
+    "sertifikat": true,
+    "sertifikat_novu": "Dövlət tibbi təkmilləşmə sertifikatı (DDT balı ilə)",
+    "tesvir": "Mərkəzi və periferik damarlara USG nəzarətilə kateter qoyulması.",
+    "proqram": [
+      {
+        "gun": 1,
+        "movzular": [
+          "USG cihazının ayarları və damarların vizuallaşdırılması",
+          "Steril texnika",
+          "Fantom üzərində praktiki məşğələ",
+          "Ağırlaşmalar və onların profilaktikası"
+        ]
+      }
+    ],
+    "xususi_qayda": "Fantom məşğələsində steril əlcək və maska taxmaq məcburidir.",
+    "umumi_qaydalar": [
+      "Təlim günü ən geci 08:45-də qeydiyyat masasında iştirakçı vəsiqəsi (və ya şəxsiyyət vəsiqəsi) ilə qeydiyyatdan keçmək tələb olunur.",
+      "Praktik məşğələlərdə təmiz tibbi xalat və ya təlim forması, qapalı ayaqqabı geyinmək məcburidir.",
+      "Təlim zalında və simulyasiya otaqlarında mobil telefonlar səssiz rejimdə saxlanılmalıdır.",
+      "Təlimçinin icazəsi olmadan səs, foto və video çəkilişi qadağandır.",
+      "Manekenlər, simulyatorlar və cihazlar yalnız təlimçinin göstərişi ilə istifadə olunmalıdır.",
+      "Təlim müddətinin ən azı 90 %-də iştirak edən şəxslərə sertifikat/iştirak sənədi verilir.",
+      "Təşkilatçı müəssisənin daxili nizam-intizam, infeksiya nəzarəti və əmək təhlükəsizliyi qaydalarına riayət olunmalıdır.",
+      "Müəssisənin ərazisində siqaret çəkmək və spirtli içki qəbul etmək qadağandır."
+    ],
+    "qeydiyyat": "Onlayn qeydiyyat təlimdən ən geci 5 iş günü əvvəl; yerlər qeydiyyat ardıcıllığı ilə doldurulur. Ödəniş 3 iş günü ərzində təsdiqlənməlidir. Ləğv zamanı təlimdən 3 gün əvvələ qədər ödənişin 100 %-i qaytarılır."
+  },
+  {
+    "id": "TLM-2027-02-2",
+    "ad": "Diabetin müasir müalicəsi",
+    "telimci": "Fərid Qasımov",
+    "teskilatci": "Bakı Tibbi Təkmilləşdirmə Mərkəzi",
+    "mekan": "Bakı, Nəsimi rayonu, Səməd Vurğun küç. 14, Təlim korpusu, 2-ci mərtəbə",
+    "baslama": "2027-02-10",
+    "bitme": "2027-02-10",
+    "ay": "Fevral",
+    "muddet_gun": 1,
+    "gunluk_saat": "09:30–16:30",
+    "sahalar": [
+      "Endokrinologiya",
+      "Ailə həkimliyi",
+      "Daxili xəstəliklər"
+    ],
+    "ddt_bali": 8,
+    "qiymet_azn": 100,
+    "max_istirakci": 40,
+    "sertifikat": true,
+    "sertifikat_novu": "Dövlət tibbi təkmilləşmə sertifikatı (DDT balı ilə)",
+    "tesvir": "Tip 1 və Tip 2 diabetin güncəl müalicə yanaşmaları, insulin terapiyası və CGM istifadəsi.",
+    "proqram": [
+      {
+        "gun": 1,
+        "movzular": [
+          "Diaqnostika və hədəf göstəriciləri",
+          "Peroral və inyeksion preparatlar",
+          "İnsulin rejimləri və dozanın tənzimlənməsi",
+          "Ağırlaşmalar və xəstə təhsili"
+        ]
+      }
+    ],
+    "xususi_qayda": "Sponsor məhsullarının reklamı təlim proqramından kənarda aparılmalıdır.",
+    "umumi_qaydalar": [
+      "Təlim günü ən geci 08:45-də qeydiyyat masasında iştirakçı vəsiqəsi (və ya şəxsiyyət vəsiqəsi) ilə qeydiyyatdan keçmək tələb olunur.",
+      "Praktik məşğələlərdə təmiz tibbi xalat və ya təlim forması, qapalı ayaqqabı geyinmək məcburidir.",
+      "Təlim zalında və simulyasiya otaqlarında mobil telefonlar səssiz rejimdə saxlanılmalıdır.",
+      "Təlimçinin icazəsi olmadan səs, foto və video çəkilişi qadağandır.",
+      "Manekenlər, simulyatorlar və cihazlar yalnız təlimçinin göstərişi ilə istifadə olunmalıdır.",
+      "Təlim müddətinin ən azı 90 %-də iştirak edən şəxslərə sertifikat/iştirak sənədi verilir.",
+      "Təşkilatçı müəssisənin daxili nizam-intizam, infeksiya nəzarəti və əmək təhlükəsizliyi qaydalarına riayət olunmalıdır.",
+      "Müəssisənin ərazisində siqaret çəkmək və spirtli içki qəbul etmək qadağandır."
+    ],
+    "qeydiyyat": "Onlayn qeydiyyat təlimdən ən geci 5 iş günü əvvəl; yerlər qeydiyyat ardıcıllığı ilə doldurulur. Ödəniş 3 iş günü ərzində təsdiqlənməlidir. Ləğv zamanı təlimdən 3 gün əvvələ qədər ödənişin 100 %-i qaytarılır."
+  },
+  {
+    "id": "TLM-2027-02-3",
+    "ad": "Travma xəstəsinin ilkin qiymətləndirilməsi (ATLS əsaslı)",
+    "telimci": "Vüsal Namazov",
+    "teskilatci": "Qafqaz Klinik Təlim Akademiyası",
+    "mekan": "Bakı, Yasamal rayonu, H. Cavid pr. 61, Simulyasiya mərkəzi",
+    "baslama": "2027-02-16",
+    "bitme": "2027-02-18",
+    "ay": "Fevral",
+    "muddet_gun": 3,
+    "gunluk_saat": "09:00–17:00",
+    "sahalar": [
+      "Travmatologiya",
+      "Cərrahlıq",
+      "Təcili yardım"
+    ],
+    "ddt_bali": 20,
+    "qiymet_azn": 380,
+    "max_istirakci": 18,
+    "sertifikat": true,
+    "sertifikat_novu": "Dövlət tibbi təkmilləşmə sertifikatı (DDT balı ilə)",
+    "tesvir": "Ağır travma almış xəstənin ilk saatlarda idarə olunması üzrə intensiv kurs.",
+    "proqram": [
+      {
+        "gun": 1,
+        "movzular": [
+          "ABCDE yanaşması",
+          "Şok və qanaxmanın idarə olunması"
+        ]
+      },
+      {
+        "gun": 2,
+        "movzular": [
+          "Boyun fəqərəsi və döş qəfəsi travmaları",
+          "Simulyasiya ssenariləri və komanda koordinasiyası"
+        ]
+      }
+    ],
+    "xususi_qayda": "Üçüncü gün imtahanda iştirak məcburidir; imtahansız sertifikat verilmir.",
+    "umumi_qaydalar": [
+      "Təlim günü ən geci 08:45-də qeydiyyat masasında iştirakçı vəsiqəsi (və ya şəxsiyyət vəsiqəsi) ilə qeydiyyatdan keçmək tələb olunur.",
+      "Praktik məşğələlərdə təmiz tibbi xalat və ya təlim forması, qapalı ayaqqabı geyinmək məcburidir.",
+      "Təlim zalında və simulyasiya otaqlarında mobil telefonlar səssiz rejimdə saxlanılmalıdır.",
+      "Təlimçinin icazəsi olmadan səs, foto və video çəkilişi qadağandır.",
+      "Manekenlər, simulyatorlar və cihazlar yalnız təlimçinin göstərişi ilə istifadə olunmalıdır.",
+      "Təlim müddətinin ən azı 90 %-də iştirak edən şəxslərə sertifikat/iştirak sənədi verilir.",
+      "Təşkilatçı müəssisənin daxili nizam-intizam, infeksiya nəzarəti və əmək təhlükəsizliyi qaydalarına riayət olunmalıdır.",
+      "Müəssisənin ərazisində siqaret çəkmək və spirtli içki qəbul etmək qadağandır."
+    ],
+    "qeydiyyat": "Onlayn qeydiyyat təlimdən ən geci 5 iş günü əvvəl; yerlər qeydiyyat ardıcıllığı ilə doldurulur. Ödəniş 3 iş günü ərzində təsdiqlənməlidir. Ləğv zamanı təlimdən 3 gün əvvələ qədər ödənişin 100 %-i qaytarılır."
+  },
+  {
+    "id": "TLM-2027-02-4",
+    "ad": "Radiologiyada döş qəfəsi KT şərhi",
+    "telimci": "Ülviyyə Şirinova",
+    "teskilatci": "Azərmed Peşəkar İnkişaf İnstitutu",
+    "mekan": "Bakı, Xətai rayonu, Ə. Rəcəbli küç. 9, Konfrans zalı",
+    "baslama": "2027-02-23",
+    "bitme": "2027-02-24",
+    "ay": "Fevral",
+    "muddet_gun": 2,
+    "gunluk_saat": "09:00–17:00",
+    "sahalar": [
+      "Radiologiya",
+      "Pulmonologiya",
+      "Onkologiya"
+    ],
+    "ddt_bali": 12,
+    "qiymet_azn": 200,
+    "max_istirakci": 25,
+    "sertifikat": true,
+    "sertifikat_novu": "Dövlət tibbi təkmilləşmə sertifikatı (DDT balı ilə)",
+    "tesvir": "Ağciyər və mediastin patologiyalarının KT görüntülərində tanınması.",
+    "proqram": [
+      {
+        "gun": 1,
+        "movzular": [
+          "KT texnikası və pəncərə ayarları",
+          "Ağciyər parenximası patologiyaları"
+        ]
+      },
+      {
+        "gun": 2,
+        "movzular": [
+          "Mediastin və plevra dəyişiklikləri",
+          "Klinik-radioloji korrelyasiya təhlili"
+        ]
+      }
+    ],
+    "xususi_qayda": "Təlimdə istifadə olunan görüntülər yalnız təhsil məqsədlidir və yayılması qadağandır.",
+    "umumi_qaydalar": [
+      "Təlim günü ən geci 08:45-də qeydiyyat masasında iştirakçı vəsiqəsi (və ya şəxsiyyət vəsiqəsi) ilə qeydiyyatdan keçmək tələb olunur.",
+      "Praktik məşğələlərdə təmiz tibbi xalat və ya təlim forması, qapalı ayaqqabı geyinmək məcburidir.",
+      "Təlim zalında və simulyasiya otaqlarında mobil telefonlar səssiz rejimdə saxlanılmalıdır.",
+      "Təlimçinin icazəsi olmadan səs, foto və video çəkilişi qadağandır.",
+      "Manekenlər, simulyatorlar və cihazlar yalnız təlimçinin göstərişi ilə istifadə olunmalıdır.",
+      "Təlim müddətinin ən azı 90 %-də iştirak edən şəxslərə sertifikat/iştirak sənədi verilir.",
+      "Təşkilatçı müəssisənin daxili nizam-intizam, infeksiya nəzarəti və əmək təhlükəsizliyi qaydalarına riayət olunmalıdır.",
+      "Müəssisənin ərazisində siqaret çəkmək və spirtli içki qəbul etmək qadağandır."
+    ],
+    "qeydiyyat": "Onlayn qeydiyyat təlimdən ən geci 5 iş günü əvvəl; yerlər qeydiyyat ardıcıllığı ilə doldurulur. Ödəniş 3 iş günü ərzində təsdiqlənməlidir. Ləğv zamanı təlimdən 3 gün əvvələ qədər ödənişin 100 %-i qaytarılır."
+  },
+  {
+    "id": "TLM-2027-02-5",
+    "ad": "Tibbi sənədləşmə və hüquqi məsuliyyət",
+    "telimci": "Kamran Əliyev",
+    "teskilatci": "Xəzər Tibb Təlim və Sertifikasiya Mərkəzi",
+    "mekan": "Bakı, Nərimanov rayonu, Əhməd Rəcəbli küç. 27, Praktik məşğələ otaqları",
+    "baslama": "2027-02-24",
+    "bitme": "2027-02-24",
+    "ay": "Fevral",
+    "muddet_gun": 1,
+    "gunluk_saat": "09:30–16:30",
+    "sahalar": [
+      "Bütün ixtisaslar"
+    ],
+    "ddt_bali": 5,
+    "qiymet_azn": 60,
+    "max_istirakci": 60,
+    "sertifikat": false,
+    "sertifikat_novu": "Sertifikat verilmir (yalnız iştirak məktubu)",
+    "tesvir": "Tibbi sənədlərin düzgün aparılması, məlumatlandırılmış razılıq və peşə məsuliyyəti.",
+    "proqram": [
+      {
+        "gun": 1,
+        "movzular": [
+          "Tibbi sənədləşmənin əsasları",
+          "Məlumatlandırılmış razılıq",
+          "Tibbi xəta və hüquqi nəticələr",
+          "Seminar və sual-cavab"
+        ]
+      }
+    ],
+    "xususi_qayda": "Seminar hüquqi məsləhət xarakteri daşımır.",
+    "umumi_qaydalar": [
+      "Təlim günü ən geci 08:45-də qeydiyyat masasında iştirakçı vəsiqəsi (və ya şəxsiyyət vəsiqəsi) ilə qeydiyyatdan keçmək tələb olunur.",
+      "Praktik məşğələlərdə təmiz tibbi xalat və ya təlim forması, qapalı ayaqqabı geyinmək məcburidir.",
+      "Təlim zalında və simulyasiya otaqlarında mobil telefonlar səssiz rejimdə saxlanılmalıdır.",
+      "Təlimçinin icazəsi olmadan səs, foto və video çəkilişi qadağandır.",
+      "Manekenlər, simulyatorlar və cihazlar yalnız təlimçinin göstərişi ilə istifadə olunmalıdır.",
+      "Təlim müddətinin ən azı 90 %-də iştirak edən şəxslərə sertifikat/iştirak sənədi verilir.",
+      "Təşkilatçı müəssisənin daxili nizam-intizam, infeksiya nəzarəti və əmək təhlükəsizliyi qaydalarına riayət olunmalıdır.",
+      "Müəssisənin ərazisində siqaret çəkmək və spirtli içki qəbul etmək qadağandır."
+    ],
+    "qeydiyyat": "Onlayn qeydiyyat təlimdən ən geci 5 iş günü əvvəl; yerlər qeydiyyat ardıcıllığı ilə doldurulur. Ödəniş 3 iş günü ərzində təsdiqlənməlidir. Ləğv zamanı təlimdən 3 gün əvvələ qədər ödənişin 100 %-i qaytarılır."
+  },
+  {
+    "id": "TLM-2027-03-1",
+    "ad": "Neonatal reanimasiya",
+    "telimci": "Gülnarə Cəfərova",
+    "teskilatci": "Sumqayıt Regional Tibbi Təlim Mərkəzi",
+    "mekan": "Sumqayıt, 15-ci mkr., Tibb kampusu, Təlim bloku",
+    "baslama": "2027-03-02",
+    "bitme": "2027-03-03",
+    "ay": "Mart",
+    "muddet_gun": 2,
+    "gunluk_saat": "09:00–17:00",
+    "sahalar": [
+      "Neonatologiya",
+      "Pediatriya",
+      "Mama-ginekologiya"
+    ],
+    "ddt_bali": 14,
+    "qiymet_azn": 190,
+    "max_istirakci": 20,
+    "sertifikat": true,
+    "sertifikat_novu": "Dövlət tibbi təkmilləşmə sertifikatı (DDT balı ilə)",
+    "tesvir": "Yeni doğulmuş körpənin ilk dəqiqələrdə dəstəyi və reanimasiya alqoritmi.",
+    "proqram": [
+      {
+        "gun": 1,
+        "movzular": [
+          "Doğuşdan sonra ilkin qiymətləndirmə",
+          "Ventilyasiya və kürək masajı"
+        ]
+      },
+      {
+        "gun": 2,
+        "movzular": [
+          "Göbək damarlarının kateterizasiyası",
+          "Simulyasiya və komanda təlimi"
+        ]
+      }
+    ],
+    "xususi_qayda": "Neonatal manekenlərlə işləyərkən təlimçi göstərişlərinə dəqiq əməl edilməlidir.",
+    "umumi_qaydalar": [
+      "Təlim günü ən geci 08:45-də qeydiyyat masasında iştirakçı vəsiqəsi (və ya şəxsiyyət vəsiqəsi) ilə qeydiyyatdan keçmək tələb olunur.",
+      "Praktik məşğələlərdə təmiz tibbi xalat və ya təlim forması, qapalı ayaqqabı geyinmək məcburidir.",
+      "Təlim zalında və simulyasiya otaqlarında mobil telefonlar səssiz rejimdə saxlanılmalıdır.",
+      "Təlimçinin icazəsi olmadan səs, foto və video çəkilişi qadağandır.",
+      "Manekenlər, simulyatorlar və cihazlar yalnız təlimçinin göstərişi ilə istifadə olunmalıdır.",
+      "Təlim müddətinin ən azı 90 %-də iştirak edən şəxslərə sertifikat/iştirak sənədi verilir.",
+      "Təşkilatçı müəssisənin daxili nizam-intizam, infeksiya nəzarəti və əmək təhlükəsizliyi qaydalarına riayət olunmalıdır.",
+      "Müəssisənin ərazisində siqaret çəkmək və spirtli içki qəbul etmək qadağandır."
+    ],
+    "qeydiyyat": "Onlayn qeydiyyat təlimdən ən geci 5 iş günü əvvəl; yerlər qeydiyyat ardıcıllığı ilə doldurulur. Ödəniş 3 iş günü ərzində təsdiqlənməlidir. Ləğv zamanı təlimdən 3 gün əvvələ qədər ödənişin 100 %-i qaytarılır."
+  },
+  {
+    "id": "TLM-2027-03-2",
+    "ad": "Arterial hipertoniyanın müasir idarəsi",
+    "telimci": "Rövşən Babayev",
+    "teskilatci": "Gəncə Tibbi Bilik Mərkəzi",
+    "mekan": "Gəncə, Atatürk pr. 120, Təlim mərkəzi",
+    "baslama": "2027-03-08",
+    "bitme": "2027-03-08",
+    "ay": "Mart",
+    "muddet_gun": 1,
+    "gunluk_saat": "09:30–16:30",
+    "sahalar": [
+      "Kardiologiya",
+      "Ailə həkimliyi",
+      "Nefrologiya"
+    ],
+    "ddt_bali": 8,
+    "qiymet_azn": 90,
+    "max_istirakci": 50,
+    "sertifikat": true,
+    "sertifikat_novu": "Dövlət tibbi təkmilləşmə sertifikatı (DDT balı ilə)",
+    "tesvir": "Hipertoniyanın klinik təlimatlar əsasında diaqnostikası və müalicəsi.",
+    "proqram": [
+      {
+        "gun": 1,
+        "movzular": [
+          "Qan təzyiqinin ölçülməsi texnikası",
+          "Risk qrupları və hədəf dəyərlər",
+          "Kombinə müalicə sxemləri",
+          "Rezistent hipertoniya halları"
+        ]
+      }
+    ],
+    "xususi_qayda": "Təlimdə yalnız təsdiqlənmiş klinik təlimatlara istinad olunur.",
+    "umumi_qaydalar": [
+      "Təlim günü ən geci 08:45-də qeydiyyat masasında iştirakçı vəsiqəsi (və ya şəxsiyyət vəsiqəsi) ilə qeydiyyatdan keçmək tələb olunur.",
+      "Praktik məşğələlərdə təmiz tibbi xalat və ya təlim forması, qapalı ayaqqabı geyinmək məcburidir.",
+      "Təlim zalında və simulyasiya otaqlarında mobil telefonlar səssiz rejimdə saxlanılmalıdır.",
+      "Təlimçinin icazəsi olmadan səs, foto və video çəkilişi qadağandır.",
+      "Manekenlər, simulyatorlar və cihazlar yalnız təlimçinin göstərişi ilə istifadə olunmalıdır.",
+      "Təlim müddətinin ən azı 90 %-də iştirak edən şəxslərə sertifikat/iştirak sənədi verilir.",
+      "Təşkilatçı müəssisənin daxili nizam-intizam, infeksiya nəzarəti və əmək təhlükəsizliyi qaydalarına riayət olunmalıdır.",
+      "Müəssisənin ərazisində siqaret çəkmək və spirtli içki qəbul etmək qadağandır."
+    ],
+    "qeydiyyat": "Onlayn qeydiyyat təlimdən ən geci 5 iş günü əvvəl; yerlər qeydiyyat ardıcıllığı ilə doldurulur. Ödəniş 3 iş günü ərzində təsdiqlənməlidir. Ləğv zamanı təlimdən 3 gün əvvələ qədər ödənişin 100 %-i qaytarılır."
+  },
+  {
+    "id": "TLM-2027-03-3",
+    "ad": "Laparoskopik cərrahiyyənin əsasları",
+    "telimci": "Anar Məmmədli",
+    "teskilatci": "Bakı Tibbi Təkmilləşdirmə Mərkəzi",
+    "mekan": "Bakı, Nəsimi rayonu, Səməd Vurğun küç. 14, Təlim korpusu, 2-ci mərtəbə",
+    "baslama": "2027-03-09",
+    "bitme": "2027-03-11",
+    "ay": "Mart",
+    "muddet_gun": 3,
+    "gunluk_saat": "09:00–17:00",
+    "sahalar": [
+      "Ümumi cərrahlıq",
+      "Ginekologiya",
+      "Uroloqiya"
+    ],
+    "ddt_bali": 22,
+    "qiymet_azn": 420,
+    "max_istirakci": 12,
+    "sertifikat": true,
+    "sertifikat_novu": "Dövlət tibbi təkmilləşmə sertifikatı (DDT balı ilə)",
+    "tesvir": "Laparoskopik avadanlıq, trokar qoyulması və əsas əməliyyat texnikaları (trenajorda).",
+    "proqram": [
+      {
+        "gun": 1,
+        "movzular": [
+          "Cihaz və qurğuların hazırlanması",
+          "Pnevmoperitoneum və trokar texnikası"
+        ]
+      },
+      {
+        "gun": 2,
+        "movzular": [
+          "Düyün atma və tikiş texnikaları",
+          "Xolesistektomiya simulyasiyası"
+        ]
+      }
+    ],
+    "xususi_qayda": "Trenajor otağına yalnız qeydiyyatlı iştirakçılar buraxılır; maksimum 12 nəfər.",
+    "umumi_qaydalar": [
+      "Təlim günü ən geci 08:45-də qeydiyyat masasında iştirakçı vəsiqəsi (və ya şəxsiyyət vəsiqəsi) ilə qeydiyyatdan keçmək tələb olunur.",
+      "Praktik məşğələlərdə təmiz tibbi xalat və ya təlim forması, qapalı ayaqqabı geyinmək məcburidir.",
+      "Təlim zalında və simulyasiya otaqlarında mobil telefonlar səssiz rejimdə saxlanılmalıdır.",
+      "Təlimçinin icazəsi olmadan səs, foto və video çəkilişi qadağandır.",
+      "Manekenlər, simulyatorlar və cihazlar yalnız təlimçinin göstərişi ilə istifadə olunmalıdır.",
+      "Təlim müddətinin ən azı 90 %-də iştirak edən şəxslərə sertifikat/iştirak sənədi verilir.",
+      "Təşkilatçı müəssisənin daxili nizam-intizam, infeksiya nəzarəti və əmək təhlükəsizliyi qaydalarına riayət olunmalıdır.",
+      "Müəssisənin ərazisində siqaret çəkmək və spirtli içki qəbul etmək qadağandır."
+    ],
+    "qeydiyyat": "Onlayn qeydiyyat təlimdən ən geci 5 iş günü əvvəl; yerlər qeydiyyat ardıcıllığı ilə doldurulur. Ödəniş 3 iş günü ərzində təsdiqlənməlidir. Ləğv zamanı təlimdən 3 gün əvvələ qədər ödənişin 100 %-i qaytarılır."
+  },
+  {
+    "id": "TLM-2027-03-4",
+    "ad": "Allergik xəstəliklərin diaqnostikası",
+    "telimci": "Lamiyə Rəhimova",
+    "teskilatci": "Qafqaz Klinik Təlim Akademiyası",
+    "mekan": "Bakı, Yasamal rayonu, H. Cavid pr. 61, Simulyasiya mərkəzi",
+    "baslama": "2027-03-17",
+    "bitme": "2027-03-17",
+    "ay": "Mart",
+    "muddet_gun": 1,
+    "gunluk_saat": "09:30–16:30",
+    "sahalar": [
+      "Allergologiya",
+      "İmmunologiya",
+      "Pediatriya"
+    ],
+    "ddt_bali": 7,
+    "qiymet_azn": 85,
+    "max_istirakci": 35,
+    "sertifikat": true,
+    "sertifikat_novu": "Dövlət tibbi təkmilləşmə sertifikatı (DDT balı ilə)",
+    "tesvir": "Allergik reaksiyaların və anafilaksiyanın tanınması və müalicəsi.",
+    "proqram": [
+      {
+        "gun": 1,
+        "movzular": [
+          "Allergik reaksiya tipləri",
+          "Dəri testləri və laborator müayinələr",
+          "Anafilaksiyada təcili yardım",
+          "İmmunoterapiya əsasları"
+        ]
+      }
+    ],
+    "xususi_qayda": "Anafilaksiya simulyasiyasında epinefrin avtoinjektor trenajorlarından istifadə olunur.",
+    "umumi_qaydalar": [
+      "Təlim günü ən geci 08:45-də qeydiyyat masasında iştirakçı vəsiqəsi (və ya şəxsiyyət vəsiqəsi) ilə qeydiyyatdan keçmək tələb olunur.",
+      "Praktik məşğələlərdə təmiz tibbi xalat və ya təlim forması, qapalı ayaqqabı geyinmək məcburidir.",
+      "Təlim zalında və simulyasiya otaqlarında mobil telefonlar səssiz rejimdə saxlanılmalıdır.",
+      "Təlimçinin icazəsi olmadan səs, foto və video çəkilişi qadağandır.",
+      "Manekenlər, simulyatorlar və cihazlar yalnız təlimçinin göstərişi ilə istifadə olunmalıdır.",
+      "Təlim müddətinin ən azı 90 %-də iştirak edən şəxslərə sertifikat/iştirak sənədi verilir.",
+      "Təşkilatçı müəssisənin daxili nizam-intizam, infeksiya nəzarəti və əmək təhlükəsizliyi qaydalarına riayət olunmalıdır.",
+      "Müəssisənin ərazisində siqaret çəkmək və spirtli içki qəbul etmək qadağandır."
+    ],
+    "qeydiyyat": "Onlayn qeydiyyat təlimdən ən geci 5 iş günü əvvəl; yerlər qeydiyyat ardıcıllığı ilə doldurulur. Ödəniş 3 iş günü ərzində təsdiqlənməlidir. Ləğv zamanı təlimdən 3 gün əvvələ qədər ödənişin 100 %-i qaytarılır."
+  },
+  {
+    "id": "TLM-2027-03-5",
+    "ad": "Ağrı sindromunun idarə olunması",
+    "telimci": "Orxan Hacıyev",
+    "teskilatci": "Azərmed Peşəkar İnkişaf İnstitutu",
+    "mekan": "Bakı, Xətai rayonu, Ə. Rəcəbli küç. 9, Konfrans zalı",
+    "baslama": "2027-03-30",
+    "bitme": "2027-03-31",
+    "ay": "Mart",
+    "muddet_gun": 2,
+    "gunluk_saat": "09:00–17:00",
+    "sahalar": [
+      "Nevrologiya",
+      "Anesteziologiya",
+      "Reabilitasiya"
+    ],
+    "ddt_bali": 11,
+    "qiymet_azn": 160,
+    "max_istirakci": 28,
+    "sertifikat": true,
+    "sertifikat_novu": "Dövlət tibbi təkmilləşmə sertifikatı (DDT balı ilə)",
+    "tesvir": "Kəskin və xroniki ağrının multimodal müalicəsi.",
+    "proqram": [
+      {
+        "gun": 1,
+        "movzular": [
+          "Ağrının klassifikasiyası",
+          "Analgetiklər və adjuvantlar"
+        ]
+      },
+      {
+        "gun": 2,
+        "movzular": [
+          "Blokadalar və ağrı alqoritmləri",
+          "Klinik hallar və reabilitasiya yanaşması"
+        ]
+      }
+    ],
+    "xususi_qayda": "Opioid preparatlarla bağlı müzakirələr yalnız elmi çərçivədə aparılır.",
+    "umumi_qaydalar": [
+      "Təlim günü ən geci 08:45-də qeydiyyat masasında iştirakçı vəsiqəsi (və ya şəxsiyyət vəsiqəsi) ilə qeydiyyatdan keçmək tələb olunur.",
+      "Praktik məşğələlərdə təmiz tibbi xalat və ya təlim forması, qapalı ayaqqabı geyinmək məcburidir.",
+      "Təlim zalında və simulyasiya otaqlarında mobil telefonlar səssiz rejimdə saxlanılmalıdır.",
+      "Təlimçinin icazəsi olmadan səs, foto və video çəkilişi qadağandır.",
+      "Manekenlər, simulyatorlar və cihazlar yalnız təlimçinin göstərişi ilə istifadə olunmalıdır.",
+      "Təlim müddətinin ən azı 90 %-də iştirak edən şəxslərə sertifikat/iştirak sənədi verilir.",
+      "Təşkilatçı müəssisənin daxili nizam-intizam, infeksiya nəzarəti və əmək təhlükəsizliyi qaydalarına riayət olunmalıdır.",
+      "Müəssisənin ərazisində siqaret çəkmək və spirtli içki qəbul etmək qadağandır."
+    ],
+    "qeydiyyat": "Onlayn qeydiyyat təlimdən ən geci 5 iş günü əvvəl; yerlər qeydiyyat ardıcıllığı ilə doldurulur. Ödəniş 3 iş günü ərzində təsdiqlənməlidir. Ləğv zamanı təlimdən 3 gün əvvələ qədər ödənişin 100 %-i qaytarılır."
+  },
+  {
+    "id": "TLM-2027-04-1",
+    "ad": "Bronxial astma və XOAX müasir yanaşma",
+    "telimci": "Səadət Vəliyeva",
+    "teskilatci": "Xəzər Tibb Təlim və Sertifikasiya Mərkəzi",
+    "mekan": "Bakı, Nərimanov rayonu, Əhməd Rəcəbli küç. 27, Praktik məşğələ otaqları",
+    "baslama": "2027-04-06",
+    "bitme": "2027-04-06",
+    "ay": "Aprel",
+    "muddet_gun": 1,
+    "gunluk_saat": "09:30–16:30",
+    "sahalar": [
+      "Pulmonologiya",
+      "Ailə həkimliyi",
+      "Daxili xəstəliklər"
+    ],
+    "ddt_bali": 8,
+    "qiymet_azn": 95,
+    "max_istirakci": 40,
+    "sertifikat": true,
+    "sertifikat_novu": "Dövlət tibbi təkmilləşmə sertifikatı (DDT balı ilə)",
+    "tesvir": "Astma və XOAX-ın diaqnostikası, spirometriya və inhalyasiya terapiyası.",
+    "proqram": [
+      {
+        "gun": 1,
+        "movzular": [
+          "Spirometriya və nəticələrin şərhi",
+          "Terapiya pillələri",
+          "İnhalyator texnikası",
+          "Kəskinləşmənin idarə olunması"
+        ]
+      }
+    ],
+    "xususi_qayda": "İştirakçılar praktik hissədə birdəfəlik ağızlıqlardan istifadə edirlər.",
+    "umumi_qaydalar": [
+      "Təlim günü ən geci 08:45-də qeydiyyat masasında iştirakçı vəsiqəsi (və ya şəxsiyyət vəsiqəsi) ilə qeydiyyatdan keçmək tələb olunur.",
+      "Praktik məşğələlərdə təmiz tibbi xalat və ya təlim forması, qapalı ayaqqabı geyinmək məcburidir.",
+      "Təlim zalında və simulyasiya otaqlarında mobil telefonlar səssiz rejimdə saxlanılmalıdır.",
+      "Təlimçinin icazəsi olmadan səs, foto və video çəkilişi qadağandır.",
+      "Manekenlər, simulyatorlar və cihazlar yalnız təlimçinin göstərişi ilə istifadə olunmalıdır.",
+      "Təlim müddətinin ən azı 90 %-də iştirak edən şəxslərə sertifikat/iştirak sənədi verilir.",
+      "Təşkilatçı müəssisənin daxili nizam-intizam, infeksiya nəzarəti və əmək təhlükəsizliyi qaydalarına riayət olunmalıdır.",
+      "Müəssisənin ərazisində siqaret çəkmək və spirtli içki qəbul etmək qadağandır."
+    ],
+    "qeydiyyat": "Onlayn qeydiyyat təlimdən ən geci 5 iş günü əvvəl; yerlər qeydiyyat ardıcıllığı ilə doldurulur. Ödəniş 3 iş günü ərzində təsdiqlənməlidir. Ləğv zamanı təlimdən 3 gün əvvələ qədər ödənişin 100 %-i qaytarılır."
+  },
+  {
+    "id": "TLM-2027-04-2",
+    "ad": "Anesteziyada hava yolu idarəsi",
+    "telimci": "Zaur Kərimov",
+    "teskilatci": "Sumqayıt Regional Tibbi Təlim Mərkəzi",
+    "mekan": "Sumqayıt, 15-ci mkr., Tibb kampusu, Təlim bloku",
+    "baslama": "2027-04-07",
+    "bitme": "2027-04-08",
+    "ay": "Aprel",
+    "muddet_gun": 2,
+    "gunluk_saat": "09:00–17:00",
+    "sahalar": [
+      "Anesteziologiya-reanimatologiya",
+      "Otorinolarinqologiya"
+    ],
+    "ddt_bali": 14,
+    "qiymet_azn": 220,
+    "max_istirakci": 16,
+    "sertifikat": true,
+    "sertifikat_novu": "Dövlət tibbi təkmilləşmə sertifikatı (DDT balı ilə)",
+    "tesvir": "Çətin hava yolu alqoritmləri, videolaringoskopiya və supraqlottik cihazlar.",
+    "proqram": [
+      {
+        "gun": 1,
+        "movzular": [
+          "Hava yolunun qiymətləndirilməsi",
+          "Videolaringoskopiya"
+        ]
+      },
+      {
+        "gun": 2,
+        "movzular": [
+          "Çətin intubasiya alqoritmləri",
+          "Təcili cərrahi hava yolu (cricothyrotomy) simulyasiyası"
+        ]
+      }
+    ],
+    "xususi_qayda": "Laringoskop və fiberoptik cihazlar hər istifadədən sonra təlimçiyə təhvil verilir.",
+    "umumi_qaydalar": [
+      "Təlim günü ən geci 08:45-də qeydiyyat masasında iştirakçı vəsiqəsi (və ya şəxsiyyət vəsiqəsi) ilə qeydiyyatdan keçmək tələb olunur.",
+      "Praktik məşğələlərdə təmiz tibbi xalat və ya təlim forması, qapalı ayaqqabı geyinmək məcburidir.",
+      "Təlim zalında və simulyasiya otaqlarında mobil telefonlar səssiz rejimdə saxlanılmalıdır.",
+      "Təlimçinin icazəsi olmadan səs, foto və video çəkilişi qadağandır.",
+      "Manekenlər, simulyatorlar və cihazlar yalnız təlimçinin göstərişi ilə istifadə olunmalıdır.",
+      "Təlim müddətinin ən azı 90 %-də iştirak edən şəxslərə sertifikat/iştirak sənədi verilir.",
+      "Təşkilatçı müəssisənin daxili nizam-intizam, infeksiya nəzarəti və əmək təhlükəsizliyi qaydalarına riayət olunmalıdır.",
+      "Müəssisənin ərazisində siqaret çəkmək və spirtli içki qəbul etmək qadağandır."
+    ],
+    "qeydiyyat": "Onlayn qeydiyyat təlimdən ən geci 5 iş günü əvvəl; yerlər qeydiyyat ardıcıllığı ilə doldurulur. Ödəniş 3 iş günü ərzində təsdiqlənməlidir. Ləğv zamanı təlimdən 3 gün əvvələ qədər ödənişin 100 %-i qaytarılır."
+  },
+  {
+    "id": "TLM-2027-04-3",
+    "ad": "Mama-ginekologiyada təcili vəziyyətlər",
+    "telimci": "Nigar Abbasova",
+    "teskilatci": "Gəncə Tibbi Bilik Mərkəzi",
+    "mekan": "Gəncə, Atatürk pr. 120, Təlim mərkəzi",
+    "baslama": "2027-04-13",
+    "bitme": "2027-04-14",
+    "ay": "Aprel",
+    "muddet_gun": 2,
+    "gunluk_saat": "09:00–17:00",
+    "sahalar": [
+      "Mama-ginekologiya",
+      "Təcili yardım",
+      "Anesteziologiya"
+    ],
+    "ddt_bali": 15,
+    "qiymet_azn": 230,
+    "max_istirakci": 20,
+    "sertifikat": true,
+    "sertifikat_novu": "Dövlət tibbi təkmilləşmə sertifikatı (DDT balı ilə)",
+    "tesvir": "Doğuşdan sonrakı qanaxma, preeklampsiya və eklampsiyanın idarə olunması.",
+    "proqram": [
+      {
+        "gun": 1,
+        "movzular": [
+          "Obstetrik qanaxmalar",
+          "Preeklampsiya və eklampsiya"
+        ]
+      },
+      {
+        "gun": 2,
+        "movzular": [
+          "Çiyin distosiyası və simulyasiya",
+          "Komanda işi və kommunikasiya"
+        ]
+      }
+    ],
+    "xususi_qayda": "Ssenarilər real hadisələr əsasında qurulur, lakin şəxsi məlumatlar tam anonimdir.",
+    "umumi_qaydalar": [
+      "Təlim günü ən geci 08:45-də qeydiyyat masasında iştirakçı vəsiqəsi (və ya şəxsiyyət vəsiqəsi) ilə qeydiyyatdan keçmək tələb olunur.",
+      "Praktik məşğələlərdə təmiz tibbi xalat və ya təlim forması, qapalı ayaqqabı geyinmək məcburidir.",
+      "Təlim zalında və simulyasiya otaqlarında mobil telefonlar səssiz rejimdə saxlanılmalıdır.",
+      "Təlimçinin icazəsi olmadan səs, foto və video çəkilişi qadağandır.",
+      "Manekenlər, simulyatorlar və cihazlar yalnız təlimçinin göstərişi ilə istifadə olunmalıdır.",
+      "Təlim müddətinin ən azı 90 %-də iştirak edən şəxslərə sertifikat/iştirak sənədi verilir.",
+      "Təşkilatçı müəssisənin daxili nizam-intizam, infeksiya nəzarəti və əmək təhlükəsizliyi qaydalarına riayət olunmalıdır.",
+      "Müəssisənin ərazisində siqaret çəkmək və spirtli içki qəbul etmək qadağandır."
+    ],
+    "qeydiyyat": "Onlayn qeydiyyat təlimdən ən geci 5 iş günü əvvəl; yerlər qeydiyyat ardıcıllığı ilə doldurulur. Ödəniş 3 iş günü ərzində təsdiqlənməlidir. Ləğv zamanı təlimdən 3 gün əvvələ qədər ödənişin 100 %-i qaytarılır."
+  },
+  {
+    "id": "TLM-2027-04-4",
+    "ad": "Tibbi laborator göstəricilərin şərhi",
+    "telimci": "Aytən Nəsirova",
+    "teskilatci": "Bakı Tibbi Təkmilləşdirmə Mərkəzi",
+    "mekan": "Bakı, Nəsimi rayonu, Səməd Vurğun küç. 14, Təlim korpusu, 2-ci mərtəbə",
+    "baslama": "2027-04-20",
+    "bitme": "2027-04-20",
+    "ay": "Aprel",
+    "muddet_gun": 1,
+    "gunluk_saat": "09:30–16:30",
+    "sahalar": [
+      "Daxili xəstəliklər",
+      "Ailə həkimliyi",
+      "Laborator diaqnostika"
+    ],
+    "ddt_bali": 6,
+    "qiymet_azn": 70,
+    "max_istirakci": 55,
+    "sertifikat": false,
+    "sertifikat_novu": "Sertifikat verilmir (yalnız iştirak məktubu)",
+    "tesvir": "Ən çox istifadə olunan laborator analizlərin klinik şərhi.",
+    "proqram": [
+      {
+        "gun": 1,
+        "movzular": [
+          "Qanın ümumi analizi və biokimya",
+          "Koaqulyasiya göstəriciləri",
+          "Hormon və yoluxucu markerlər",
+          "Klinik hallar üzrə təhlil"
+        ]
+      }
+    ],
+    "xususi_qayda": "Təlimdə istifadə olunan nümunə nəticələr fiktivdir.",
+    "umumi_qaydalar": [
+      "Təlim günü ən geci 08:45-də qeydiyyat masasında iştirakçı vəsiqəsi (və ya şəxsiyyət vəsiqəsi) ilə qeydiyyatdan keçmək tələb olunur.",
+      "Praktik məşğələlərdə təmiz tibbi xalat və ya təlim forması, qapalı ayaqqabı geyinmək məcburidir.",
+      "Təlim zalında və simulyasiya otaqlarında mobil telefonlar səssiz rejimdə saxlanılmalıdır.",
+      "Təlimçinin icazəsi olmadan səs, foto və video çəkilişi qadağandır.",
+      "Manekenlər, simulyatorlar və cihazlar yalnız təlimçinin göstərişi ilə istifadə olunmalıdır.",
+      "Təlim müddətinin ən azı 90 %-də iştirak edən şəxslərə sertifikat/iştirak sənədi verilir.",
+      "Təşkilatçı müəssisənin daxili nizam-intizam, infeksiya nəzarəti və əmək təhlükəsizliyi qaydalarına riayət olunmalıdır.",
+      "Müəssisənin ərazisində siqaret çəkmək və spirtli içki qəbul etmək qadağandır."
+    ],
+    "qeydiyyat": "Onlayn qeydiyyat təlimdən ən geci 5 iş günü əvvəl; yerlər qeydiyyat ardıcıllığı ilə doldurulur. Ödəniş 3 iş günü ərzində təsdiqlənməlidir. Ləğv zamanı təlimdən 3 gün əvvələ qədər ödənişin 100 %-i qaytarılır."
+  },
+  {
+    "id": "TLM-2027-04-5",
+    "ad": "Yaşlılarda polifarmasiya və dərman təhlükəsizliyi",
+    "telimci": "Tofiq Süleymanov",
+    "teskilatci": "Qafqaz Klinik Təlim Akademiyası",
+    "mekan": "Bakı, Yasamal rayonu, H. Cavid pr. 61, Simulyasiya mərkəzi",
+    "baslama": "2027-04-22",
+    "bitme": "2027-04-22",
+    "ay": "Aprel",
+    "muddet_gun": 1,
+    "gunluk_saat": "09:30–16:30",
+    "sahalar": [
+      "Geriatriya",
+      "Ailə həkimliyi",
+      "Daxili xəstəliklər"
+    ],
+    "ddt_bali": 7,
+    "qiymet_azn": 80,
+    "max_istirakci": 45,
+    "sertifikat": true,
+    "sertifikat_novu": "Dövlət tibbi təkmilləşmə sertifikatı (DDT balı ilə)",
+    "tesvir": "Yaşlı xəstələrdə dərman qarşılıqlı təsirləri və deprescribing prinsipləri.",
+    "proqram": [
+      {
+        "gun": 1,
+        "movzular": [
+          "Yaşla bağlı farmakokinetik dəyişikliklər",
+          "Beers meyarları",
+          "Dərman qarşılıqlı təsirləri",
+          "Deprescribing alqoritmi"
+        ]
+      }
+    ],
+    "xususi_qayda": "Reçeteyə dair müzakirələrdə klinik rəhbərliklərə istinad zəruridir.",
+    "umumi_qaydalar": [
+      "Təlim günü ən geci 08:45-də qeydiyyat masasında iştirakçı vəsiqəsi (və ya şəxsiyyət vəsiqəsi) ilə qeydiyyatdan keçmək tələb olunur.",
+      "Praktik məşğələlərdə təmiz tibbi xalat və ya təlim forması, qapalı ayaqqabı geyinmək məcburidir.",
+      "Təlim zalında və simulyasiya otaqlarında mobil telefonlar səssiz rejimdə saxlanılmalıdır.",
+      "Təlimçinin icazəsi olmadan səs, foto və video çəkilişi qadağandır.",
+      "Manekenlər, simulyatorlar və cihazlar yalnız təlimçinin göstərişi ilə istifadə olunmalıdır.",
+      "Təlim müddətinin ən azı 90 %-də iştirak edən şəxslərə sertifikat/iştirak sənədi verilir.",
+      "Təşkilatçı müəssisənin daxili nizam-intizam, infeksiya nəzarəti və əmək təhlükəsizliyi qaydalarına riayət olunmalıdır.",
+      "Müəssisənin ərazisində siqaret çəkmək və spirtli içki qəbul etmək qadağandır."
+    ],
+    "qeydiyyat": "Onlayn qeydiyyat təlimdən ən geci 5 iş günü əvvəl; yerlər qeydiyyat ardıcıllığı ilə doldurulur. Ödəniş 3 iş günü ərzində təsdiqlənməlidir. Ləğv zamanı təlimdən 3 gün əvvələ qədər ödənişin 100 %-i qaytarılır."
+  },
+  {
+    "id": "TLM-2027-05-1",
+    "ad": "İnsult: ilk saatların idarə olunması",
+    "telimci": "Ceyhun Mirzəyev",
+    "teskilatci": "Azərmed Peşəkar İnkişaf İnstitutu",
+    "mekan": "Bakı, Xətai rayonu, Ə. Rəcəbli küç. 9, Konfrans zalı",
+    "baslama": "2027-05-04",
+    "bitme": "2027-05-05",
+    "ay": "May",
+    "muddet_gun": 2,
+    "gunluk_saat": "09:00–17:00",
+    "sahalar": [
+      "Nevrologiya",
+      "Təcili yardım",
+      "Reanimatologiya"
+    ],
+    "ddt_bali": 13,
+    "qiymet_azn": 180,
+    "max_istirakci": 26,
+    "sertifikat": true,
+    "sertifikat_novu": "Dövlət tibbi təkmilləşmə sertifikatı (DDT balı ilə)",
+    "tesvir": "İskemik və hemorragik insultun erkən diaqnostikası, trombolizis meyarları.",
+    "proqram": [
+      {
+        "gun": 1,
+        "movzular": [
+          "NIHSS şkalası",
+          "Görüntüləmə metodları"
+        ]
+      },
+      {
+        "gun": 2,
+        "movzular": [
+          "Trombolizis və trombektomiya göstərişləri",
+          "İnsult komandası ssenariləri"
+        ]
+      }
+    ],
+    "xususi_qayda": "NIHSS praktik testindən keçmək məcburidir.",
+    "umumi_qaydalar": [
+      "Təlim günü ən geci 08:45-də qeydiyyat masasında iştirakçı vəsiqəsi (və ya şəxsiyyət vəsiqəsi) ilə qeydiyyatdan keçmək tələb olunur.",
+      "Praktik məşğələlərdə təmiz tibbi xalat və ya təlim forması, qapalı ayaqqabı geyinmək məcburidir.",
+      "Təlim zalında və simulyasiya otaqlarında mobil telefonlar səssiz rejimdə saxlanılmalıdır.",
+      "Təlimçinin icazəsi olmadan səs, foto və video çəkilişi qadağandır.",
+      "Manekenlər, simulyatorlar və cihazlar yalnız təlimçinin göstərişi ilə istifadə olunmalıdır.",
+      "Təlim müddətinin ən azı 90 %-də iştirak edən şəxslərə sertifikat/iştirak sənədi verilir.",
+      "Təşkilatçı müəssisənin daxili nizam-intizam, infeksiya nəzarəti və əmək təhlükəsizliyi qaydalarına riayət olunmalıdır.",
+      "Müəssisənin ərazisində siqaret çəkmək və spirtli içki qəbul etmək qadağandır."
+    ],
+    "qeydiyyat": "Onlayn qeydiyyat təlimdən ən geci 5 iş günü əvvəl; yerlər qeydiyyat ardıcıllığı ilə doldurulur. Ödəniş 3 iş günü ərzində təsdiqlənməlidir. Ləğv zamanı təlimdən 3 gün əvvələ qədər ödənişin 100 %-i qaytarılır."
+  },
+  {
+    "id": "TLM-2027-05-2",
+    "ad": "Endoskopiyada təhlükəsizlik və sedasiya",
+    "telimci": "Xəyalə Orucova",
+    "teskilatci": "Xəzər Tibb Təlim və Sertifikasiya Mərkəzi",
+    "mekan": "Bakı, Nərimanov rayonu, Əhməd Rəcəbli küç. 27, Praktik məşğələ otaqları",
+    "baslama": "2027-05-05",
+    "bitme": "2027-05-05",
+    "ay": "May",
+    "muddet_gun": 1,
+    "gunluk_saat": "09:30–16:30",
+    "sahalar": [
+      "Qastroenteroloqlar",
+      "Anesteziologiya",
+      "Cərrahlıq"
+    ],
+    "ddt_bali": 8,
+    "qiymet_azn": 140,
+    "max_istirakci": 18,
+    "sertifikat": true,
+    "sertifikat_novu": "Dövlət tibbi təkmilləşmə sertifikatı (DDT balı ilə)",
+    "tesvir": "Endoskopik müdaxilələr zamanı monitorinq və sedasiya prinsipləri.",
+    "proqram": [
+      {
+        "gun": 1,
+        "movzular": [
+          "Sedasiya dərəcələri",
+          "Monitorinq standartları",
+          "Ağırlaşmalar və profilaktika",
+          "Endoskopik avadanlığın dezinfeksiyası"
+        ]
+      }
+    ],
+    "xususi_qayda": "Dezinfeksiya otağına yalnız xüsusi qoruyucu vasitələrlə daxil olmaq olar.",
+    "umumi_qaydalar": [
+      "Təlim günü ən geci 08:45-də qeydiyyat masasında iştirakçı vəsiqəsi (və ya şəxsiyyət vəsiqəsi) ilə qeydiyyatdan keçmək tələb olunur.",
+      "Praktik məşğələlərdə təmiz tibbi xalat və ya təlim forması, qapalı ayaqqabı geyinmək məcburidir.",
+      "Təlim zalında və simulyasiya otaqlarında mobil telefonlar səssiz rejimdə saxlanılmalıdır.",
+      "Təlimçinin icazəsi olmadan səs, foto və video çəkilişi qadağandır.",
+      "Manekenlər, simulyatorlar və cihazlar yalnız təlimçinin göstərişi ilə istifadə olunmalıdır.",
+      "Təlim müddətinin ən azı 90 %-də iştirak edən şəxslərə sertifikat/iştirak sənədi verilir.",
+      "Təşkilatçı müəssisənin daxili nizam-intizam, infeksiya nəzarəti və əmək təhlükəsizliyi qaydalarına riayət olunmalıdır.",
+      "Müəssisənin ərazisində siqaret çəkmək və spirtli içki qəbul etmək qadağandır."
+    ],
+    "qeydiyyat": "Onlayn qeydiyyat təlimdən ən geci 5 iş günü əvvəl; yerlər qeydiyyat ardıcıllığı ilə doldurulur. Ödəniş 3 iş günü ərzində təsdiqlənməlidir. Ləğv zamanı təlimdən 3 gün əvvələ qədər ödənişin 100 %-i qaytarılır."
+  },
+  {
+    "id": "TLM-2027-05-3",
+    "ad": "Stomatologiyada lokal anesteziya və təcili hallar",
+    "telimci": "Samir Qurbanov",
+    "teskilatci": "Sumqayıt Regional Tibbi Təlim Mərkəzi",
+    "mekan": "Sumqayıt, 15-ci mkr., Tibb kampusu, Təlim bloku",
+    "baslama": "2027-05-11",
+    "bitme": "2027-05-11",
+    "ay": "May",
+    "muddet_gun": 1,
+    "gunluk_saat": "09:30–16:30",
+    "sahalar": [
+      "Stomatologiya",
+      "Ağız-üz cərrahlığı"
+    ],
+    "ddt_bali": 7,
+    "qiymet_azn": 90,
+    "max_istirakci": 35,
+    "sertifikat": true,
+    "sertifikat_novu": "Dövlət tibbi təkmilləşmə sertifikatı (DDT balı ilə)",
+    "tesvir": "Diş müalicəsində anesteziya texnikaları və kabinetdə baş verən təcili hallar.",
+    "proqram": [
+      {
+        "gun": 1,
+        "movzular": [
+          "Lokal anestetiklər",
+          "Blokada texnikaları",
+          "Sinkop, anafilaksiya, bronxospazm",
+          "Kabinetdə reanimasiya avadanlığı"
+        ]
+      }
+    ],
+    "xususi_qayda": "Praktik hissədə yalnız birdəfəlik iynə və şpritslərdən istifadə olunur.",
+    "umumi_qaydalar": [
+      "Təlim günü ən geci 08:45-də qeydiyyat masasında iştirakçı vəsiqəsi (və ya şəxsiyyət vəsiqəsi) ilə qeydiyyatdan keçmək tələb olunur.",
+      "Praktik məşğələlərdə təmiz tibbi xalat və ya təlim forması, qapalı ayaqqabı geyinmək məcburidir.",
+      "Təlim zalında və simulyasiya otaqlarında mobil telefonlar səssiz rejimdə saxlanılmalıdır.",
+      "Təlimçinin icazəsi olmadan səs, foto və video çəkilişi qadağandır.",
+      "Manekenlər, simulyatorlar və cihazlar yalnız təlimçinin göstərişi ilə istifadə olunmalıdır.",
+      "Təlim müddətinin ən azı 90 %-də iştirak edən şəxslərə sertifikat/iştirak sənədi verilir.",
+      "Təşkilatçı müəssisənin daxili nizam-intizam, infeksiya nəzarəti və əmək təhlükəsizliyi qaydalarına riayət olunmalıdır.",
+      "Müəssisənin ərazisində siqaret çəkmək və spirtli içki qəbul etmək qadağandır."
+    ],
+    "qeydiyyat": "Onlayn qeydiyyat təlimdən ən geci 5 iş günü əvvəl; yerlər qeydiyyat ardıcıllığı ilə doldurulur. Ödəniş 3 iş günü ərzində təsdiqlənməlidir. Ləğv zamanı təlimdən 3 gün əvvələ qədər ödənişin 100 %-i qaytarılır."
+  },
+  {
+    "id": "TLM-2027-05-4",
+    "ad": "Psixi sağlamlıq: depressiya və anksiyetenin ilkin tibbi yardımı",
+    "telimci": "Leyla Əsgərova",
+    "teskilatci": "Gəncə Tibbi Bilik Mərkəzi",
+    "mekan": "Gəncə, Atatürk pr. 120, Təlim mərkəzi",
+    "baslama": "2027-05-18",
+    "bitme": "2027-05-18",
+    "ay": "May",
+    "muddet_gun": 1,
+    "gunluk_saat": "09:30–16:30",
+    "sahalar": [
+      "Psixiatriya",
+      "Ailə həkimliyi",
+      "Nevrologiya"
+    ],
+    "ddt_bali": 6,
+    "qiymet_azn": 75,
+    "max_istirakci": 40,
+    "sertifikat": true,
+    "sertifikat_novu": "İştirak sertifikatı",
+    "tesvir": "Ailə həkimliyi səviyyəsində psixi pozuntuların tanınması və yönləndirmə.",
+    "proqram": [
+      {
+        "gun": 1,
+        "movzular": [
+          "PHQ-9 və GAD-7 şkalaları",
+          "Ümumi müalicə prinsipləri",
+          "Suisid riskinin qiymətləndirilməsi",
+          "Müraciət və əməkdaşlıq yolları"
+        ]
+      }
+    ],
+    "xususi_qayda": "Bu təlimdə həssas mövzular müzakirə olunur; hörmət və məxfilik qaydalarına əməl edilməlidir.",
+    "umumi_qaydalar": [
+      "Təlim günü ən geci 08:45-də qeydiyyat masasında iştirakçı vəsiqəsi (və ya şəxsiyyət vəsiqəsi) ilə qeydiyyatdan keçmək tələb olunur.",
+      "Praktik məşğələlərdə təmiz tibbi xalat və ya təlim forması, qapalı ayaqqabı geyinmək məcburidir.",
+      "Təlim zalında və simulyasiya otaqlarında mobil telefonlar səssiz rejimdə saxlanılmalıdır.",
+      "Təlimçinin icazəsi olmadan səs, foto və video çəkilişi qadağandır.",
+      "Manekenlər, simulyatorlar və cihazlar yalnız təlimçinin göstərişi ilə istifadə olunmalıdır.",
+      "Təlim müddətinin ən azı 90 %-də iştirak edən şəxslərə sertifikat/iştirak sənədi verilir.",
+      "Təşkilatçı müəssisənin daxili nizam-intizam, infeksiya nəzarəti və əmək təhlükəsizliyi qaydalarına riayət olunmalıdır.",
+      "Müəssisənin ərazisində siqaret çəkmək və spirtli içki qəbul etmək qadağandır."
+    ],
+    "qeydiyyat": "Onlayn qeydiyyat təlimdən ən geci 5 iş günü əvvəl; yerlər qeydiyyat ardıcıllığı ilə doldurulur. Ödəniş 3 iş günü ərzində təsdiqlənməlidir. Ləğv zamanı təlimdən 3 gün əvvələ qədər ödənişin 100 %-i qaytarılır."
+  },
+  {
+    "id": "TLM-2027-05-5",
+    "ad": "Tibbi yardımda kommunikasiya və xəstə təhlükəsizliyi",
+    "telimci": "Murad Cabbarov",
+    "teskilatci": "Bakı Tibbi Təkmilləşdirmə Mərkəzi",
+    "mekan": "Bakı, Nəsimi rayonu, Səməd Vurğun küç. 14, Təlim korpusu, 2-ci mərtəbə",
+    "baslama": "2027-05-25",
+    "bitme": "2027-05-25",
+    "ay": "May",
+    "muddet_gun": 1,
+    "gunluk_saat": "09:30–16:30",
+    "sahalar": [
+      "Bütün ixtisaslar",
+      "Tibb bacıları"
+    ],
+    "ddt_bali": 5,
+    "qiymet_azn": 55,
+    "max_istirakci": 60,
+    "sertifikat": false,
+    "sertifikat_novu": "Sertifikat verilmir (yalnız iştirak məktubu)",
+    "tesvir": "Xəstə ilə effektiv ünsiyyət və təhlükəsizlik mədəniyyəti.",
+    "proqram": [
+      {
+        "gun": 1,
+        "movzular": [
+          "Aktiv dinləmə",
+          "Pis xəbərin çatdırılması",
+          "Təhvil-təslim (SBAR)",
+          "Hadisələrin hesabatlandırılması"
+        ]
+      }
+    ],
+    "xususi_qayda": "Rol oyunlarında iştirak məcburi deyil, lakin tövsiyə olunur.",
+    "umumi_qaydalar": [
+      "Təlim günü ən geci 08:45-də qeydiyyat masasında iştirakçı vəsiqəsi (və ya şəxsiyyət vəsiqəsi) ilə qeydiyyatdan keçmək tələb olunur.",
+      "Praktik məşğələlərdə təmiz tibbi xalat və ya təlim forması, qapalı ayaqqabı geyinmək məcburidir.",
+      "Təlim zalında və simulyasiya otaqlarında mobil telefonlar səssiz rejimdə saxlanılmalıdır.",
+      "Təlimçinin icazəsi olmadan səs, foto və video çəkilişi qadağandır.",
+      "Manekenlər, simulyatorlar və cihazlar yalnız təlimçinin göstərişi ilə istifadə olunmalıdır.",
+      "Təlim müddətinin ən azı 90 %-də iştirak edən şəxslərə sertifikat/iştirak sənədi verilir.",
+      "Təşkilatçı müəssisənin daxili nizam-intizam, infeksiya nəzarəti və əmək təhlükəsizliyi qaydalarına riayət olunmalıdır.",
+      "Müəssisənin ərazisində siqaret çəkmək və spirtli içki qəbul etmək qadağandır."
+    ],
+    "qeydiyyat": "Onlayn qeydiyyat təlimdən ən geci 5 iş günü əvvəl; yerlər qeydiyyat ardıcıllığı ilə doldurulur. Ödəniş 3 iş günü ərzində təsdiqlənməlidir. Ləğv zamanı təlimdən 3 gün əvvələ qədər ödənişin 100 %-i qaytarılır."
+  },
+  {
+    "id": "TLM-2027-06-1",
+    "ad": "Ürək çatışmazlığı: diaqnostika və müalicə",
+    "telimci": "Nurlan Əzimov",
+    "teskilatci": "Qafqaz Klinik Təlim Akademiyası",
+    "mekan": "Bakı, Yasamal rayonu, H. Cavid pr. 61, Simulyasiya mərkəzi",
+    "baslama": "2027-06-01",
+    "bitme": "2027-06-02",
+    "ay": "İyun",
+    "muddet_gun": 2,
+    "gunluk_saat": "09:00–17:00",
+    "sahalar": [
+      "Kardiologiya",
+      "Daxili xəstəliklər"
+    ],
+    "ddt_bali": 12,
+    "qiymet_azn": 170,
+    "max_istirakci": 30,
+    "sertifikat": true,
+    "sertifikat_novu": "Dövlət tibbi təkmilləşmə sertifikatı (DDT balı ilə)",
+    "tesvir": "Xroniki və kəskin ürək çatışmazlığında müasir müalicə protokolları.",
+    "proqram": [
+      {
+        "gun": 1,
+        "movzular": [
+          "Ehokardioqrafiya göstəriciləri",
+          "Dərman qrupları"
+        ]
+      },
+      {
+        "gun": 2,
+        "movzular": [
+          "Kəskin dekompensasiya",
+          "Cihaz terapiyası və reabilitasiya"
+        ]
+      }
+    ],
+    "xususi_qayda": "Ehokardioqrafiya hissəsində yalnız fantom və təlim videolarından istifadə edilir.",
+    "umumi_qaydalar": [
+      "Təlim günü ən geci 08:45-də qeydiyyat masasında iştirakçı vəsiqəsi (və ya şəxsiyyət vəsiqəsi) ilə qeydiyyatdan keçmək tələb olunur.",
+      "Praktik məşğələlərdə təmiz tibbi xalat və ya təlim forması, qapalı ayaqqabı geyinmək məcburidir.",
+      "Təlim zalında və simulyasiya otaqlarında mobil telefonlar səssiz rejimdə saxlanılmalıdır.",
+      "Təlimçinin icazəsi olmadan səs, foto və video çəkilişi qadağandır.",
+      "Manekenlər, simulyatorlar və cihazlar yalnız təlimçinin göstərişi ilə istifadə olunmalıdır.",
+      "Təlim müddətinin ən azı 90 %-də iştirak edən şəxslərə sertifikat/iştirak sənədi verilir.",
+      "Təşkilatçı müəssisənin daxili nizam-intizam, infeksiya nəzarəti və əmək təhlükəsizliyi qaydalarına riayət olunmalıdır.",
+      "Müəssisənin ərazisində siqaret çəkmək və spirtli içki qəbul etmək qadağandır."
+    ],
+    "qeydiyyat": "Onlayn qeydiyyat təlimdən ən geci 5 iş günü əvvəl; yerlər qeydiyyat ardıcıllığı ilə doldurulur. Ödəniş 3 iş günü ərzində təsdiqlənməlidir. Ləğv zamanı təlimdən 3 gün əvvələ qədər ödənişin 100 %-i qaytarılır."
+  },
+  {
+    "id": "TLM-2027-06-2",
+    "ad": "Cərrahiyyədə yaranın müalicəsi və tikiş texnikaları",
+    "telimci": "Ruslan Həsənli",
+    "teskilatci": "Azərmed Peşəkar İnkişaf İnstitutu",
+    "mekan": "Bakı, Xətai rayonu, Ə. Rəcəbli küç. 9, Konfrans zalı",
+    "baslama": "2027-06-08",
+    "bitme": "2027-06-08",
+    "ay": "İyun",
+    "muddet_gun": 1,
+    "gunluk_saat": "09:30–16:30",
+    "sahalar": [
+      "Cərrahlıq",
+      "Travmatologiya",
+      "Təcili yardım"
+    ],
+    "ddt_bali": 8,
+    "qiymet_azn": 110,
+    "max_istirakci": 20,
+    "sertifikat": true,
+    "sertifikat_novu": "Dövlət tibbi təkmilləşmə sertifikatı (DDT balı ilə)",
+    "tesvir": "Müxtəlif növ yaraların qiymətləndirilməsi və tikiş texnikalarının praktikası.",
+    "proqram": [
+      {
+        "gun": 1,
+        "movzular": [
+          "Yara növləri və sağalma mərhələləri",
+          "Lokal anesteziya",
+          "Əsas tikiş texnikaları",
+          "Yara baxımı və infeksiyadan qorunma"
+        ]
+      }
+    ],
+    "xususi_qayda": "Heyvan toxuması modellərində işləmək üçün tibbi əlcək məcburidir.",
+    "umumi_qaydalar": [
+      "Təlim günü ən geci 08:45-də qeydiyyat masasında iştirakçı vəsiqəsi (və ya şəxsiyyət vəsiqəsi) ilə qeydiyyatdan keçmək tələb olunur.",
+      "Praktik məşğələlərdə təmiz tibbi xalat və ya təlim forması, qapalı ayaqqabı geyinmək məcburidir.",
+      "Təlim zalında və simulyasiya otaqlarında mobil telefonlar səssiz rejimdə saxlanılmalıdır.",
+      "Təlimçinin icazəsi olmadan səs, foto və video çəkilişi qadağandır.",
+      "Manekenlər, simulyatorlar və cihazlar yalnız təlimçinin göstərişi ilə istifadə olunmalıdır.",
+      "Təlim müddətinin ən azı 90 %-də iştirak edən şəxslərə sertifikat/iştirak sənədi verilir.",
+      "Təşkilatçı müəssisənin daxili nizam-intizam, infeksiya nəzarəti və əmək təhlükəsizliyi qaydalarına riayət olunmalıdır.",
+      "Müəssisənin ərazisində siqaret çəkmək və spirtli içki qəbul etmək qadağandır."
+    ],
+    "qeydiyyat": "Onlayn qeydiyyat təlimdən ən geci 5 iş günü əvvəl; yerlər qeydiyyat ardıcıllığı ilə doldurulur. Ödəniş 3 iş günü ərzində təsdiqlənməlidir. Ləğv zamanı təlimdən 3 gün əvvələ qədər ödənişin 100 %-i qaytarılır."
+  },
+  {
+    "id": "TLM-2027-06-3",
+    "ad": "Pediatriyada vaksinasiya və immunizasiya təqvimi",
+    "telimci": "Sevinc Qədirova",
+    "teskilatci": "Xəzər Tibb Təlim və Sertifikasiya Mərkəzi",
+    "mekan": "Bakı, Nərimanov rayonu, Əhməd Rəcəbli küç. 27, Praktik məşğələ otaqları",
+    "baslama": "2027-06-14",
+    "bitme": "2027-06-14",
+    "ay": "İyun",
+    "muddet_gun": 1,
+    "gunluk_saat": "09:30–16:30",
+    "sahalar": [
+      "Pediatriya",
+      "Ailə həkimliyi",
+      "İnfeksionistlər"
+    ],
+    "ddt_bali": 6,
+    "qiymet_azn": 65,
+    "max_istirakci": 50,
+    "sertifikat": true,
+    "sertifikat_novu": "İştirak sertifikatı",
+    "tesvir": "Milli immunizasiya təqvimi, kontrendikasiyalar və əlavə təsirlərin idarəsi.",
+    "proqram": [
+      {
+        "gun": 1,
+        "movzular": [
+          "İmmunizasiya təqvimi",
+          "Kontrendikasiyalar",
+          "Əlavə təsirlərin qeydi",
+          "Valideynlərlə kommunikasiya"
+        ]
+      }
+    ],
+    "xususi_qayda": "Vaksin əleyhinə yanlış məlumatlara dair müzakirələr elmi əsaslarla aparılır.",
+    "umumi_qaydalar": [
+      "Təlim günü ən geci 08:45-də qeydiyyat masasında iştirakçı vəsiqəsi (və ya şəxsiyyət vəsiqəsi) ilə qeydiyyatdan keçmək tələb olunur.",
+      "Praktik məşğələlərdə təmiz tibbi xalat və ya təlim forması, qapalı ayaqqabı geyinmək məcburidir.",
+      "Təlim zalında və simulyasiya otaqlarında mobil telefonlar səssiz rejimdə saxlanılmalıdır.",
+      "Təlimçinin icazəsi olmadan səs, foto və video çəkilişi qadağandır.",
+      "Manekenlər, simulyatorlar və cihazlar yalnız təlimçinin göstərişi ilə istifadə olunmalıdır.",
+      "Təlim müddətinin ən azı 90 %-də iştirak edən şəxslərə sertifikat/iştirak sənədi verilir.",
+      "Təşkilatçı müəssisənin daxili nizam-intizam, infeksiya nəzarəti və əmək təhlükəsizliyi qaydalarına riayət olunmalıdır.",
+      "Müəssisənin ərazisində siqaret çəkmək və spirtli içki qəbul etmək qadağandır."
+    ],
+    "qeydiyyat": "Onlayn qeydiyyat təlimdən ən geci 5 iş günü əvvəl; yerlər qeydiyyat ardıcıllığı ilə doldurulur. Ödəniş 3 iş günü ərzində təsdiqlənməlidir. Ləğv zamanı təlimdən 3 gün əvvələ qədər ödənişin 100 %-i qaytarılır."
+  },
+  {
+    "id": "TLM-2027-06-4",
+    "ad": "Dermatoskopiya əsasları",
+    "telimci": "Günel Zeynalova",
+    "teskilatci": "Sumqayıt Regional Tibbi Təlim Mərkəzi",
+    "mekan": "Sumqayıt, 15-ci mkr., Tibb kampusu, Təlim bloku",
+    "baslama": "2027-06-15",
+    "bitme": "2027-06-15",
+    "ay": "İyun",
+    "muddet_gun": 1,
+    "gunluk_saat": "09:30–16:30",
+    "sahalar": [
+      "Dermatologiya",
+      "Onkologiya",
+      "Ailə həkimliyi"
+    ],
+    "ddt_bali": 7,
+    "qiymet_azn": 120,
+    "max_istirakci": 25,
+    "sertifikat": true,
+    "sertifikat_novu": "Dövlət tibbi təkmilləşmə sertifikatı (DDT balı ilə)",
+    "tesvir": "Dəri törəmələrinin dermatoskopik qiymətləndirilməsi və melanoma şübhəsi.",
+    "proqram": [
+      {
+        "gun": 1,
+        "movzular": [
+          "Dermatoskop texnikası",
+          "Xoşxassəli törəmələr",
+          "Melanoma meyarları (ABCD, 7-point)",
+          "Klinik görüntülərin təhlili"
+        ]
+      }
+    ],
+    "xususi_qayda": "Şəkillər yalnız təlim məqsədli göstərilir; yayımı qadağandır.",
+    "umumi_qaydalar": [
+      "Təlim günü ən geci 08:45-də qeydiyyat masasında iştirakçı vəsiqəsi (və ya şəxsiyyət vəsiqəsi) ilə qeydiyyatdan keçmək tələb olunur.",
+      "Praktik məşğələlərdə təmiz tibbi xalat və ya təlim forması, qapalı ayaqqabı geyinmək məcburidir.",
+      "Təlim zalında və simulyasiya otaqlarında mobil telefonlar səssiz rejimdə saxlanılmalıdır.",
+      "Təlimçinin icazəsi olmadan səs, foto və video çəkilişi qadağandır.",
+      "Manekenlər, simulyatorlar və cihazlar yalnız təlimçinin göstərişi ilə istifadə olunmalıdır.",
+      "Təlim müddətinin ən azı 90 %-də iştirak edən şəxslərə sertifikat/iştirak sənədi verilir.",
+      "Təşkilatçı müəssisənin daxili nizam-intizam, infeksiya nəzarəti və əmək təhlükəsizliyi qaydalarına riayət olunmalıdır.",
+      "Müəssisənin ərazisində siqaret çəkmək və spirtli içki qəbul etmək qadağandır."
+    ],
+    "qeydiyyat": "Onlayn qeydiyyat təlimdən ən geci 5 iş günü əvvəl; yerlər qeydiyyat ardıcıllığı ilə doldurulur. Ödəniş 3 iş günü ərzində təsdiqlənməlidir. Ləğv zamanı təlimdən 3 gün əvvələ qədər ödənişin 100 %-i qaytarılır."
+  },
+  {
+    "id": "TLM-2027-06-5",
+    "ad": "Yanıq xəstələrinin ilkin yardımı",
+    "telimci": "Eldar İsmayılov",
+    "teskilatci": "Gəncə Tibbi Bilik Mərkəzi",
+    "mekan": "Gəncə, Atatürk pr. 120, Təlim mərkəzi",
+    "baslama": "2027-06-28",
+    "bitme": "2027-06-29",
+    "ay": "İyun",
+    "muddet_gun": 2,
+    "gunluk_saat": "09:00–17:00",
+    "sahalar": [
+      "Təcili yardım",
+      "Cərrahlıq",
+      "Reanimatologiya"
+    ],
+    "ddt_bali": 13,
+    "qiymet_azn": 200,
+    "max_istirakci": 22,
+    "sertifikat": true,
+    "sertifikat_novu": "Dövlət tibbi təkmilləşmə sertifikatı (DDT balı ilə)",
+    "tesvir": "Yanıqların dərinlik və sahə qiymətləndirilməsi, maye terapiyası, ilkin yara baxımı.",
+    "proqram": [
+      {
+        "gun": 1,
+        "movzular": [
+          "Yanıq dərəcələri və sahə hesablanması",
+          "Parkland maye hesablaması"
+        ]
+      },
+      {
+        "gun": 2,
+        "movzular": [
+          "Hava yolu zədələnməsi",
+          "Yara örtükləri və yönləndirmə"
+        ]
+      }
+    ],
+    "xususi_qayda": "Praktikada steril yara örtüklərindən israfsız istifadə etmək tələb olunur.",
+    "umumi_qaydalar": [
+      "Təlim günü ən geci 08:45-də qeydiyyat masasında iştirakçı vəsiqəsi (və ya şəxsiyyət vəsiqəsi) ilə qeydiyyatdan keçmək tələb olunur.",
+      "Praktik məşğələlərdə təmiz tibbi xalat və ya təlim forması, qapalı ayaqqabı geyinmək məcburidir.",
+      "Təlim zalında və simulyasiya otaqlarında mobil telefonlar səssiz rejimdə saxlanılmalıdır.",
+      "Təlimçinin icazəsi olmadan səs, foto və video çəkilişi qadağandır.",
+      "Manekenlər, simulyatorlar və cihazlar yalnız təlimçinin göstərişi ilə istifadə olunmalıdır.",
+      "Təlim müddətinin ən azı 90 %-də iştirak edən şəxslərə sertifikat/iştirak sənədi verilir.",
+      "Təşkilatçı müəssisənin daxili nizam-intizam, infeksiya nəzarəti və əmək təhlükəsizliyi qaydalarına riayət olunmalıdır.",
+      "Müəssisənin ərazisində siqaret çəkmək və spirtli içki qəbul etmək qadağandır."
+    ],
+    "qeydiyyat": "Onlayn qeydiyyat təlimdən ən geci 5 iş günü əvvəl; yerlər qeydiyyat ardıcıllığı ilə doldurulur. Ödəniş 3 iş günü ərzində təsdiqlənməlidir. Ləğv zamanı təlimdən 3 gün əvvələ qədər ödənişin 100 %-i qaytarılır."
+  },
+  {
+    "id": "TLM-2027-07-1",
+    "ad": "Qabaqcıl travma dəstəyi: praktik simulyasiya",
+    "telimci": "Tural Həsənov",
+    "teskilatci": "Bakı Tibbi Təkmilləşdirmə Mərkəzi",
+    "mekan": "Bakı, Nəsimi rayonu, Səməd Vurğun küç. 14, Təlim korpusu, 2-ci mərtəbə",
+    "baslama": "2027-07-06",
+    "bitme": "2027-07-07",
+    "ay": "İyul",
+    "muddet_gun": 2,
+    "gunluk_saat": "09:00–17:00",
+    "sahalar": [
+      "Təcili yardım",
+      "Travmatologiya"
+    ],
+    "ddt_bali": 14,
+    "qiymet_azn": 260,
+    "max_istirakci": 18,
+    "sertifikat": true,
+    "sertifikat_novu": "Dövlət tibbi təkmilləşmə sertifikatı (DDT balı ilə)",
+    "tesvir": "Yüksək intensivlikli simulyasiya ssenariləri ilə komanda təlimi.",
+    "proqram": [
+      {
+        "gun": 1,
+        "movzular": [
+          "Briefinq və ssenari bölgüsü",
+          "Çoxsaylı travma ssenariləri"
+        ]
+      },
+      {
+        "gun": 2,
+        "movzular": [
+          "Qanaxmanın nəzarəti",
+          "Debriefinq və təkmilləşmə planı"
+        ]
+      }
+    ],
+    "xususi_qayda": "Ssenarilərdə hər iştirakçıya rol təyin olunur; rolun dəyişdirilməsi təlimçinin icazəsi ilə mümkündür.",
+    "umumi_qaydalar": [
+      "Təlim günü ən geci 08:45-də qeydiyyat masasında iştirakçı vəsiqəsi (və ya şəxsiyyət vəsiqəsi) ilə qeydiyyatdan keçmək tələb olunur.",
+      "Praktik məşğələlərdə təmiz tibbi xalat və ya təlim forması, qapalı ayaqqabı geyinmək məcburidir.",
+      "Təlim zalında və simulyasiya otaqlarında mobil telefonlar səssiz rejimdə saxlanılmalıdır.",
+      "Təlimçinin icazəsi olmadan səs, foto və video çəkilişi qadağandır.",
+      "Manekenlər, simulyatorlar və cihazlar yalnız təlimçinin göstərişi ilə istifadə olunmalıdır.",
+      "Təlim müddətinin ən azı 90 %-də iştirak edən şəxslərə sertifikat/iştirak sənədi verilir.",
+      "Təşkilatçı müəssisənin daxili nizam-intizam, infeksiya nəzarəti və əmək təhlükəsizliyi qaydalarına riayət olunmalıdır.",
+      "Müəssisənin ərazisində siqaret çəkmək və spirtli içki qəbul etmək qadağandır."
+    ],
+    "qeydiyyat": "Onlayn qeydiyyat təlimdən ən geci 5 iş günü əvvəl; yerlər qeydiyyat ardıcıllığı ilə doldurulur. Ödəniş 3 iş günü ərzində təsdiqlənməlidir. Ləğv zamanı təlimdən 3 gün əvvələ qədər ödənişin 100 %-i qaytarılır."
+  },
+  {
+    "id": "TLM-2027-07-2",
+    "ad": "Onkoloji xəstələrdə dəstəkləyici terapiya",
+    "telimci": "Mədinə Sadıqova",
+    "teskilatci": "Qafqaz Klinik Təlim Akademiyası",
+    "mekan": "Bakı, Yasamal rayonu, H. Cavid pr. 61, Simulyasiya mərkəzi",
+    "baslama": "2027-07-07",
+    "bitme": "2027-07-07",
+    "ay": "İyul",
+    "muddet_gun": 1,
+    "gunluk_saat": "09:30–16:30",
+    "sahalar": [
+      "Onkologiya",
+      "Hematologiya",
+      "Palliativ tibb"
+    ],
+    "ddt_bali": 8,
+    "qiymet_azn": 110,
+    "max_istirakci": 35,
+    "sertifikat": true,
+    "sertifikat_novu": "Dövlət tibbi təkmilləşmə sertifikatı (DDT balı ilə)",
+    "tesvir": "Kimyaterapiyanın əlavə təsirlərinin idarəsi və dəstəkləyici baxım.",
+    "proqram": [
+      {
+        "gun": 1,
+        "movzular": [
+          "Bulantı-qusma və neytropeniya",
+          "Ağrı və qidalanma",
+          "Psixososial dəstək",
+          "Palliativ baxımın əsasları"
+        ]
+      }
+    ],
+    "xususi_qayda": "Xəstə nümunələri təhlil edilərkən etik normalar gözlənilməlidir.",
+    "umumi_qaydalar": [
+      "Təlim günü ən geci 08:45-də qeydiyyat masasında iştirakçı vəsiqəsi (və ya şəxsiyyət vəsiqəsi) ilə qeydiyyatdan keçmək tələb olunur.",
+      "Praktik məşğələlərdə təmiz tibbi xalat və ya təlim forması, qapalı ayaqqabı geyinmək məcburidir.",
+      "Təlim zalında və simulyasiya otaqlarında mobil telefonlar səssiz rejimdə saxlanılmalıdır.",
+      "Təlimçinin icazəsi olmadan səs, foto və video çəkilişi qadağandır.",
+      "Manekenlər, simulyatorlar və cihazlar yalnız təlimçinin göstərişi ilə istifadə olunmalıdır.",
+      "Təlim müddətinin ən azı 90 %-də iştirak edən şəxslərə sertifikat/iştirak sənədi verilir.",
+      "Təşkilatçı müəssisənin daxili nizam-intizam, infeksiya nəzarəti və əmək təhlükəsizliyi qaydalarına riayət olunmalıdır.",
+      "Müəssisənin ərazisində siqaret çəkmək və spirtli içki qəbul etmək qadağandır."
+    ],
+    "qeydiyyat": "Onlayn qeydiyyat təlimdən ən geci 5 iş günü əvvəl; yerlər qeydiyyat ardıcıllığı ilə doldurulur. Ödəniş 3 iş günü ərzində təsdiqlənməlidir. Ləğv zamanı təlimdən 3 gün əvvələ qədər ödənişin 100 %-i qaytarılır."
+  },
+  {
+    "id": "TLM-2027-07-3",
+    "ad": "Ortopediyada diz oynağı zədələri",
+    "telimci": "Elvin Şükürov",
+    "teskilatci": "Azərmed Peşəkar İnkişaf İnstitutu",
+    "mekan": "Bakı, Xətai rayonu, Ə. Rəcəbli küç. 9, Konfrans zalı",
+    "baslama": "2027-07-13",
+    "bitme": "2027-07-14",
+    "ay": "İyul",
+    "muddet_gun": 2,
+    "gunluk_saat": "09:00–17:00",
+    "sahalar": [
+      "Ortopediya",
+      "Travmatologiya",
+      "İdman təbabəti"
+    ],
+    "ddt_bali": 12,
+    "qiymet_azn": 210,
+    "max_istirakci": 20,
+    "sertifikat": true,
+    "sertifikat_novu": "Dövlət tibbi təkmilləşmə sertifikatı (DDT balı ilə)",
+    "tesvir": "Diz oynağının klinik müayinəsi, MRT şərhi və konservativ/cərrahi yanaşma.",
+    "proqram": [
+      {
+        "gun": 1,
+        "movzular": [
+          "Klinik testlər",
+          "MRT təhlili"
+        ]
+      },
+      {
+        "gun": 2,
+        "movzular": [
+          "Menisk və bağ zədələri",
+          "Reabilitasiya protokolu"
+        ]
+      }
+    ],
+    "xususi_qayda": "Klinik müayinə praktikasında iştirakçılar bir-biri üzərində yalnız razılıqla məşq edirlər.",
+    "umumi_qaydalar": [
+      "Təlim günü ən geci 08:45-də qeydiyyat masasında iştirakçı vəsiqəsi (və ya şəxsiyyət vəsiqəsi) ilə qeydiyyatdan keçmək tələb olunur.",
+      "Praktik məşğələlərdə təmiz tibbi xalat və ya təlim forması, qapalı ayaqqabı geyinmək məcburidir.",
+      "Təlim zalında və simulyasiya otaqlarında mobil telefonlar səssiz rejimdə saxlanılmalıdır.",
+      "Təlimçinin icazəsi olmadan səs, foto və video çəkilişi qadağandır.",
+      "Manekenlər, simulyatorlar və cihazlar yalnız təlimçinin göstərişi ilə istifadə olunmalıdır.",
+      "Təlim müddətinin ən azı 90 %-də iştirak edən şəxslərə sertifikat/iştirak sənədi verilir.",
+      "Təşkilatçı müəssisənin daxili nizam-intizam, infeksiya nəzarəti və əmək təhlükəsizliyi qaydalarına riayət olunmalıdır.",
+      "Müəssisənin ərazisində siqaret çəkmək və spirtli içki qəbul etmək qadağandır."
+    ],
+    "qeydiyyat": "Onlayn qeydiyyat təlimdən ən geci 5 iş günü əvvəl; yerlər qeydiyyat ardıcıllığı ilə doldurulur. Ödəniş 3 iş günü ərzində təsdiqlənməlidir. Ləğv zamanı təlimdən 3 gün əvvələ qədər ödənişin 100 %-i qaytarılır."
+  },
+  {
+    "id": "TLM-2027-07-4",
+    "ad": "Tibb bacıları üçün in'yeksiya və infuziya təhlükəsizliyi",
+    "telimci": "Fidan Mustafayeva",
+    "teskilatci": "Xəzər Tibb Təlim və Sertifikasiya Mərkəzi",
+    "mekan": "Bakı, Nərimanov rayonu, Əhməd Rəcəbli küç. 27, Praktik məşğələ otaqları",
+    "baslama": "2027-07-14",
+    "bitme": "2027-07-14",
+    "ay": "İyul",
+    "muddet_gun": 1,
+    "gunluk_saat": "09:30–16:30",
+    "sahalar": [
+      "Tibb bacıları",
+      "Təcili yardım"
+    ],
+    "ddt_bali": 6,
+    "qiymet_azn": 50,
+    "max_istirakci": 40,
+    "sertifikat": true,
+    "sertifikat_novu": "İştirak sertifikatı",
+    "tesvir": "İnyeksiya texnikası, infuziya nasosları və dərman səhvlərinin qarşısının alınması.",
+    "proqram": [
+      {
+        "gun": 1,
+        "movzular": [
+          "Dərmanın 5 düzgünlüyü",
+          "İnyeksiya texnikaları",
+          "İnfuziya nasosları",
+          "Ağırlaşmalar və hesabat"
+        ]
+      }
+    ],
+    "xususi_qayda": "Təlim materialları yalnız tibb işçiləri üçün nəzərdə tutulub.",
+    "umumi_qaydalar": [
+      "Təlim günü ən geci 08:45-də qeydiyyat masasında iştirakçı vəsiqəsi (və ya şəxsiyyət vəsiqəsi) ilə qeydiyyatdan keçmək tələb olunur.",
+      "Praktik məşğələlərdə təmiz tibbi xalat və ya təlim forması, qapalı ayaqqabı geyinmək məcburidir.",
+      "Təlim zalında və simulyasiya otaqlarında mobil telefonlar səssiz rejimdə saxlanılmalıdır.",
+      "Təlimçinin icazəsi olmadan səs, foto və video çəkilişi qadağandır.",
+      "Manekenlər, simulyatorlar və cihazlar yalnız təlimçinin göstərişi ilə istifadə olunmalıdır.",
+      "Təlim müddətinin ən azı 90 %-də iştirak edən şəxslərə sertifikat/iştirak sənədi verilir.",
+      "Təşkilatçı müəssisənin daxili nizam-intizam, infeksiya nəzarəti və əmək təhlükəsizliyi qaydalarına riayət olunmalıdır.",
+      "Müəssisənin ərazisində siqaret çəkmək və spirtli içki qəbul etmək qadağandır."
+    ],
+    "qeydiyyat": "Onlayn qeydiyyat təlimdən ən geci 5 iş günü əvvəl; yerlər qeydiyyat ardıcıllığı ilə doldurulur. Ödəniş 3 iş günü ərzində təsdiqlənməlidir. Ləğv zamanı təlimdən 3 gün əvvələ qədər ödənişin 100 %-i qaytarılır."
+  },
+  {
+    "id": "TLM-2027-07-5",
+    "ad": "Tibbi görüntüləmə: USG əsasları (point-of-care)",
+    "telimci": "Əfsanə Bayramova",
+    "teskilatci": "Sumqayıt Regional Tibbi Təlim Mərkəzi",
+    "mekan": "Sumqayıt, 15-ci mkr., Tibb kampusu, Təlim bloku",
+    "baslama": "2027-07-20",
+    "bitme": "2027-07-21",
+    "ay": "İyul",
+    "muddet_gun": 2,
+    "gunluk_saat": "09:00–17:00",
+    "sahalar": [
+      "Təcili yardım",
+      "Reanimatologiya",
+      "Ailə həkimliyi"
+    ],
+    "ddt_bali": 11,
+    "qiymet_azn": 180,
+    "max_istirakci": 20,
+    "sertifikat": true,
+    "sertifikat_novu": "Dövlət tibbi təkmilləşmə sertifikatı (DDT balı ilə)",
+    "tesvir": "Yataq başı USG ilə (POCUS) sürətli qiymətləndirmə: FAST, ağciyər və ürək.",
+    "proqram": [
+      {
+        "gun": 1,
+        "movzular": [
+          "USG fizikası və cihaz ayarları",
+          "FAST müayinəsi"
+        ]
+      },
+      {
+        "gun": 2,
+        "movzular": [
+          "Ağciyər USG",
+          "Ürək və VCI qiymətləndirməsi"
+        ]
+      }
+    ],
+    "xususi_qayda": "Praktikada USG gelindən istifadədən sonra cihaz təmizlənməlidir.",
+    "umumi_qaydalar": [
+      "Təlim günü ən geci 08:45-də qeydiyyat masasında iştirakçı vəsiqəsi (və ya şəxsiyyət vəsiqəsi) ilə qeydiyyatdan keçmək tələb olunur.",
+      "Praktik məşğələlərdə təmiz tibbi xalat və ya təlim forması, qapalı ayaqqabı geyinmək məcburidir.",
+      "Təlim zalında və simulyasiya otaqlarında mobil telefonlar səssiz rejimdə saxlanılmalıdır.",
+      "Təlimçinin icazəsi olmadan səs, foto və video çəkilişi qadağandır.",
+      "Manekenlər, simulyatorlar və cihazlar yalnız təlimçinin göstərişi ilə istifadə olunmalıdır.",
+      "Təlim müddətinin ən azı 90 %-də iştirak edən şəxslərə sertifikat/iştirak sənədi verilir.",
+      "Təşkilatçı müəssisənin daxili nizam-intizam, infeksiya nəzarəti və əmək təhlükəsizliyi qaydalarına riayət olunmalıdır.",
+      "Müəssisənin ərazisində siqaret çəkmək və spirtli içki qəbul etmək qadağandır."
+    ],
+    "qeydiyyat": "Onlayn qeydiyyat təlimdən ən geci 5 iş günü əvvəl; yerlər qeydiyyat ardıcıllığı ilə doldurulur. Ödəniş 3 iş günü ərzində təsdiqlənməlidir. Ləğv zamanı təlimdən 3 gün əvvələ qədər ödənişin 100 %-i qaytarılır."
+  },
+  {
+    "id": "TLM-2027-08-1",
+    "ad": "Kardiogen şok və mexaniki dəstək",
+    "telimci": "Hikmət Ağayev",
+    "teskilatci": "Gəncə Tibbi Bilik Mərkəzi",
+    "mekan": "Gəncə, Atatürk pr. 120, Təlim mərkəzi",
+    "baslama": "2027-08-03",
+    "bitme": "2027-08-04",
+    "ay": "Avqust",
+    "muddet_gun": 2,
+    "gunluk_saat": "09:00–17:00",
+    "sahalar": [
+      "Kardiologiya",
+      "Reanimatologiya",
+      "Ürək cərrahlığı"
+    ],
+    "ddt_bali": 14,
+    "qiymet_azn": 250,
+    "max_istirakci": 18,
+    "sertifikat": true,
+    "sertifikat_novu": "Dövlət tibbi təkmilləşmə sertifikatı (DDT balı ilə)",
+    "tesvir": "Kardiogen şokun idarəsi, inotroplar və mexaniki dövran dəstəyi (IABP, ECMO).",
+    "proqram": [
+      {
+        "gun": 1,
+        "movzular": [
+          "Hemodinamik monitorinq",
+          "İnotrop və vazopressorlar"
+        ]
+      },
+      {
+        "gun": 2,
+        "movzular": [
+          "IABP/Impella əsasları",
+          "ECMO göstərişləri və baxım"
+        ]
+      }
+    ],
+    "xususi_qayda": "ECMO məşqində cihazların parametrlərinə yalnız təlimçi nəzarətilə toxunulur.",
+    "umumi_qaydalar": [
+      "Təlim günü ən geci 08:45-də qeydiyyat masasında iştirakçı vəsiqəsi (və ya şəxsiyyət vəsiqəsi) ilə qeydiyyatdan keçmək tələb olunur.",
+      "Praktik məşğələlərdə təmiz tibbi xalat və ya təlim forması, qapalı ayaqqabı geyinmək məcburidir.",
+      "Təlim zalında və simulyasiya otaqlarında mobil telefonlar səssiz rejimdə saxlanılmalıdır.",
+      "Təlimçinin icazəsi olmadan səs, foto və video çəkilişi qadağandır.",
+      "Manekenlər, simulyatorlar və cihazlar yalnız təlimçinin göstərişi ilə istifadə olunmalıdır.",
+      "Təlim müddətinin ən azı 90 %-də iştirak edən şəxslərə sertifikat/iştirak sənədi verilir.",
+      "Təşkilatçı müəssisənin daxili nizam-intizam, infeksiya nəzarəti və əmək təhlükəsizliyi qaydalarına riayət olunmalıdır.",
+      "Müəssisənin ərazisində siqaret çəkmək və spirtli içki qəbul etmək qadağandır."
+    ],
+    "qeydiyyat": "Onlayn qeydiyyat təlimdən ən geci 5 iş günü əvvəl; yerlər qeydiyyat ardıcıllığı ilə doldurulur. Ödəniş 3 iş günü ərzində təsdiqlənməlidir. Ləğv zamanı təlimdən 3 gün əvvələ qədər ödənişin 100 %-i qaytarılır."
+  },
+  {
+    "id": "TLM-2027-08-2",
+    "ad": "Reproduktiv sağlamlıq və kontrasepsiya",
+    "telimci": "Aynur Hacıyeva",
+    "teskilatci": "Bakı Tibbi Təkmilləşdirmə Mərkəzi",
+    "mekan": "Bakı, Nəsimi rayonu, Səməd Vurğun küç. 14, Təlim korpusu, 2-ci mərtəbə",
+    "baslama": "2027-08-04",
+    "bitme": "2027-08-04",
+    "ay": "Avqust",
+    "muddet_gun": 1,
+    "gunluk_saat": "09:30–16:30",
+    "sahalar": [
+      "Mama-ginekologiya",
+      "Ailə həkimliyi"
+    ],
+    "ddt_bali": 7,
+    "qiymet_azn": 85,
+    "max_istirakci": 45,
+    "sertifikat": true,
+    "sertifikat_novu": "Dövlət tibbi təkmilləşmə sertifikatı (DDT balı ilə)",
+    "tesvir": "Müasir kontrasepsiya metodları, məsləhətləşmə və təhlükəsizlik.",
+    "proqram": [
+      {
+        "gun": 1,
+        "movzular": [
+          "Kontrasepsiya növləri",
+          "Göstəriş və əks-göstərişlər",
+          "Məsləhətləşmə texnikası",
+          "Klinik hallar"
+        ]
+      }
+    ],
+    "xususi_qayda": "Mövzunun həssaslığı səbəbindən müzakirələr hörmət çərçivəsində aparılmalıdır.",
+    "umumi_qaydalar": [
+      "Təlim günü ən geci 08:45-də qeydiyyat masasında iştirakçı vəsiqəsi (və ya şəxsiyyət vəsiqəsi) ilə qeydiyyatdan keçmək tələb olunur.",
+      "Praktik məşğələlərdə təmiz tibbi xalat və ya təlim forması, qapalı ayaqqabı geyinmək məcburidir.",
+      "Təlim zalında və simulyasiya otaqlarında mobil telefonlar səssiz rejimdə saxlanılmalıdır.",
+      "Təlimçinin icazəsi olmadan səs, foto və video çəkilişi qadağandır.",
+      "Manekenlər, simulyatorlar və cihazlar yalnız təlimçinin göstərişi ilə istifadə olunmalıdır.",
+      "Təlim müddətinin ən azı 90 %-də iştirak edən şəxslərə sertifikat/iştirak sənədi verilir.",
+      "Təşkilatçı müəssisənin daxili nizam-intizam, infeksiya nəzarəti və əmək təhlükəsizliyi qaydalarına riayət olunmalıdır.",
+      "Müəssisənin ərazisində siqaret çəkmək və spirtli içki qəbul etmək qadağandır."
+    ],
+    "qeydiyyat": "Onlayn qeydiyyat təlimdən ən geci 5 iş günü əvvəl; yerlər qeydiyyat ardıcıllığı ilə doldurulur. Ödəniş 3 iş günü ərzində təsdiqlənməlidir. Ləğv zamanı təlimdən 3 gün əvvələ qədər ödənişin 100 %-i qaytarılır."
+  },
+  {
+    "id": "TLM-2027-08-3",
+    "ad": "Hematologiyada anemiyaların differensial diaqnostikası",
+    "telimci": "Vüqar Mikayılov",
+    "teskilatci": "Qafqaz Klinik Təlim Akademiyası",
+    "mekan": "Bakı, Yasamal rayonu, H. Cavid pr. 61, Simulyasiya mərkəzi",
+    "baslama": "2027-08-10",
+    "bitme": "2027-08-10",
+    "ay": "Avqust",
+    "muddet_gun": 1,
+    "gunluk_saat": "09:30–16:30",
+    "sahalar": [
+      "Hematologiya",
+      "Daxili xəstəliklər",
+      "Ailə həkimliyi"
+    ],
+    "ddt_bali": 7,
+    "qiymet_azn": 90,
+    "max_istirakci": 40,
+    "sertifikat": true,
+    "sertifikat_novu": "Dövlət tibbi təkmilləşmə sertifikatı (DDT balı ilə)",
+    "tesvir": "Anemiyaların təsnifatı, laborator yanaşma və müalicə alqoritmləri.",
+    "proqram": [
+      {
+        "gun": 1,
+        "movzular": [
+          "Anemiyanın təsnifatı",
+          "Dəmir mübadiləsi",
+          "Hemolitik və aplastik anemiya",
+          "Müalicə və monitorinq"
+        ]
+      }
+    ],
+    "xususi_qayda": "Qan yaxması mikroskop praktikasında mikroskoplara ehtiyatla yanaşılmalıdır.",
+    "umumi_qaydalar": [
+      "Təlim günü ən geci 08:45-də qeydiyyat masasında iştirakçı vəsiqəsi (və ya şəxsiyyət vəsiqəsi) ilə qeydiyyatdan keçmək tələb olunur.",
+      "Praktik məşğələlərdə təmiz tibbi xalat və ya təlim forması, qapalı ayaqqabı geyinmək məcburidir.",
+      "Təlim zalında və simulyasiya otaqlarında mobil telefonlar səssiz rejimdə saxlanılmalıdır.",
+      "Təlimçinin icazəsi olmadan səs, foto və video çəkilişi qadağandır.",
+      "Manekenlər, simulyatorlar və cihazlar yalnız təlimçinin göstərişi ilə istifadə olunmalıdır.",
+      "Təlim müddətinin ən azı 90 %-də iştirak edən şəxslərə sertifikat/iştirak sənədi verilir.",
+      "Təşkilatçı müəssisənin daxili nizam-intizam, infeksiya nəzarəti və əmək təhlükəsizliyi qaydalarına riayət olunmalıdır.",
+      "Müəssisənin ərazisində siqaret çəkmək və spirtli içki qəbul etmək qadağandır."
+    ],
+    "qeydiyyat": "Onlayn qeydiyyat təlimdən ən geci 5 iş günü əvvəl; yerlər qeydiyyat ardıcıllığı ilə doldurulur. Ödəniş 3 iş günü ərzində təsdiqlənməlidir. Ləğv zamanı təlimdən 3 gün əvvələ qədər ödənişin 100 %-i qaytarılır."
+  },
+  {
+    "id": "TLM-2027-08-4",
+    "ad": "Dializ xəstələrində ağırlaşmaların idarəsi",
+    "telimci": "Şəfəq Kazımova",
+    "teskilatci": "Azərmed Peşəkar İnkişaf İnstitutu",
+    "mekan": "Bakı, Xətai rayonu, Ə. Rəcəbli küç. 9, Konfrans zalı",
+    "baslama": "2027-08-17",
+    "bitme": "2027-08-18",
+    "ay": "Avqust",
+    "muddet_gun": 2,
+    "gunluk_saat": "09:00–17:00",
+    "sahalar": [
+      "Nefrologiya",
+      "Reanimatologiya",
+      "Tibb bacıları"
+    ],
+    "ddt_bali": 12,
+    "qiymet_azn": 170,
+    "max_istirakci": 24,
+    "sertifikat": true,
+    "sertifikat_novu": "Dövlət tibbi təkmilləşmə sertifikatı (DDT balı ilə)",
+    "tesvir": "Hemodializ zamanı ağırlaşmalar və damar girişi baxımı.",
+    "proqram": [
+      {
+        "gun": 1,
+        "movzular": [
+          "Dializ prinsipləri",
+          "Damar girişi və infeksiya nəzarəti"
+        ]
+      },
+      {
+        "gun": 2,
+        "movzular": [
+          "Hipotenziya və kramplar",
+          "Təcili vəziyyətlər"
+        ]
+      }
+    ],
+    "xususi_qayda": "Dializ bölməsinə ziyarətdə infeksiya nəzarəti qaydalarına dəqiq əməl edilməlidir.",
+    "umumi_qaydalar": [
+      "Təlim günü ən geci 08:45-də qeydiyyat masasında iştirakçı vəsiqəsi (və ya şəxsiyyət vəsiqəsi) ilə qeydiyyatdan keçmək tələb olunur.",
+      "Praktik məşğələlərdə təmiz tibbi xalat və ya təlim forması, qapalı ayaqqabı geyinmək məcburidir.",
+      "Təlim zalında və simulyasiya otaqlarında mobil telefonlar səssiz rejimdə saxlanılmalıdır.",
+      "Təlimçinin icazəsi olmadan səs, foto və video çəkilişi qadağandır.",
+      "Manekenlər, simulyatorlar və cihazlar yalnız təlimçinin göstərişi ilə istifadə olunmalıdır.",
+      "Təlim müddətinin ən azı 90 %-də iştirak edən şəxslərə sertifikat/iştirak sənədi verilir.",
+      "Təşkilatçı müəssisənin daxili nizam-intizam, infeksiya nəzarəti və əmək təhlükəsizliyi qaydalarına riayət olunmalıdır.",
+      "Müəssisənin ərazisində siqaret çəkmək və spirtli içki qəbul etmək qadağandır."
+    ],
+    "qeydiyyat": "Onlayn qeydiyyat təlimdən ən geci 5 iş günü əvvəl; yerlər qeydiyyat ardıcıllığı ilə doldurulur. Ödəniş 3 iş günü ərzində təsdiqlənməlidir. Ləğv zamanı təlimdən 3 gün əvvələ qədər ödənişin 100 %-i qaytarılır."
+  },
+  {
+    "id": "TLM-2027-08-5",
+    "ad": "Təcili yardımda triaj sistemləri",
+    "telimci": "İlkin Orucov",
+    "teskilatci": "Xəzər Tibb Təlim və Sertifikasiya Mərkəzi",
+    "mekan": "Bakı, Nərimanov rayonu, Əhməd Rəcəbli küç. 27, Praktik məşğələ otaqları",
+    "baslama": "2027-08-24",
+    "bitme": "2027-08-24",
+    "ay": "Avqust",
+    "muddet_gun": 1,
+    "gunluk_saat": "09:30–16:30",
+    "sahalar": [
+      "Təcili yardım",
+      "Tibb bacıları",
+      "Cərrahlıq"
+    ],
+    "ddt_bali": 6,
+    "qiymet_azn": 60,
+    "max_istirakci": 50,
+    "sertifikat": false,
+    "sertifikat_novu": "Sertifikat verilmir (yalnız iştirak məktubu)",
+    "tesvir": "Kütləvi müraciət və fövqəladə hallarda triaj prinsipləri.",
+    "proqram": [
+      {
+        "gun": 1,
+        "movzular": [
+          "START və SALT triaj",
+          "Kütləvi hadisə planı",
+          "Resursların bölüşdürülməsi",
+          "Kommunikasiya və komanda"
+        ]
+      }
+    ],
+    "xususi_qayda": "Ssenarilərdə hər iştirakçı rol kartı alır və onu təlim sonunda qaytarır.",
+    "umumi_qaydalar": [
+      "Təlim günü ən geci 08:45-də qeydiyyat masasında iştirakçı vəsiqəsi (və ya şəxsiyyət vəsiqəsi) ilə qeydiyyatdan keçmək tələb olunur.",
+      "Praktik məşğələlərdə təmiz tibbi xalat və ya təlim forması, qapalı ayaqqabı geyinmək məcburidir.",
+      "Təlim zalında və simulyasiya otaqlarında mobil telefonlar səssiz rejimdə saxlanılmalıdır.",
+      "Təlimçinin icazəsi olmadan səs, foto və video çəkilişi qadağandır.",
+      "Manekenlər, simulyatorlar və cihazlar yalnız təlimçinin göstərişi ilə istifadə olunmalıdır.",
+      "Təlim müddətinin ən azı 90 %-də iştirak edən şəxslərə sertifikat/iştirak sənədi verilir.",
+      "Təşkilatçı müəssisənin daxili nizam-intizam, infeksiya nəzarəti və əmək təhlükəsizliyi qaydalarına riayət olunmalıdır.",
+      "Müəssisənin ərazisində siqaret çəkmək və spirtli içki qəbul etmək qadağandır."
+    ],
+    "qeydiyyat": "Onlayn qeydiyyat təlimdən ən geci 5 iş günü əvvəl; yerlər qeydiyyat ardıcıllığı ilə doldurulur. Ödəniş 3 iş günü ərzində təsdiqlənməlidir. Ləğv zamanı təlimdən 3 gün əvvələ qədər ödənişin 100 %-i qaytarılır."
+  },
+  {
+    "id": "TLM-2027-09-1",
+    "ad": "Beyin-ürək reanimasiyası və postreanimasiya baxımı",
+    "telimci": "Nərgiz Tağıyeva",
+    "teskilatci": "Sumqayıt Regional Tibbi Təlim Mərkəzi",
+    "mekan": "Sumqayıt, 15-ci mkr., Tibb kampusu, Təlim bloku",
+    "baslama": "2027-09-07",
+    "bitme": "2027-09-08",
+    "ay": "Sentyabr",
+    "muddet_gun": 2,
+    "gunluk_saat": "09:00–17:00",
+    "sahalar": [
+      "Reanimatologiya",
+      "Nevrologiya",
+      "Kardiologiya"
+    ],
+    "ddt_bali": 15,
+    "qiymet_azn": 240,
+    "max_istirakci": 20,
+    "sertifikat": true,
+    "sertifikat_novu": "Dövlət tibbi təkmilləşmə sertifikatı (DDT balı ilə)",
+    "tesvir": "Ürək dayanmasından sonra neyroprotektiv yanaşma və hədəfli temperatur idarəsi.",
+    "proqram": [
+      {
+        "gun": 1,
+        "movzular": [
+          "Postreanimasiya sindromu",
+          "Hədəfli temperatur idarəsi"
+        ]
+      },
+      {
+        "gun": 2,
+        "movzular": [
+          "Neyroprognozlaşdırma",
+          "Simulyasiya və klinik hallar"
+        ]
+      }
+    ],
+    "xususi_qayda": "Praktik hissə kiçik qruplarda keçirilir; qrup bölgüsü təlimçi tərəfindən aparılır.",
+    "umumi_qaydalar": [
+      "Təlim günü ən geci 08:45-də qeydiyyat masasında iştirakçı vəsiqəsi (və ya şəxsiyyət vəsiqəsi) ilə qeydiyyatdan keçmək tələb olunur.",
+      "Praktik məşğələlərdə təmiz tibbi xalat və ya təlim forması, qapalı ayaqqabı geyinmək məcburidir.",
+      "Təlim zalında və simulyasiya otaqlarında mobil telefonlar səssiz rejimdə saxlanılmalıdır.",
+      "Təlimçinin icazəsi olmadan səs, foto və video çəkilişi qadağandır.",
+      "Manekenlər, simulyatorlar və cihazlar yalnız təlimçinin göstərişi ilə istifadə olunmalıdır.",
+      "Təlim müddətinin ən azı 90 %-də iştirak edən şəxslərə sertifikat/iştirak sənədi verilir.",
+      "Təşkilatçı müəssisənin daxili nizam-intizam, infeksiya nəzarəti və əmək təhlükəsizliyi qaydalarına riayət olunmalıdır.",
+      "Müəssisənin ərazisində siqaret çəkmək və spirtli içki qəbul etmək qadağandır."
+    ],
+    "qeydiyyat": "Onlayn qeydiyyat təlimdən ən geci 5 iş günü əvvəl; yerlər qeydiyyat ardıcıllığı ilə doldurulur. Ödəniş 3 iş günü ərzində təsdiqlənməlidir. Ləğv zamanı təlimdən 3 gün əvvələ qədər ödənişin 100 %-i qaytarılır."
+  },
+  {
+    "id": "TLM-2027-09-2",
+    "ad": "Qastroenteroloji qanaxmaların idarəsi",
+    "telimci": "Habil Nəbiyev",
+    "teskilatci": "Gəncə Tibbi Bilik Mərkəzi",
+    "mekan": "Gəncə, Atatürk pr. 120, Təlim mərkəzi",
+    "baslama": "2027-09-08",
+    "bitme": "2027-09-08",
+    "ay": "Sentyabr",
+    "muddet_gun": 1,
+    "gunluk_saat": "09:30–16:30",
+    "sahalar": [
+      "Qastroenteroloqlar",
+      "Cərrahlıq",
+      "Reanimatologiya"
+    ],
+    "ddt_bali": 8,
+    "qiymet_azn": 100,
+    "max_istirakci": 30,
+    "sertifikat": true,
+    "sertifikat_novu": "Dövlət tibbi təkmilləşmə sertifikatı (DDT balı ilə)",
+    "tesvir": "Yuxarı və aşağı mədə-bağırsaq qanaxmalarının ilkin idarəsi.",
+    "proqram": [
+      {
+        "gun": 1,
+        "movzular": [
+          "Risk qiymətləndirməsi (Glasgow-Blatchford)",
+          "Reanimasiya tədbirləri",
+          "Endoskopik müdaxilə göstərişləri",
+          "Dərman müalicəsi"
+        ]
+      }
+    ],
+    "xususi_qayda": "Qan məhsulları ilə bağlı ssenarilər yalnız nəzəri müzakirə formatındadır.",
+    "umumi_qaydalar": [
+      "Təlim günü ən geci 08:45-də qeydiyyat masasında iştirakçı vəsiqəsi (və ya şəxsiyyət vəsiqəsi) ilə qeydiyyatdan keçmək tələb olunur.",
+      "Praktik məşğələlərdə təmiz tibbi xalat və ya təlim forması, qapalı ayaqqabı geyinmək məcburidir.",
+      "Təlim zalında və simulyasiya otaqlarında mobil telefonlar səssiz rejimdə saxlanılmalıdır.",
+      "Təlimçinin icazəsi olmadan səs, foto və video çəkilişi qadağandır.",
+      "Manekenlər, simulyatorlar və cihazlar yalnız təlimçinin göstərişi ilə istifadə olunmalıdır.",
+      "Təlim müddətinin ən azı 90 %-də iştirak edən şəxslərə sertifikat/iştirak sənədi verilir.",
+      "Təşkilatçı müəssisənin daxili nizam-intizam, infeksiya nəzarəti və əmək təhlükəsizliyi qaydalarına riayət olunmalıdır.",
+      "Müəssisənin ərazisində siqaret çəkmək və spirtli içki qəbul etmək qadağandır."
+    ],
+    "qeydiyyat": "Onlayn qeydiyyat təlimdən ən geci 5 iş günü əvvəl; yerlər qeydiyyat ardıcıllığı ilə doldurulur. Ödəniş 3 iş günü ərzində təsdiqlənməlidir. Ləğv zamanı təlimdən 3 gün əvvələ qədər ödənişin 100 %-i qaytarılır."
+  },
+  {
+    "id": "TLM-2027-09-3",
+    "ad": "Ailə həkimliyində xroniki xəstəliklərin idarəsi",
+    "telimci": "Zöhrə Qarayeva",
+    "teskilatci": "Bakı Tibbi Təkmilləşdirmə Mərkəzi",
+    "mekan": "Bakı, Nəsimi rayonu, Səməd Vurğun küç. 14, Təlim korpusu, 2-ci mərtəbə",
+    "baslama": "2027-09-14",
+    "bitme": "2027-09-15",
+    "ay": "Sentyabr",
+    "muddet_gun": 2,
+    "gunluk_saat": "09:00–17:00",
+    "sahalar": [
+      "Ailə həkimliyi",
+      "Daxili xəstəliklər"
+    ],
+    "ddt_bali": 11,
+    "qiymet_azn": 130,
+    "max_istirakci": 40,
+    "sertifikat": true,
+    "sertifikat_novu": "Dövlət tibbi təkmilləşmə sertifikatı (DDT balı ilə)",
+    "tesvir": "Hipertoniya, diabet, XOAX və böyrək xəstəliklərinin ilkin səviyyədə idarə olunması.",
+    "proqram": [
+      {
+        "gun": 1,
+        "movzular": [
+          "Risk qiymətləndirməsi",
+          "Xəstə izləmə protokolları"
+        ]
+      },
+      {
+        "gun": 2,
+        "movzular": [
+          "Rəqəmsal sağlamlıq alətləri",
+          "Kommunikasiya və müraciət sistemi"
+        ]
+      }
+    ],
+    "xususi_qayda": "Qeydiyyat zamanı ailə həkimi olduğunu təsdiq edən sənəd təqdim edilməlidir.",
+    "umumi_qaydalar": [
+      "Təlim günü ən geci 08:45-də qeydiyyat masasında iştirakçı vəsiqəsi (və ya şəxsiyyət vəsiqəsi) ilə qeydiyyatdan keçmək tələb olunur.",
+      "Praktik məşğələlərdə təmiz tibbi xalat və ya təlim forması, qapalı ayaqqabı geyinmək məcburidir.",
+      "Təlim zalında və simulyasiya otaqlarında mobil telefonlar səssiz rejimdə saxlanılmalıdır.",
+      "Təlimçinin icazəsi olmadan səs, foto və video çəkilişi qadağandır.",
+      "Manekenlər, simulyatorlar və cihazlar yalnız təlimçinin göstərişi ilə istifadə olunmalıdır.",
+      "Təlim müddətinin ən azı 90 %-də iştirak edən şəxslərə sertifikat/iştirak sənədi verilir.",
+      "Təşkilatçı müəssisənin daxili nizam-intizam, infeksiya nəzarəti və əmək təhlükəsizliyi qaydalarına riayət olunmalıdır.",
+      "Müəssisənin ərazisində siqaret çəkmək və spirtli içki qəbul etmək qadağandır."
+    ],
+    "qeydiyyat": "Onlayn qeydiyyat təlimdən ən geci 5 iş günü əvvəl; yerlər qeydiyyat ardıcıllığı ilə doldurulur. Ödəniş 3 iş günü ərzində təsdiqlənməlidir. Ləğv zamanı təlimdən 3 gün əvvələ qədər ödənişin 100 %-i qaytarılır."
+  },
+  {
+    "id": "TLM-2027-09-4",
+    "ad": "Oftalmologiyada təcili hallar",
+    "telimci": "Rəşid Cabbarlı",
+    "teskilatci": "Qafqaz Klinik Təlim Akademiyası",
+    "mekan": "Bakı, Yasamal rayonu, H. Cavid pr. 61, Simulyasiya mərkəzi",
+    "baslama": "2027-09-15",
+    "bitme": "2027-09-15",
+    "ay": "Sentyabr",
+    "muddet_gun": 1,
+    "gunluk_saat": "09:30–16:30",
+    "sahalar": [
+      "Oftalmologiya",
+      "Təcili yardım"
+    ],
+    "ddt_bali": 7,
+    "qiymet_azn": 95,
+    "max_istirakci": 25,
+    "sertifikat": true,
+    "sertifikat_novu": "Dövlət tibbi təkmilləşmə sertifikatı (DDT balı ilə)",
+    "tesvir": "Gözün kimyəvi yanıqları, travmaları və kəskin görmə itkisi.",
+    "proqram": [
+      {
+        "gun": 1,
+        "movzular": [
+          "Gözün müayinəsi",
+          "Kimyəvi yanıq və travma",
+          "Kəskin qlaukoma",
+          "Yönləndirmə alqoritmi"
+        ]
+      }
+    ],
+    "xususi_qayda": "Gözyuyucu məhlullar yalnız təlimçinin göstərişi ilə istifadə olunur.",
+    "umumi_qaydalar": [
+      "Təlim günü ən geci 08:45-də qeydiyyat masasında iştirakçı vəsiqəsi (və ya şəxsiyyət vəsiqəsi) ilə qeydiyyatdan keçmək tələb olunur.",
+      "Praktik məşğələlərdə təmiz tibbi xalat və ya təlim forması, qapalı ayaqqabı geyinmək məcburidir.",
+      "Təlim zalında və simulyasiya otaqlarında mobil telefonlar səssiz rejimdə saxlanılmalıdır.",
+      "Təlimçinin icazəsi olmadan səs, foto və video çəkilişi qadağandır.",
+      "Manekenlər, simulyatorlar və cihazlar yalnız təlimçinin göstərişi ilə istifadə olunmalıdır.",
+      "Təlim müddətinin ən azı 90 %-də iştirak edən şəxslərə sertifikat/iştirak sənədi verilir.",
+      "Təşkilatçı müəssisənin daxili nizam-intizam, infeksiya nəzarəti və əmək təhlükəsizliyi qaydalarına riayət olunmalıdır.",
+      "Müəssisənin ərazisində siqaret çəkmək və spirtli içki qəbul etmək qadağandır."
+    ],
+    "qeydiyyat": "Onlayn qeydiyyat təlimdən ən geci 5 iş günü əvvəl; yerlər qeydiyyat ardıcıllığı ilə doldurulur. Ödəniş 3 iş günü ərzində təsdiqlənməlidir. Ləğv zamanı təlimdən 3 gün əvvələ qədər ödənişin 100 %-i qaytarılır."
+  },
+  {
+    "id": "TLM-2027-09-5",
+    "ad": "Tibb işçilərində peşə tükənməsi (burnout) və stress idarəsi",
+    "telimci": "Könül Hüseynli",
+    "teskilatci": "Azərmed Peşəkar İnkişaf İnstitutu",
+    "mekan": "Bakı, Xətai rayonu, Ə. Rəcəbli küç. 9, Konfrans zalı",
+    "baslama": "2027-09-28",
+    "bitme": "2027-09-28",
+    "ay": "Sentyabr",
+    "muddet_gun": 1,
+    "gunluk_saat": "09:30–16:30",
+    "sahalar": [
+      "Bütün ixtisaslar"
+    ],
+    "ddt_bali": 5,
+    "qiymet_azn": 45,
+    "max_istirakci": 60,
+    "sertifikat": false,
+    "sertifikat_novu": "Sertifikat verilmir (yalnız iştirak məktubu)",
+    "tesvir": "Tükənmənin əlamətləri, qarşısının alınması və iş-həyat balansı.",
+    "proqram": [
+      {
+        "gun": 1,
+        "movzular": [
+          "Burnout meyarları",
+          "Stress mənbələri",
+          "Özünüidarə texnikaları",
+          "Komanda dəstəyi"
+        ]
+      }
+    ],
+    "xususi_qayda": "İştirakçılar şəxsi təcrübələri paylaşmaq məcburiyyətində deyil.",
+    "umumi_qaydalar": [
+      "Təlim günü ən geci 08:45-də qeydiyyat masasında iştirakçı vəsiqəsi (və ya şəxsiyyət vəsiqəsi) ilə qeydiyyatdan keçmək tələb olunur.",
+      "Praktik məşğələlərdə təmiz tibbi xalat və ya təlim forması, qapalı ayaqqabı geyinmək məcburidir.",
+      "Təlim zalında və simulyasiya otaqlarında mobil telefonlar səssiz rejimdə saxlanılmalıdır.",
+      "Təlimçinin icazəsi olmadan səs, foto və video çəkilişi qadağandır.",
+      "Manekenlər, simulyatorlar və cihazlar yalnız təlimçinin göstərişi ilə istifadə olunmalıdır.",
+      "Təlim müddətinin ən azı 90 %-də iştirak edən şəxslərə sertifikat/iştirak sənədi verilir.",
+      "Təşkilatçı müəssisənin daxili nizam-intizam, infeksiya nəzarəti və əmək təhlükəsizliyi qaydalarına riayət olunmalıdır.",
+      "Müəssisənin ərazisində siqaret çəkmək və spirtli içki qəbul etmək qadağandır."
+    ],
+    "qeydiyyat": "Onlayn qeydiyyat təlimdən ən geci 5 iş günü əvvəl; yerlər qeydiyyat ardıcıllığı ilə doldurulur. Ödəniş 3 iş günü ərzində təsdiqlənməlidir. Ləğv zamanı təlimdən 3 gün əvvələ qədər ödənişin 100 %-i qaytarılır."
+  },
+  {
+    "id": "TLM-2027-10-1",
+    "ad": "Qabaqcıl pediatrik anesteziya",
+    "telimci": "Ədalət Rüstəmov",
+    "teskilatci": "Xəzər Tibb Təlim və Sertifikasiya Mərkəzi",
+    "mekan": "Bakı, Nərimanov rayonu, Əhməd Rəcəbli küç. 27, Praktik məşğələ otaqları",
+    "baslama": "2027-10-05",
+    "bitme": "2027-10-06",
+    "ay": "Oktyabr",
+    "muddet_gun": 2,
+    "gunluk_saat": "09:00–17:00",
+    "sahalar": [
+      "Anesteziologiya",
+      "Pediatriya",
+      "Cərrahlıq"
+    ],
+    "ddt_bali": 13,
+    "qiymet_azn": 230,
+    "max_istirakci": 16,
+    "sertifikat": true,
+    "sertifikat_novu": "Dövlət tibbi təkmilləşmə sertifikatı (DDT balı ilə)",
+    "tesvir": "Körpə və uşaqlarda anesteziya, dozalama və hava yolu xüsusiyyətləri.",
+    "proqram": [
+      {
+        "gun": 1,
+        "movzular": [
+          "Pediatrik fiziologiya",
+          "Hava yolu və ventilyasiya"
+        ]
+      },
+      {
+        "gun": 2,
+        "movzular": [
+          "Sedasiya və analgeziya",
+          "Simulyasiya ssenariləri"
+        ]
+      }
+    ],
+    "xususi_qayda": "Uşaq manekenlərində doza hesablamalarında ikinci şəxs yoxlaması tətbiq edilir.",
+    "umumi_qaydalar": [
+      "Təlim günü ən geci 08:45-də qeydiyyat masasında iştirakçı vəsiqəsi (və ya şəxsiyyət vəsiqəsi) ilə qeydiyyatdan keçmək tələb olunur.",
+      "Praktik məşğələlərdə təmiz tibbi xalat və ya təlim forması, qapalı ayaqqabı geyinmək məcburidir.",
+      "Təlim zalında və simulyasiya otaqlarında mobil telefonlar səssiz rejimdə saxlanılmalıdır.",
+      "Təlimçinin icazəsi olmadan səs, foto və video çəkilişi qadağandır.",
+      "Manekenlər, simulyatorlar və cihazlar yalnız təlimçinin göstərişi ilə istifadə olunmalıdır.",
+      "Təlim müddətinin ən azı 90 %-də iştirak edən şəxslərə sertifikat/iştirak sənədi verilir.",
+      "Təşkilatçı müəssisənin daxili nizam-intizam, infeksiya nəzarəti və əmək təhlükəsizliyi qaydalarına riayət olunmalıdır.",
+      "Müəssisənin ərazisində siqaret çəkmək və spirtli içki qəbul etmək qadağandır."
+    ],
+    "qeydiyyat": "Onlayn qeydiyyat təlimdən ən geci 5 iş günü əvvəl; yerlər qeydiyyat ardıcıllığı ilə doldurulur. Ödəniş 3 iş günü ərzində təsdiqlənməlidir. Ləğv zamanı təlimdən 3 gün əvvələ qədər ödənişin 100 %-i qaytarılır."
+  },
+  {
+    "id": "TLM-2027-10-2",
+    "ad": "Nevrologiyada EEQ və EMQ əsasları",
+    "telimci": "Pərvin Qasımlı",
+    "teskilatci": "Sumqayıt Regional Tibbi Təlim Mərkəzi",
+    "mekan": "Sumqayıt, 15-ci mkr., Tibb kampusu, Təlim bloku",
+    "baslama": "2027-10-06",
+    "bitme": "2027-10-07",
+    "ay": "Oktyabr",
+    "muddet_gun": 2,
+    "gunluk_saat": "09:00–17:00",
+    "sahalar": [
+      "Nevrologiya",
+      "Reabilitasiya",
+      "Pediatriya"
+    ],
+    "ddt_bali": 12,
+    "qiymet_azn": 190,
+    "max_istirakci": 18,
+    "sertifikat": true,
+    "sertifikat_novu": "Dövlət tibbi təkmilləşmə sertifikatı (DDT balı ilə)",
+    "tesvir": "Elektroensefaloqrafiya və elektromioqrafiyanın qeydi və şərhi.",
+    "proqram": [
+      {
+        "gun": 1,
+        "movzular": [
+          "EEQ texnikası",
+          "Epileptik fəaliyyət"
+        ]
+      },
+      {
+        "gun": 2,
+        "movzular": [
+          "EMQ və keçiricilik tədqiqatları",
+          "Klinik hallar"
+        ]
+      }
+    ],
+    "xususi_qayda": "Qeyd cihazlarına elektrodlar yalnız təlimçinin nəzarəti altında qoşulur.",
+    "umumi_qaydalar": [
+      "Təlim günü ən geci 08:45-də qeydiyyat masasında iştirakçı vəsiqəsi (və ya şəxsiyyət vəsiqəsi) ilə qeydiyyatdan keçmək tələb olunur.",
+      "Praktik məşğələlərdə təmiz tibbi xalat və ya təlim forması, qapalı ayaqqabı geyinmək məcburidir.",
+      "Təlim zalında və simulyasiya otaqlarında mobil telefonlar səssiz rejimdə saxlanılmalıdır.",
+      "Təlimçinin icazəsi olmadan səs, foto və video çəkilişi qadağandır.",
+      "Manekenlər, simulyatorlar və cihazlar yalnız təlimçinin göstərişi ilə istifadə olunmalıdır.",
+      "Təlim müddətinin ən azı 90 %-də iştirak edən şəxslərə sertifikat/iştirak sənədi verilir.",
+      "Təşkilatçı müəssisənin daxili nizam-intizam, infeksiya nəzarəti və əmək təhlükəsizliyi qaydalarına riayət olunmalıdır.",
+      "Müəssisənin ərazisində siqaret çəkmək və spirtli içki qəbul etmək qadağandır."
+    ],
+    "qeydiyyat": "Onlayn qeydiyyat təlimdən ən geci 5 iş günü əvvəl; yerlər qeydiyyat ardıcıllığı ilə doldurulur. Ödəniş 3 iş günü ərzində təsdiqlənməlidir. Ləğv zamanı təlimdən 3 gün əvvələ qədər ödənişin 100 %-i qaytarılır."
+  },
+  {
+    "id": "TLM-2027-10-3",
+    "ad": "Endokrin təcili hallar",
+    "telimci": "Taleh Süleymanzadə",
+    "teskilatci": "Gəncə Tibbi Bilik Mərkəzi",
+    "mekan": "Gəncə, Atatürk pr. 120, Təlim mərkəzi",
+    "baslama": "2027-10-12",
+    "bitme": "2027-10-12",
+    "ay": "Oktyabr",
+    "muddet_gun": 1,
+    "gunluk_saat": "09:30–16:30",
+    "sahalar": [
+      "Endokrinologiya",
+      "Reanimatologiya",
+      "Təcili yardım"
+    ],
+    "ddt_bali": 7,
+    "qiymet_azn": 95,
+    "max_istirakci": 35,
+    "sertifikat": true,
+    "sertifikat_novu": "Dövlət tibbi təkmilləşmə sertifikatı (DDT balı ilə)",
+    "tesvir": "Diabetik ketoasidoz, hipoqlikemiya və tireotoksik böhranın idarəsi.",
+    "proqram": [
+      {
+        "gun": 1,
+        "movzular": [
+          "DKA protokolu",
+          "Hipoqlikemiya və HHS",
+          "Tireotoksik böhran",
+          "Böyrək üstü vəzi çatışmazlığı"
+        ]
+      }
+    ],
+    "xususi_qayda": "Alqoritmlər cədvəl və kart şəklində iştirakçılara paylanılır.",
+    "umumi_qaydalar": [
+      "Təlim günü ən geci 08:45-də qeydiyyat masasında iştirakçı vəsiqəsi (və ya şəxsiyyət vəsiqəsi) ilə qeydiyyatdan keçmək tələb olunur.",
+      "Praktik məşğələlərdə təmiz tibbi xalat və ya təlim forması, qapalı ayaqqabı geyinmək məcburidir.",
+      "Təlim zalında və simulyasiya otaqlarında mobil telefonlar səssiz rejimdə saxlanılmalıdır.",
+      "Təlimçinin icazəsi olmadan səs, foto və video çəkilişi qadağandır.",
+      "Manekenlər, simulyatorlar və cihazlar yalnız təlimçinin göstərişi ilə istifadə olunmalıdır.",
+      "Təlim müddətinin ən azı 90 %-də iştirak edən şəxslərə sertifikat/iştirak sənədi verilir.",
+      "Təşkilatçı müəssisənin daxili nizam-intizam, infeksiya nəzarəti və əmək təhlükəsizliyi qaydalarına riayət olunmalıdır.",
+      "Müəssisənin ərazisində siqaret çəkmək və spirtli içki qəbul etmək qadağandır."
+    ],
+    "qeydiyyat": "Onlayn qeydiyyat təlimdən ən geci 5 iş günü əvvəl; yerlər qeydiyyat ardıcıllığı ilə doldurulur. Ödəniş 3 iş günü ərzində təsdiqlənməlidir. Ləğv zamanı təlimdən 3 gün əvvələ qədər ödənişin 100 %-i qaytarılır."
+  },
+  {
+    "id": "TLM-2027-10-4",
+    "ad": "İnfeksiyaya nəzarət və xəstəxana qaynaqlı infeksiyaların qarşısının alınması",
+    "telimci": "Arzu Bayramlı",
+    "teskilatci": "Bakı Tibbi Təkmilləşdirmə Mərkəzi",
+    "mekan": "Bakı, Nəsimi rayonu, Səməd Vurğun küç. 14, Təlim korpusu, 2-ci mərtəbə",
+    "baslama": "2027-10-19",
+    "bitme": "2027-10-19",
+    "ay": "Oktyabr",
+    "muddet_gun": 1,
+    "gunluk_saat": "09:30–16:30",
+    "sahalar": [
+      "İnfeksionistlər",
+      "Tibb bacıları",
+      "Cərrahlıq"
+    ],
+    "ddt_bali": 6,
+    "qiymet_azn": 60,
+    "max_istirakci": 55,
+    "sertifikat": true,
+    "sertifikat_novu": "İştirak sertifikatı",
+    "tesvir": "Əl gigiyenası, izolyasiya tədbirləri, steril texnika və antimikrob müqavimət.",
+    "proqram": [
+      {
+        "gun": 1,
+        "movzular": [
+          "Əl gigiyenası (5 an)",
+          "Ferdi qoruyucu vasitələr",
+          "İzolyasiya və dezinfeksiya",
+          "Antimikrob müqavimət"
+        ]
+      }
+    ],
+    "xususi_qayda": "Praktikada PPE taxma/çıxarma ardıcıllığı qeyd olunur.",
+    "umumi_qaydalar": [
+      "Təlim günü ən geci 08:45-də qeydiyyat masasında iştirakçı vəsiqəsi (və ya şəxsiyyət vəsiqəsi) ilə qeydiyyatdan keçmək tələb olunur.",
+      "Praktik məşğələlərdə təmiz tibbi xalat və ya təlim forması, qapalı ayaqqabı geyinmək məcburidir.",
+      "Təlim zalında və simulyasiya otaqlarında mobil telefonlar səssiz rejimdə saxlanılmalıdır.",
+      "Təlimçinin icazəsi olmadan səs, foto və video çəkilişi qadağandır.",
+      "Manekenlər, simulyatorlar və cihazlar yalnız təlimçinin göstərişi ilə istifadə olunmalıdır.",
+      "Təlim müddətinin ən azı 90 %-də iştirak edən şəxslərə sertifikat/iştirak sənədi verilir.",
+      "Təşkilatçı müəssisənin daxili nizam-intizam, infeksiya nəzarəti və əmək təhlükəsizliyi qaydalarına riayət olunmalıdır.",
+      "Müəssisənin ərazisində siqaret çəkmək və spirtli içki qəbul etmək qadağandır."
+    ],
+    "qeydiyyat": "Onlayn qeydiyyat təlimdən ən geci 5 iş günü əvvəl; yerlər qeydiyyat ardıcıllığı ilə doldurulur. Ödəniş 3 iş günü ərzində təsdiqlənməlidir. Ləğv zamanı təlimdən 3 gün əvvələ qədər ödənişin 100 %-i qaytarılır."
+  },
+  {
+    "id": "TLM-2027-10-5",
+    "ad": "Anamnez və fiziki müayinənin sənəti",
+    "telimci": "Elçin Cəfərli",
+    "teskilatci": "Qafqaz Klinik Təlim Akademiyası",
+    "mekan": "Bakı, Yasamal rayonu, H. Cavid pr. 61, Simulyasiya mərkəzi",
+    "baslama": "2027-10-26",
+    "bitme": "2027-10-26",
+    "ay": "Oktyabr",
+    "muddet_gun": 1,
+    "gunluk_saat": "09:30–16:30",
+    "sahalar": [
+      "Ailə həkimliyi",
+      "Daxili xəstəliklər",
+      "Tələbə-rezidentlər"
+    ],
+    "ddt_bali": 6,
+    "qiymet_azn": 55,
+    "max_istirakci": 45,
+    "sertifikat": true,
+    "sertifikat_novu": "İştirak sertifikatı",
+    "tesvir": "Klinik düşüncənin əsası olan anamnez və fiziki müayinə texnikalarının praktikası.",
+    "proqram": [
+      {
+        "gun": 1,
+        "movzular": [
+          "Anamnezin toplanması",
+          "Ürək-ağciyər müayinəsi",
+          "Qarın və nevroloji müayinə",
+          "Müayinə nəticələrinin sənədləşdirilməsi"
+        ]
+      }
+    ],
+    "xususi_qayda": "Fiziki müayinə məşqlərində cüt iş zamanı qarşılıqlı hörmət və razılıq vacibdir.",
+    "umumi_qaydalar": [
+      "Təlim günü ən geci 08:45-də qeydiyyat masasında iştirakçı vəsiqəsi (və ya şəxsiyyət vəsiqəsi) ilə qeydiyyatdan keçmək tələb olunur.",
+      "Praktik məşğələlərdə təmiz tibbi xalat və ya təlim forması, qapalı ayaqqabı geyinmək məcburidir.",
+      "Təlim zalında və simulyasiya otaqlarında mobil telefonlar səssiz rejimdə saxlanılmalıdır.",
+      "Təlimçinin icazəsi olmadan səs, foto və video çəkilişi qadağandır.",
+      "Manekenlər, simulyatorlar və cihazlar yalnız təlimçinin göstərişi ilə istifadə olunmalıdır.",
+      "Təlim müddətinin ən azı 90 %-də iştirak edən şəxslərə sertifikat/iştirak sənədi verilir.",
+      "Təşkilatçı müəssisənin daxili nizam-intizam, infeksiya nəzarəti və əmək təhlükəsizliyi qaydalarına riayət olunmalıdır.",
+      "Müəssisənin ərazisində siqaret çəkmək və spirtli içki qəbul etmək qadağandır."
+    ],
+    "qeydiyyat": "Onlayn qeydiyyat təlimdən ən geci 5 iş günü əvvəl; yerlər qeydiyyat ardıcıllığı ilə doldurulur. Ödəniş 3 iş günü ərzində təsdiqlənməlidir. Ləğv zamanı təlimdən 3 gün əvvələ qədər ödənişin 100 %-i qaytarılır."
+  },
+  {
+    "id": "TLM-2027-11-1",
+    "ad": "Ağır travmatik beyin zədəsinin idarəsi",
+    "telimci": "Fuad Hüseynbəyli",
+    "teskilatci": "Azərmed Peşəkar İnkişaf İnstitutu",
+    "mekan": "Bakı, Xətai rayonu, Ə. Rəcəbli küç. 9, Konfrans zalı",
+    "baslama": "2027-11-02",
+    "bitme": "2027-11-03",
+    "ay": "Noyabr",
+    "muddet_gun": 2,
+    "gunluk_saat": "09:00–17:00",
+    "sahalar": [
+      "Neyrocərrahlıq",
+      "Reanimatologiya",
+      "Travmatologiya"
+    ],
+    "ddt_bali": 14,
+    "qiymet_azn": 240,
+    "max_istirakci": 20,
+    "sertifikat": true,
+    "sertifikat_novu": "Dövlət tibbi təkmilləşmə sertifikatı (DDT balı ilə)",
+    "tesvir": "Beyin travmalarında intrakranial təzyiqin idarəsi və ilkin müalicə.",
+    "proqram": [
+      {
+        "gun": 1,
+        "movzular": [
+          "Qlazqo şkalası və neyromonitorinq",
+          "İntrakranial təzyiq idarəsi"
+        ]
+      },
+      {
+        "gun": 2,
+        "movzular": [
+          "Cərrahi göstərişlər",
+          "Reabilitasiyaya yönləndirmə"
+        ]
+      }
+    ],
+    "xususi_qayda": "Təlimdə istifadə olunan KT görüntülər anonimləşdirilib.",
+    "umumi_qaydalar": [
+      "Təlim günü ən geci 08:45-də qeydiyyat masasında iştirakçı vəsiqəsi (və ya şəxsiyyət vəsiqəsi) ilə qeydiyyatdan keçmək tələb olunur.",
+      "Praktik məşğələlərdə təmiz tibbi xalat və ya təlim forması, qapalı ayaqqabı geyinmək məcburidir.",
+      "Təlim zalında və simulyasiya otaqlarında mobil telefonlar səssiz rejimdə saxlanılmalıdır.",
+      "Təlimçinin icazəsi olmadan səs, foto və video çəkilişi qadağandır.",
+      "Manekenlər, simulyatorlar və cihazlar yalnız təlimçinin göstərişi ilə istifadə olunmalıdır.",
+      "Təlim müddətinin ən azı 90 %-də iştirak edən şəxslərə sertifikat/iştirak sənədi verilir.",
+      "Təşkilatçı müəssisənin daxili nizam-intizam, infeksiya nəzarəti və əmək təhlükəsizliyi qaydalarına riayət olunmalıdır.",
+      "Müəssisənin ərazisində siqaret çəkmək və spirtli içki qəbul etmək qadağandır."
+    ],
+    "qeydiyyat": "Onlayn qeydiyyat təlimdən ən geci 5 iş günü əvvəl; yerlər qeydiyyat ardıcıllığı ilə doldurulur. Ödəniş 3 iş günü ərzində təsdiqlənməlidir. Ləğv zamanı təlimdən 3 gün əvvələ qədər ödənişin 100 %-i qaytarılır."
+  },
+  {
+    "id": "TLM-2027-11-2",
+    "ad": "Revmatologiyada ağrı sindromlarının diaqnostikası",
+    "telimci": "Gülşən Əlizadə",
+    "teskilatci": "Xəzər Tibb Təlim və Sertifikasiya Mərkəzi",
+    "mekan": "Bakı, Nərimanov rayonu, Əhməd Rəcəbli küç. 27, Praktik məşğələ otaqları",
+    "baslama": "2027-11-03",
+    "bitme": "2027-11-03",
+    "ay": "Noyabr",
+    "muddet_gun": 1,
+    "gunluk_saat": "09:30–16:30",
+    "sahalar": [
+      "Revmatologiya",
+      "Ortopediya",
+      "Ailə həkimliyi"
+    ],
+    "ddt_bali": 8,
+    "qiymet_azn": 100,
+    "max_istirakci": 35,
+    "sertifikat": true,
+    "sertifikat_novu": "Dövlət tibbi təkmilləşmə sertifikatı (DDT balı ilə)",
+    "tesvir": "Oynaq ağrılarının differensial diaqnostikası və müalicə yanaşması.",
+    "proqram": [
+      {
+        "gun": 1,
+        "movzular": [
+          "Oynaq müayinəsi",
+          "Revmatoid artrit və spondiloartrit",
+          "Laborator və görüntüləmə",
+          "Müalicə strategiyası"
+        ]
+      }
+    ],
+    "xususi_qayda": "Klinik müayinə praktikası könüllülük əsasındadır.",
+    "umumi_qaydalar": [
+      "Təlim günü ən geci 08:45-də qeydiyyat masasında iştirakçı vəsiqəsi (və ya şəxsiyyət vəsiqəsi) ilə qeydiyyatdan keçmək tələb olunur.",
+      "Praktik məşğələlərdə təmiz tibbi xalat və ya təlim forması, qapalı ayaqqabı geyinmək məcburidir.",
+      "Təlim zalında və simulyasiya otaqlarında mobil telefonlar səssiz rejimdə saxlanılmalıdır.",
+      "Təlimçinin icazəsi olmadan səs, foto və video çəkilişi qadağandır.",
+      "Manekenlər, simulyatorlar və cihazlar yalnız təlimçinin göstərişi ilə istifadə olunmalıdır.",
+      "Təlim müddətinin ən azı 90 %-də iştirak edən şəxslərə sertifikat/iştirak sənədi verilir.",
+      "Təşkilatçı müəssisənin daxili nizam-intizam, infeksiya nəzarəti və əmək təhlükəsizliyi qaydalarına riayət olunmalıdır.",
+      "Müəssisənin ərazisində siqaret çəkmək və spirtli içki qəbul etmək qadağandır."
+    ],
+    "qeydiyyat": "Onlayn qeydiyyat təlimdən ən geci 5 iş günü əvvəl; yerlər qeydiyyat ardıcıllığı ilə doldurulur. Ödəniş 3 iş günü ərzində təsdiqlənməlidir. Ləğv zamanı təlimdən 3 gün əvvələ qədər ödənişin 100 %-i qaytarılır."
+  },
+  {
+    "id": "TLM-2027-11-3",
+    "ad": "Tibbi simulyasiyada komanda liderliyi",
+    "telimci": "Nicat Xəlilov",
+    "teskilatci": "Sumqayıt Regional Tibbi Təlim Mərkəzi",
+    "mekan": "Sumqayıt, 15-ci mkr., Tibb kampusu, Təlim bloku",
+    "baslama": "2027-11-09",
+    "bitme": "2027-11-10",
+    "ay": "Noyabr",
+    "muddet_gun": 2,
+    "gunluk_saat": "09:00–17:00",
+    "sahalar": [
+      "Reanimatologiya",
+      "Təcili yardım",
+      "Cərrahlıq"
+    ],
+    "ddt_bali": 12,
+    "qiymet_azn": 200,
+    "max_istirakci": 24,
+    "sertifikat": true,
+    "sertifikat_novu": "Dövlət tibbi təkmilləşmə sertifikatı (DDT balı ilə)",
+    "tesvir": "Böhran vəziyyətində komanda rəhbərliyi və resurs idarəsi (CRM).",
+    "proqram": [
+      {
+        "gun": 1,
+        "movzular": [
+          "CRM prinsipləri",
+          "Rolların bölgüsü"
+        ]
+      },
+      {
+        "gun": 2,
+        "movzular": [
+          "Qapalı dövrəli kommunikasiya",
+          "Simulyasiya və video debriefinq"
+        ]
+      }
+    ],
+    "xususi_qayda": "Video qeydlər yalnız debriefinq üçün istifadə olunur və sonda silinir.",
+    "umumi_qaydalar": [
+      "Təlim günü ən geci 08:45-də qeydiyyat masasında iştirakçı vəsiqəsi (və ya şəxsiyyət vəsiqəsi) ilə qeydiyyatdan keçmək tələb olunur.",
+      "Praktik məşğələlərdə təmiz tibbi xalat və ya təlim forması, qapalı ayaqqabı geyinmək məcburidir.",
+      "Təlim zalında və simulyasiya otaqlarında mobil telefonlar səssiz rejimdə saxlanılmalıdır.",
+      "Təlimçinin icazəsi olmadan səs, foto və video çəkilişi qadağandır.",
+      "Manekenlər, simulyatorlar və cihazlar yalnız təlimçinin göstərişi ilə istifadə olunmalıdır.",
+      "Təlim müddətinin ən azı 90 %-də iştirak edən şəxslərə sertifikat/iştirak sənədi verilir.",
+      "Təşkilatçı müəssisənin daxili nizam-intizam, infeksiya nəzarəti və əmək təhlükəsizliyi qaydalarına riayət olunmalıdır.",
+      "Müəssisənin ərazisində siqaret çəkmək və spirtli içki qəbul etmək qadağandır."
+    ],
+    "qeydiyyat": "Onlayn qeydiyyat təlimdən ən geci 5 iş günü əvvəl; yerlər qeydiyyat ardıcıllığı ilə doldurulur. Ödəniş 3 iş günü ərzində təsdiqlənməlidir. Ləğv zamanı təlimdən 3 gün əvvələ qədər ödənişin 100 %-i qaytarılır."
+  },
+  {
+    "id": "TLM-2027-11-4",
+    "ad": "Kəskin böyrək zədələnməsi",
+    "telimci": "Sevda Quliyeva",
+    "teskilatci": "Gəncə Tibbi Bilik Mərkəzi",
+    "mekan": "Gəncə, Atatürk pr. 120, Təlim mərkəzi",
+    "baslama": "2027-11-16",
+    "bitme": "2027-11-16",
+    "ay": "Noyabr",
+    "muddet_gun": 1,
+    "gunluk_saat": "09:30–16:30",
+    "sahalar": [
+      "Nefrologiya",
+      "Reanimatologiya",
+      "Daxili xəstəliklər"
+    ],
+    "ddt_bali": 7,
+    "qiymet_azn": 90,
+    "max_istirakci": 35,
+    "sertifikat": true,
+    "sertifikat_novu": "Dövlət tibbi təkmilləşmə sertifikatı (DDT balı ilə)",
+    "tesvir": "AKI meyarları, səbəbləri və müalicə yanaşmaları.",
+    "proqram": [
+      {
+        "gun": 1,
+        "movzular": [
+          "KDIGO meyarları",
+          "Prerenal, renal, postrenal səbəblər",
+          "Maye terapiyası",
+          "Əvəzedici terapiya göstərişləri"
+        ]
+      }
+    ],
+    "xususi_qayda": "Qlomerulyar filtrasiya hesablanması praktikasında kalkulyator məcburidir.",
+    "umumi_qaydalar": [
+      "Təlim günü ən geci 08:45-də qeydiyyat masasında iştirakçı vəsiqəsi (və ya şəxsiyyət vəsiqəsi) ilə qeydiyyatdan keçmək tələb olunur.",
+      "Praktik məşğələlərdə təmiz tibbi xalat və ya təlim forması, qapalı ayaqqabı geyinmək məcburidir.",
+      "Təlim zalında və simulyasiya otaqlarında mobil telefonlar səssiz rejimdə saxlanılmalıdır.",
+      "Təlimçinin icazəsi olmadan səs, foto və video çəkilişi qadağandır.",
+      "Manekenlər, simulyatorlar və cihazlar yalnız təlimçinin göstərişi ilə istifadə olunmalıdır.",
+      "Təlim müddətinin ən azı 90 %-də iştirak edən şəxslərə sertifikat/iştirak sənədi verilir.",
+      "Təşkilatçı müəssisənin daxili nizam-intizam, infeksiya nəzarəti və əmək təhlükəsizliyi qaydalarına riayət olunmalıdır.",
+      "Müəssisənin ərazisində siqaret çəkmək və spirtli içki qəbul etmək qadağandır."
+    ],
+    "qeydiyyat": "Onlayn qeydiyyat təlimdən ən geci 5 iş günü əvvəl; yerlər qeydiyyat ardıcıllığı ilə doldurulur. Ödəniş 3 iş günü ərzində təsdiqlənməlidir. Ləğv zamanı təlimdən 3 gün əvvələ qədər ödənişin 100 %-i qaytarılır."
+  },
+  {
+    "id": "TLM-2027-11-5",
+    "ad": "Təcili kardiologiya: kəskin koronar sindrom",
+    "telimci": "Cavid Rzayev",
+    "teskilatci": "Bakı Tibbi Təkmilləşdirmə Mərkəzi",
+    "mekan": "Bakı, Nəsimi rayonu, Səməd Vurğun küç. 14, Təlim korpusu, 2-ci mərtəbə",
+    "baslama": "2027-11-23",
+    "bitme": "2027-11-24",
+    "ay": "Noyabr",
+    "muddet_gun": 2,
+    "gunluk_saat": "09:00–17:00",
+    "sahalar": [
+      "Kardiologiya",
+      "Təcili yardım",
+      "Ailə həkimliyi"
+    ],
+    "ddt_bali": 15,
+    "qiymet_azn": 200,
+    "max_istirakci": 28,
+    "sertifikat": true,
+    "sertifikat_novu": "Dövlət tibbi təkmilləşmə sertifikatı (DDT balı ilə)",
+    "tesvir": "STEMI və NSTEMI-nin diaqnostikası və xəstəxanaya qədər müalicəsi.",
+    "proqram": [
+      {
+        "gun": 1,
+        "movzular": [
+          "EKQ meyarları və troponin",
+          "Antitrombotik terapiya"
+        ]
+      },
+      {
+        "gun": 2,
+        "movzular": [
+          "Reperfuziya strategiyaları",
+          "Qarışıq hallar üzrə ssenarilər"
+        ]
+      }
+    ],
+    "xususi_qayda": "Təlim sonunda yazılı test (20 sual) vardır; keçid balı 70 %.",
+    "umumi_qaydalar": [
+      "Təlim günü ən geci 08:45-də qeydiyyat masasında iştirakçı vəsiqəsi (və ya şəxsiyyət vəsiqəsi) ilə qeydiyyatdan keçmək tələb olunur.",
+      "Praktik məşğələlərdə təmiz tibbi xalat və ya təlim forması, qapalı ayaqqabı geyinmək məcburidir.",
+      "Təlim zalında və simulyasiya otaqlarında mobil telefonlar səssiz rejimdə saxlanılmalıdır.",
+      "Təlimçinin icazəsi olmadan səs, foto və video çəkilişi qadağandır.",
+      "Manekenlər, simulyatorlar və cihazlar yalnız təlimçinin göstərişi ilə istifadə olunmalıdır.",
+      "Təlim müddətinin ən azı 90 %-də iştirak edən şəxslərə sertifikat/iştirak sənədi verilir.",
+      "Təşkilatçı müəssisənin daxili nizam-intizam, infeksiya nəzarəti və əmək təhlükəsizliyi qaydalarına riayət olunmalıdır.",
+      "Müəssisənin ərazisində siqaret çəkmək və spirtli içki qəbul etmək qadağandır."
+    ],
+    "qeydiyyat": "Onlayn qeydiyyat təlimdən ən geci 5 iş günü əvvəl; yerlər qeydiyyat ardıcıllığı ilə doldurulur. Ödəniş 3 iş günü ərzində təsdiqlənməlidir. Ləğv zamanı təlimdən 3 gün əvvələ qədər ödənişin 100 %-i qaytarılır."
+  },
+  {
+    "id": "TLM-2027-12-1",
+    "ad": "Anesteziyada monitorinq və hemodinamik idarə",
+    "telimci": "Aysel Qənbərova",
+    "teskilatci": "Qafqaz Klinik Təlim Akademiyası",
+    "mekan": "Bakı, Yasamal rayonu, H. Cavid pr. 61, Simulyasiya mərkəzi",
+    "baslama": "2027-12-07",
+    "bitme": "2027-12-08",
+    "ay": "Dekabr",
+    "muddet_gun": 2,
+    "gunluk_saat": "09:00–17:00",
+    "sahalar": [
+      "Anesteziologiya-reanimatologiya"
+    ],
+    "ddt_bali": 13,
+    "qiymet_azn": 200,
+    "max_istirakci": 22,
+    "sertifikat": true,
+    "sertifikat_novu": "Dövlət tibbi təkmilləşmə sertifikatı (DDT balı ilə)",
+    "tesvir": "İnvaziv və qeyri-invaziv monitorinq metodları və hemodinamik hədəflər.",
+    "proqram": [
+      {
+        "gun": 1,
+        "movzular": [
+          "Arterial xətt və CVP",
+          "Kardiak output ölçülməsi"
+        ]
+      },
+      {
+        "gun": 2,
+        "movzular": [
+          "Vazoaktiv dərmanlar",
+          "Klinik ssenarilər"
+        ]
+      }
+    ],
+    "xususi_qayda": "Monitor cihazlarında alarmların səsi yalnız təlimçinin icazəsi ilə söndürülür.",
+    "umumi_qaydalar": [
+      "Təlim günü ən geci 08:45-də qeydiyyat masasında iştirakçı vəsiqəsi (və ya şəxsiyyət vəsiqəsi) ilə qeydiyyatdan keçmək tələb olunur.",
+      "Praktik məşğələlərdə təmiz tibbi xalat və ya təlim forması, qapalı ayaqqabı geyinmək məcburidir.",
+      "Təlim zalında və simulyasiya otaqlarında mobil telefonlar səssiz rejimdə saxlanılmalıdır.",
+      "Təlimçinin icazəsi olmadan səs, foto və video çəkilişi qadağandır.",
+      "Manekenlər, simulyatorlar və cihazlar yalnız təlimçinin göstərişi ilə istifadə olunmalıdır.",
+      "Təlim müddətinin ən azı 90 %-də iştirak edən şəxslərə sertifikat/iştirak sənədi verilir.",
+      "Təşkilatçı müəssisənin daxili nizam-intizam, infeksiya nəzarəti və əmək təhlükəsizliyi qaydalarına riayət olunmalıdır.",
+      "Müəssisənin ərazisində siqaret çəkmək və spirtli içki qəbul etmək qadağandır."
+    ],
+    "qeydiyyat": "Onlayn qeydiyyat təlimdən ən geci 5 iş günü əvvəl; yerlər qeydiyyat ardıcıllığı ilə doldurulur. Ödəniş 3 iş günü ərzində təsdiqlənməlidir. Ləğv zamanı təlimdən 3 gün əvvələ qədər ödənişin 100 %-i qaytarılır."
+  },
+  {
+    "id": "TLM-2027-12-2",
+    "ad": "Peşə xəstəlikləri və əmək tibbi",
+    "telimci": "İlham Mehrəliyev",
+    "teskilatci": "Azərmed Peşəkar İnkişaf İnstitutu",
+    "mekan": "Bakı, Xətai rayonu, Ə. Rəcəbli küç. 9, Konfrans zalı",
+    "baslama": "2027-12-08",
+    "bitme": "2027-12-08",
+    "ay": "Dekabr",
+    "muddet_gun": 1,
+    "gunluk_saat": "09:30–16:30",
+    "sahalar": [
+      "Peşə patologiyası",
+      "Ailə həkimliyi",
+      "Daxili xəstəliklər"
+    ],
+    "ddt_bali": 6,
+    "qiymet_azn": 65,
+    "max_istirakci": 40,
+    "sertifikat": true,
+    "sertifikat_novu": "İştirak sertifikatı",
+    "tesvir": "Əmək fəaliyyəti ilə bağlı xəstəliklərin tanınması və profilaktikası.",
+    "proqram": [
+      {
+        "gun": 1,
+        "movzular": [
+          "Peşə xəstəliklərinin təsnifatı",
+          "Zərərli amillər",
+          "Ekspertiza və sənədləşmə",
+          "Profilaktik tədbirlər"
+        ]
+      }
+    ],
+    "xususi_qayda": "Təlim materialları yalnız maarifləndirmə məqsədi daşıyır.",
+    "umumi_qaydalar": [
+      "Təlim günü ən geci 08:45-də qeydiyyat masasında iştirakçı vəsiqəsi (və ya şəxsiyyət vəsiqəsi) ilə qeydiyyatdan keçmək tələb olunur.",
+      "Praktik məşğələlərdə təmiz tibbi xalat və ya təlim forması, qapalı ayaqqabı geyinmək məcburidir.",
+      "Təlim zalında və simulyasiya otaqlarında mobil telefonlar səssiz rejimdə saxlanılmalıdır.",
+      "Təlimçinin icazəsi olmadan səs, foto və video çəkilişi qadağandır.",
+      "Manekenlər, simulyatorlar və cihazlar yalnız təlimçinin göstərişi ilə istifadə olunmalıdır.",
+      "Təlim müddətinin ən azı 90 %-də iştirak edən şəxslərə sertifikat/iştirak sənədi verilir.",
+      "Təşkilatçı müəssisənin daxili nizam-intizam, infeksiya nəzarəti və əmək təhlükəsizliyi qaydalarına riayət olunmalıdır.",
+      "Müəssisənin ərazisində siqaret çəkmək və spirtli içki qəbul etmək qadağandır."
+    ],
+    "qeydiyyat": "Onlayn qeydiyyat təlimdən ən geci 5 iş günü əvvəl; yerlər qeydiyyat ardıcıllığı ilə doldurulur. Ödəniş 3 iş günü ərzində təsdiqlənməlidir. Ləğv zamanı təlimdən 3 gün əvvələ qədər ödənişin 100 %-i qaytarılır."
+  },
+  {
+    "id": "TLM-2027-12-3",
+    "ad": "Pediatrik pulmonologiya",
+    "telimci": "Vəfa Hüseynova",
+    "teskilatci": "Xəzər Tibb Təlim və Sertifikasiya Mərkəzi",
+    "mekan": "Bakı, Nərimanov rayonu, Əhməd Rəcəbli küç. 27, Praktik məşğələ otaqları",
+    "baslama": "2027-12-14",
+    "bitme": "2027-12-14",
+    "ay": "Dekabr",
+    "muddet_gun": 1,
+    "gunluk_saat": "09:30–16:30",
+    "sahalar": [
+      "Pediatriya",
+      "Pulmonologiya",
+      "Neonatologiya"
+    ],
+    "ddt_bali": 8,
+    "qiymet_azn": 100,
+    "max_istirakci": 30,
+    "sertifikat": true,
+    "sertifikat_novu": "Dövlət tibbi təkmilləşmə sertifikatı (DDT balı ilə)",
+    "tesvir": "Uşaqlarda pnevmoniya, bronxiolit və astma yanaşmaları.",
+    "proqram": [
+      {
+        "gun": 1,
+        "movzular": [
+          "Müayinə və diaqnostika",
+          "Pnevmoniya və bronxiolit",
+          "Astma müalicəsi",
+          "İnhalyasiya texnikası"
+        ]
+      }
+    ],
+    "xususi_qayda": "Pediatrik nebulayzerlərlə işləyərkən təmizlik qaydalarına əməl edilməlidir.",
+    "umumi_qaydalar": [
+      "Təlim günü ən geci 08:45-də qeydiyyat masasında iştirakçı vəsiqəsi (və ya şəxsiyyət vəsiqəsi) ilə qeydiyyatdan keçmək tələb olunur.",
+      "Praktik məşğələlərdə təmiz tibbi xalat və ya təlim forması, qapalı ayaqqabı geyinmək məcburidir.",
+      "Təlim zalında və simulyasiya otaqlarında mobil telefonlar səssiz rejimdə saxlanılmalıdır.",
+      "Təlimçinin icazəsi olmadan səs, foto və video çəkilişi qadağandır.",
+      "Manekenlər, simulyatorlar və cihazlar yalnız təlimçinin göstərişi ilə istifadə olunmalıdır.",
+      "Təlim müddətinin ən azı 90 %-də iştirak edən şəxslərə sertifikat/iştirak sənədi verilir.",
+      "Təşkilatçı müəssisənin daxili nizam-intizam, infeksiya nəzarəti və əmək təhlükəsizliyi qaydalarına riayət olunmalıdır.",
+      "Müəssisənin ərazisində siqaret çəkmək və spirtli içki qəbul etmək qadağandır."
+    ],
+    "qeydiyyat": "Onlayn qeydiyyat təlimdən ən geci 5 iş günü əvvəl; yerlər qeydiyyat ardıcıllığı ilə doldurulur. Ödəniş 3 iş günü ərzində təsdiqlənməlidir. Ləğv zamanı təlimdən 3 gün əvvələ qədər ödənişin 100 %-i qaytarılır."
+  },
+  {
+    "id": "TLM-2027-12-4",
+    "ad": "İlk tibbi yardım: ictimaiyyət və tibb işçiləri üçün ümumi kurs",
+    "telimci": "Rəna Əhmədova",
+    "teskilatci": "Sumqayıt Regional Tibbi Təlim Mərkəzi",
+    "mekan": "Sumqayıt, 15-ci mkr., Tibb kampusu, Təlim bloku",
+    "baslama": "2027-12-15",
+    "bitme": "2027-12-15",
+    "ay": "Dekabr",
+    "muddet_gun": 1,
+    "gunluk_saat": "09:30–16:30",
+    "sahalar": [
+      "Bütün ixtisaslar",
+      "Tibb bacıları"
+    ],
+    "ddt_bali": 5,
+    "qiymet_azn": 40,
+    "max_istirakci": 60,
+    "sertifikat": true,
+    "sertifikat_novu": "İştirak sertifikatı",
+    "tesvir": "Əsas həyat dəstəyi (BLS), AED istifadəsi və boğulma halları.",
+    "proqram": [
+      {
+        "gun": 1,
+        "movzular": [
+          "BLS alqoritmi",
+          "AED istifadəsi",
+          "Boğulma (Heimlich)",
+          "Qanaxma və yanıq ilkin yardımı"
+        ]
+      }
+    ],
+    "xususi_qayda": "BLS məşqində manekenlər hər istifadədən sonra dezinfeksiya olunur.",
+    "umumi_qaydalar": [
+      "Təlim günü ən geci 08:45-də qeydiyyat masasında iştirakçı vəsiqəsi (və ya şəxsiyyət vəsiqəsi) ilə qeydiyyatdan keçmək tələb olunur.",
+      "Praktik məşğələlərdə təmiz tibbi xalat və ya təlim forması, qapalı ayaqqabı geyinmək məcburidir.",
+      "Təlim zalında və simulyasiya otaqlarında mobil telefonlar səssiz rejimdə saxlanılmalıdır.",
+      "Təlimçinin icazəsi olmadan səs, foto və video çəkilişi qadağandır.",
+      "Manekenlər, simulyatorlar və cihazlar yalnız təlimçinin göstərişi ilə istifadə olunmalıdır.",
+      "Təlim müddətinin ən azı 90 %-də iştirak edən şəxslərə sertifikat/iştirak sənədi verilir.",
+      "Təşkilatçı müəssisənin daxili nizam-intizam, infeksiya nəzarəti və əmək təhlükəsizliyi qaydalarına riayət olunmalıdır.",
+      "Müəssisənin ərazisində siqaret çəkmək və spirtli içki qəbul etmək qadağandır."
+    ],
+    "qeydiyyat": "Onlayn qeydiyyat təlimdən ən geci 5 iş günü əvvəl; yerlər qeydiyyat ardıcıllığı ilə doldurulur. Ödəniş 3 iş günü ərzində təsdiqlənməlidir. Ləğv zamanı təlimdən 3 gün əvvələ qədər ödənişin 100 %-i qaytarılır."
+  },
+  {
+    "id": "TLM-2027-12-5",
+    "ad": "İllik elmi-praktik konfrans: tibbi təkmilləşmə 2027",
+    "telimci": "Təşkilat komitəsi (Prof. Elçin Abbasov)",
+    "teskilatci": "Gəncə Tibbi Bilik Mərkəzi",
+    "mekan": "Gəncə, Atatürk pr. 120, Təlim mərkəzi",
+    "baslama": "2027-12-21",
+    "bitme": "2027-12-22",
+    "ay": "Dekabr",
+    "muddet_gun": 2,
+    "gunluk_saat": "09:00–17:00",
+    "sahalar": [
+      "Bütün ixtisaslar"
+    ],
+    "ddt_bali": 18,
+    "qiymet_azn": 150,
+    "max_istirakci": 200,
+    "sertifikat": true,
+    "sertifikat_novu": "Dövlət tibbi təkmilləşmə sertifikatı (DDT balı ilə)",
+    "tesvir": "İl ərzində keçirilən təlimlərin yekunları, yeni klinik tövsiyələr və panel müzakirələri.",
+    "proqram": [
+      {
+        "gun": 1,
+        "movzular": [
+          "Açılış və plenar məruzə",
+          "Paralel ixtisas sessiyaları"
+        ]
+      },
+      {
+        "gun": 2,
+        "movzular": [
+          "Poster təqdimatları",
+          "Panel müzakirə və bağlanış"
+        ]
+      }
+    ],
+    "xususi_qayda": "Poster təqdimatı üçün abstraktlar ən geci 1 Dekabra qədər göndərilməlidir.",
+    "umumi_qaydalar": [
+      "Təlim günü ən geci 08:45-də qeydiyyat masasında iştirakçı vəsiqəsi (və ya şəxsiyyət vəsiqəsi) ilə qeydiyyatdan keçmək tələb olunur.",
+      "Praktik məşğələlərdə təmiz tibbi xalat və ya təlim forması, qapalı ayaqqabı geyinmək məcburidir.",
+      "Təlim zalında və simulyasiya otaqlarında mobil telefonlar səssiz rejimdə saxlanılmalıdır.",
+      "Təlimçinin icazəsi olmadan səs, foto və video çəkilişi qadağandır.",
+      "Manekenlər, simulyatorlar və cihazlar yalnız təlimçinin göstərişi ilə istifadə olunmalıdır.",
+      "Təlim müddətinin ən azı 90 %-də iştirak edən şəxslərə sertifikat/iştirak sənədi verilir.",
+      "Təşkilatçı müəssisənin daxili nizam-intizam, infeksiya nəzarəti və əmək təhlükəsizliyi qaydalarına riayət olunmalıdır.",
+      "Müəssisənin ərazisində siqaret çəkmək və spirtli içki qəbul etmək qadağandır."
+    ],
+    "qeydiyyat": "Onlayn qeydiyyat təlimdən ən geci 5 iş günü əvvəl; yerlər qeydiyyat ardıcıllığı ilə doldurulur. Ödəniş 3 iş günü ərzində təsdiqlənməlidir. Ləğv zamanı təlimdən 3 gün əvvələ qədər ödənişin 100 %-i qaytarılır."
+  }
+]
