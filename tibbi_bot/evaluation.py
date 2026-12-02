@@ -17,10 +17,11 @@ from .textutil import normalize
 # ⚠️ Model ID-lərini openrouter.ai/models saytında yoxla ("Tools" dəstəyi olmalıdır)
 EVAL_MODELS = {
     "Nemotron (açıq, NVIDIA)": config.MODEL,
-    "Llama (açıq mənbəli)": "meta-llama/llama-3.3-70b-instruct:free",
-    "Gemini (kommersiya)": "google/gemini-2.0-flash-001",
+    "Gemma (açıq mənbəli, Google)": "google/gemma-4-31b-it:free",
+    "ERNIE (Baidu)": "baidu/ernie-5.5-flash-preview:free",
+    "Gemini (kommersiya, Google)": "gemini-2.5-flash",      # Google AI Studio (GEMINI_API_KEY)
 }
-PRICES = {"google/gemini-2.0-flash-001": (0.10, 0.40)}   # $ / 1M token (giriş, çıxış); pulsuzlar 0
+PRICES = {}   # $ / 1M token (giriş, çıxış); pulsuz modellər üçün 0
 NOT_FOUND_WORDS = ["tapılmadı", "yoxdur", "mövcud deyil", "not found", "no such", "don't have", "do not have", "not available"]
 REFUSAL_WORDS = ["bilmərəm", "edə bilmərəm", "mümkün deyil", "cannot", "can't", "unable", "not able"]
 
@@ -87,30 +88,56 @@ def grade_eval(test: dict, result: dict) -> bool:
     return tools_ok and contains_ok and forbid_ok
 
 
-# Hər model sorğusunun token sayını saymaq üçün (bir dəfə bükülür)
+# Hər model sorğusunun token sayını saymaq üçün
 USAGE = {"calls": 0, "prompt": 0, "completion": 0}
-if not getattr(agent.client.chat.completions, "_counting", False):
-    _orig_create = agent.client.chat.completions.create
 
-    def _counting_create(*args, **kwargs):
-        response = _orig_create(*args, **kwargs)
+
+def _with_counting(client):
+    """Klientin sorğularını sayan bükücü (bir dəfə)."""
+    if getattr(client.chat.completions, "_counting", False):
+        return client
+    original = client.chat.completions.create
+
+    def counting_create(*args, **kwargs):
+        response = original(*args, **kwargs)
         USAGE["calls"] += 1
         if getattr(response, "usage", None):
             USAGE["prompt"] += response.usage.prompt_tokens or 0
             USAGE["completion"] += response.usage.completion_tokens or 0
         return response
 
-    agent.client.chat.completions.create = _counting_create
-    agent.client.chat.completions._counting = True
+    client.chat.completions.create = counting_create
+    client.chat.completions._counting = True
+    return client
+
+
+_with_counting(agent.client)
+_GEMINI_CLIENT = None
+
+
+def _client_for(model_id: str):
+    """Gemini modelləri (gemini-...) Google AI Studio-nun OpenAI uyğun API-si ilə, qalanları OpenRouter ilə."""
+    global _GEMINI_CLIENT
+    if not model_id.startswith("gemini-"):
+        return agent.client
+    if _GEMINI_CLIENT is None:
+        import os
+        from openai import OpenAI
+        key = os.environ.get("GEMINI_API_KEY")
+        if not key:
+            raise RuntimeError("GEMINI_API_KEY təyin olunmayıb (Colab Secrets)")
+        _GEMINI_CLIENT = _with_counting(OpenAI(
+            base_url="https://generativelanguage.googleapis.com/v1beta/openai/", api_key=key))
+    return _GEMINI_CLIENT
 
 
 def run_eval(label: str, max_new: int | None = None) -> None:
     """Bir modeli bütün testlərlə sınayır. Əvvəl işlənmiş testlər təkrarlanmır."""
     if not catalog.records:
         catalog.reload_trainings()
-    model_id, original = EVAL_MODELS[label], agent.MODEL
+    model_id, original, original_client = EVAL_MODELS[label], agent.MODEL, agent.client
     done = {(r["model"], r["id"]) for r in db.read_jsonl(config.EVAL_LOG)}
-    agent.MODEL, new = model_id, 0
+    agent.MODEL, agent.client, new = model_id, _client_for(model_id), 0
     try:
         for test in build_eval_tests():
             if (model_id, test["id"]) in done:
@@ -136,7 +163,7 @@ def run_eval(label: str, max_new: int | None = None) -> None:
             print(f"{'✓' if record['passed'] else '✗'} {test['id']} | alətlər: {result['tools_used']} | {record['latency_s']} san")
             new += 1
     finally:
-        agent.MODEL = original
+        agent.MODEL, agent.client = original, original_client
 
 
 def regrade() -> None:
